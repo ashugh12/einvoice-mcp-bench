@@ -20,7 +20,7 @@ The following scenarios are available:
 
 
 Processing of 45 objects started
-Processing of 45 objects completed in 1,682ms
+Processing of 45 objects completed in 3,492ms
 Results:
 --------------------------------------------------------------------------------------------------------------------------------------------------------
 |File                                                        |Schema |Schematron|Acceptance|Error/Description                                           |

@@ -21,7 +21,7 @@ servers:
   - name: e-rechnung-inbox
     package: "@e-rechnung-inbox/xrechnung-mcp"
     registry: npm
-    version: TODO            # npm view @e-rechnung-inbox/xrechnung-mcp version
+    version: 0.1.3            # npm view @e-rechnung-inbox/xrechnung-mcp version
     license: MIT
     source: https://github.com/Ozycore/xrechnung-mcp   # read-only mirror; issues closed
     command: npx
@@ -37,27 +37,27 @@ servers:
       Author states it covers the structural/core-model layer only and does not
       run KoSIT rules. Expect low detection on BR-DE and code-list mutators;
       report against its stated scope. Decide how to score status=warning.
-    status: candidate
+    status: ready
 
   - name: einvoice-mcp-makririch
     package: einvoice-mcp
     registry: npm
-    version: TODO
+    version: 1.2.0
     license: MIT
     source: https://github.com/makririch/einvoice-mcp
     command: npx
     args: ["-y", "einvoice-mcp@{version}"]
     env: {}
     tool: validate_invoice
-    input: { key: TODO, encoding: text }   # confirm in Inspector
-    verdict: { field: TODO }
+    input: { key: xml , encoding: text }   # confirm in Inspector
+    verdict: { field: valid }
     claims: [xrechnung-3.0-ubl]
     validation_layer: hand-coded rules     # syntax + selected BR-DE rules
     runtime_deps: [node>=18]
     notes: >
       README claims syntax plus BR-DE business-rule checks, fully local.
       Hand-coded rule subsets are exactly where a benchmark finds gaps.
-    status: candidate
+    status: ready
 
   - name: mcp-einvoicing-de
     package: mcp-einvoicing-de
@@ -91,12 +91,13 @@ servers:
     env: {}                  # leave EINVOICING_DE_KOSIT_ENABLE unset: local only
     tool: invoice_validate
     input: { key: xml_base64, encoding: base64, extra: { strict: true } }
-    verdict: { field: is_valid }
+    verdict: { field: is_valid, undecided_if: [STYLESHEET-XSLT2-BACKEND-MISSING]}
+    friction: "Default install has no XSLT 2.0 engine; answers is_valid=false for every invoice without running the XRechnung rules. Needs the [xslt2] extra."
     claims: [xrechnung-3.0-ubl, xrechnung-3.0-cii]
     validation_layer: schematron (Saxon-HE, KoSIT ruleset 2.6.0)
     runtime_deps: [python>=3.11]
     notes: Expected closest to the reference validator of the local servers.
-    status: candidate
+    status: ready
 
   - name: einvoice-mcp-mavengence
     package: TODO            # find PyPI name or install from GitHub tag v0.1.0
