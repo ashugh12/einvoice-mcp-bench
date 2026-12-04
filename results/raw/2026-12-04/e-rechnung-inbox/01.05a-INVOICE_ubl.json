@@ -1,7 +1,7 @@
 {
   "case": "valid/01.05a-INVOICE_ubl.xml",
   "ok": true,
-  "ms": 25.7,
+  "ms": 72.7,
   "raw": {
     "meta": null,
     "content": [

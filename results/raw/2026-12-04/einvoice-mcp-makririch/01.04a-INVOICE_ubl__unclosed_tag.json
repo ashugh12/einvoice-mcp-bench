@@ -1,7 +1,7 @@
 {
   "case": "broken/01.04a-INVOICE_ubl__unclosed_tag.xml",
   "ok": true,
-  "ms": 2.6,
+  "ms": 0.8,
   "raw": {
     "meta": null,
     "content": [

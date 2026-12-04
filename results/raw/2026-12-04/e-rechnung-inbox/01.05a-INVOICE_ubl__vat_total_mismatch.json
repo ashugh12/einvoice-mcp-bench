@@ -1,13 +1,13 @@
 {
   "case": "broken/01.05a-INVOICE_ubl__vat_total_mismatch.xml",
   "ok": true,
-  "ms": 7.3,
+  "ms": 10.0,
   "raw": {
     "meta": null,
     "content": [
       {
         "type": "text",
-        "text": "{\n  \"status\": \"warning\",\n  \"score\": 90,\n  \"issueCount\": 1,\n  \"issues\": [\n    {\n      \"id\": \"b8ea369d-7076-4646-8043-5aef51dcc45a\",\n      \"severity\": \"warning\",\n      \"code\": \"gross_total_mismatch\",\n      \"field\": \"grossAmount\",\n      \"message\": \"Netto + Umsatzsteuer entspricht nicht dem Rechnungsbetrag brutto. Bitte manuell prüfen.\"\n    }\n  ],\n  \"parsed\": {\n    \"invoiceNumber\": \"PRG1502112\",\n    \"invoiceDate\": \"2015-04-24\",\n    \"senderName\": \"[Seller name]\",\n    \"buyerName\": \"[Buyer name]\",\n    \"currency\": \"EUR\",\n    \"grossAmount\": 10555.3,\n    \"customizationId\": \"urn:cen.eu:en16931:2017#compliant#urn:xeinkauf.de:kosit:xrechnung_3.0\",\n    \"specificationId\": \"urn:fdc:peppol.eu:2017:poacc:billing:01:1.0\"\n  }\n}",
+        "text": "{\n  \"status\": \"warning\",\n  \"score\": 90,\n  \"issueCount\": 1,\n  \"issues\": [\n    {\n      \"id\": \"bc079bd3-fffe-431e-9163-bc411be87647\",\n      \"severity\": \"warning\",\n      \"code\": \"gross_total_mismatch\",\n      \"field\": \"grossAmount\",\n      \"message\": \"Netto + Umsatzsteuer entspricht nicht dem Rechnungsbetrag brutto. Bitte manuell prüfen.\"\n    }\n  ],\n  \"parsed\": {\n    \"invoiceNumber\": \"PRG1502112\",\n    \"invoiceDate\": \"2015-04-24\",\n    \"senderName\": \"[Seller name]\",\n    \"buyerName\": \"[Buyer name]\",\n    \"currency\": \"EUR\",\n    \"grossAmount\": 10555.3,\n    \"customizationId\": \"urn:cen.eu:en16931:2017#compliant#urn:xeinkauf.de:kosit:xrechnung_3.0\",\n    \"specificationId\": \"urn:fdc:peppol.eu:2017:poacc:billing:01:1.0\"\n  }\n}",
         "annotations": null,
         "meta": null
       }

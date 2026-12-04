@@ -2,9 +2,9 @@
   "date": "2026-12-04",
   "run": {
     "date": "2026-12-04",
-    "started": "2026-12-04T06:03:41+00:00",
-    "command": "einvoice-bench run --servers einvoice-mcp-makririch",
-    "commit": "cda2d07",
+    "started": "2026-12-04T18:25:55+00:00",
+    "command": "einvoice-bench all",
+    "commit": "d7dd04a",
     "python": "3.12.9",
     "subset": "full",
     "cases": 190,
@@ -139,7 +139,7 @@
         "rate": 0.0
       },
       "errors_per_100": 0.0,
-      "median_ms": 14.6,
+      "median_ms": 8.4,
       "calls": 190
     },
     "einvoice-mcp-makririch": {
@@ -228,7 +228,7 @@
         "rate": 0.0
       },
       "errors_per_100": 0.0,
-      "median_ms": 7.4,
+      "median_ms": 1.1,
       "calls": 190
     },
     "mcp-einvoicing-de": {
@@ -317,7 +317,7 @@
         "rate": 1.0
       },
       "errors_per_100": 0.0,
-      "median_ms": 42.5,
+      "median_ms": 9.9,
       "calls": 190
     },
     "mcp-einvoicing-de-xslt2": {
@@ -406,7 +406,7 @@
         "rate": 0.0
       },
       "errors_per_100": 0.0,
-      "median_ms": 1319.2,
+      "median_ms": 989.5,
       "calls": 190
     },
     "einvoice-mcp-mavengence": {

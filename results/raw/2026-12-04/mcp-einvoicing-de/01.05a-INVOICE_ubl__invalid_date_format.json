@@ -1,7 +1,7 @@
 {
   "case": "broken/01.05a-INVOICE_ubl__invalid_date_format.xml",
   "ok": true,
-  "ms": 27.2,
+  "ms": 10.1,
   "raw": {
     "meta": null,
     "content": [

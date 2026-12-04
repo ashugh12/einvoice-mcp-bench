@@ -7,7 +7,7 @@
     "mutator": null,
     "reference_rules": [],
     "ok": true,
-    "ms": 41.7,
+    "ms": 15.0,
     "valid": true,
     "rules": [],
     "explained": false,
@@ -21,7 +21,7 @@
     "mutator": null,
     "reference_rules": [],
     "ok": true,
-    "ms": 26.4,
+    "ms": 14.8,
     "valid": true,
     "rules": [],
     "explained": false,
@@ -35,7 +35,7 @@
     "mutator": null,
     "reference_rules": [],
     "ok": true,
-    "ms": 13.8,
+    "ms": 17.0,
     "valid": true,
     "rules": [],
     "explained": false,
@@ -49,7 +49,7 @@
     "mutator": null,
     "reference_rules": [],
     "ok": true,
-    "ms": 33.8,
+    "ms": 11.6,
     "valid": true,
     "rules": [],
     "explained": false,
@@ -63,7 +63,7 @@
     "mutator": null,
     "reference_rules": [],
     "ok": true,
-    "ms": 25.7,
+    "ms": 72.7,
     "valid": true,
     "rules": [],
     "explained": false,
@@ -77,7 +77,7 @@
     "mutator": null,
     "reference_rules": [],
     "ok": true,
-    "ms": 43.5,
+    "ms": 34.7,
     "valid": false,
     "rules": [],
     "explained": true,
@@ -91,7 +91,7 @@
     "mutator": null,
     "reference_rules": [],
     "ok": true,
-    "ms": 24.8,
+    "ms": 16.4,
     "valid": false,
     "rules": [],
     "explained": true,
@@ -105,7 +105,7 @@
     "mutator": null,
     "reference_rules": [],
     "ok": true,
-    "ms": 77.5,
+    "ms": 156.0,
     "valid": false,
     "rules": [],
     "explained": true,
@@ -119,7 +119,7 @@
     "mutator": null,
     "reference_rules": [],
     "ok": true,
-    "ms": 28.1,
+    "ms": 22.3,
     "valid": false,
     "rules": [],
     "explained": true,
@@ -133,7 +133,7 @@
     "mutator": null,
     "reference_rules": [],
     "ok": true,
-    "ms": 17.0,
+    "ms": 15.4,
     "valid": false,
     "rules": [],
     "explained": true,
@@ -149,7 +149,7 @@
       "cvc-complex-type.2.4.a"
     ],
     "ok": true,
-    "ms": 23.3,
+    "ms": 9.3,
     "valid": true,
     "rules": [],
     "explained": false,
@@ -165,7 +165,7 @@
       "cvc-complex-type.2.4.a"
     ],
     "ok": true,
-    "ms": 14.5,
+    "ms": 9.2,
     "valid": false,
     "rules": [],
     "explained": true,
@@ -181,7 +181,7 @@
       "BR-05"
     ],
     "ok": true,
-    "ms": 17.2,
+    "ms": 8.2,
     "valid": true,
     "rules": [],
     "explained": false,
@@ -197,7 +197,7 @@
       "BR-DE-15"
     ],
     "ok": true,
-    "ms": 13.2,
+    "ms": 9.2,
     "valid": true,
     "rules": [],
     "explained": false,
@@ -213,7 +213,7 @@
       "BR-06"
     ],
     "ok": true,
-    "ms": 9.5,
+    "ms": 16.0,
     "valid": true,
     "rules": [],
     "explained": false,
@@ -230,7 +230,7 @@
       "PEPPOL-EN16931-R008"
     ],
     "ok": true,
-    "ms": 11.0,
+    "ms": 8.0,
     "valid": true,
     "rules": [],
     "explained": false,
@@ -246,7 +246,7 @@
       "BR-DE-2"
     ],
     "ok": true,
-    "ms": 8.0,
+    "ms": 22.6,
     "valid": true,
     "rules": [],
     "explained": false,
@@ -262,7 +262,7 @@
       "BR-DE-1"
     ],
     "ok": true,
-    "ms": 15.7,
+    "ms": 8.8,
     "valid": true,
     "rules": [],
     "explained": false,
@@ -279,7 +279,7 @@
       "BR-CO-13"
     ],
     "ok": true,
-    "ms": 10.3,
+    "ms": 15.6,
     "valid": true,
     "rules": [],
     "explained": false,
@@ -295,7 +295,7 @@
       "BR-CO-10"
     ],
     "ok": true,
-    "ms": 17.6,
+    "ms": 6.3,
     "valid": true,
     "rules": [],
     "explained": true,
@@ -312,7 +312,7 @@
       "BR-CO-15"
     ],
     "ok": true,
-    "ms": 20.8,
+    "ms": 10.5,
     "valid": true,
     "rules": [],
     "explained": true,
@@ -329,7 +329,7 @@
       "BR-CO-16"
     ],
     "ok": true,
-    "ms": 18.0,
+    "ms": 10.5,
     "valid": false,
     "rules": [],
     "explained": true,
@@ -346,7 +346,7 @@
       "BR-CO-15"
     ],
     "ok": true,
-    "ms": 16.4,
+    "ms": 6.1,
     "valid": true,
     "rules": [],
     "explained": false,
@@ -362,7 +362,7 @@
       "BR-CL-01"
     ],
     "ok": true,
-    "ms": 8.7,
+    "ms": 6.3,
     "valid": true,
     "rules": [],
     "explained": false,
@@ -378,7 +378,7 @@
       "BR-CL-14"
     ],
     "ok": true,
-    "ms": 26.7,
+    "ms": 6.3,
     "valid": true,
     "rules": [],
     "explained": false,
@@ -395,7 +395,7 @@
       "BR-S-08"
     ],
     "ok": true,
-    "ms": 11.4,
+    "ms": 10.7,
     "valid": true,
     "rules": [],
     "explained": false,
@@ -412,7 +412,7 @@
       "cvc-datatype-valid.1.2.1"
     ],
     "ok": true,
-    "ms": 10.6,
+    "ms": 10.1,
     "valid": true,
     "rules": [],
     "explained": false,
@@ -428,7 +428,7 @@
       "generic-error"
     ],
     "ok": true,
-    "ms": 7.3,
+    "ms": 7.5,
     "valid": true,
     "rules": [],
     "explained": false,
@@ -444,7 +444,7 @@
       "cvc-complex-type.2.4.a"
     ],
     "ok": true,
-    "ms": 6.0,
+    "ms": 5.8,
     "valid": true,
     "rules": [],
     "explained": false,
@@ -460,7 +460,7 @@
       "cvc-complex-type.2.4.a"
     ],
     "ok": true,
-    "ms": 8.4,
+    "ms": 12.3,
     "valid": false,
     "rules": [],
     "explained": true,
@@ -476,7 +476,7 @@
       "BR-05"
     ],
     "ok": true,
-    "ms": 20.0,
+    "ms": 12.9,
     "valid": true,
     "rules": [],
     "explained": false,
@@ -492,7 +492,7 @@
       "BR-DE-15"
     ],
     "ok": true,
-    "ms": 21.4,
+    "ms": 13.1,
     "valid": true,
     "rules": [],
     "explained": false,
@@ -511,7 +511,7 @@
       "UBL-SR-21"
     ],
     "ok": true,
-    "ms": 14.2,
+    "ms": 6.3,
     "valid": true,
     "rules": [],
     "explained": false,
@@ -528,7 +528,7 @@
       "PEPPOL-EN16931-R008"
     ],
     "ok": true,
-    "ms": 9.6,
+    "ms": 9.9,
     "valid": true,
     "rules": [],
     "explained": false,
@@ -544,7 +544,7 @@
       "BR-DE-2"
     ],
     "ok": true,
-    "ms": 23.3,
+    "ms": 6.0,
     "valid": true,
     "rules": [],
     "explained": false,
@@ -560,7 +560,7 @@
       "BR-DE-1"
     ],
     "ok": true,
-    "ms": 34.2,
+    "ms": 7.2,
     "valid": true,
     "rules": [],
     "explained": false,
@@ -577,7 +577,7 @@
       "BR-CO-13"
     ],
     "ok": true,
-    "ms": 26.1,
+    "ms": 8.3,
     "valid": true,
     "rules": [],
     "explained": false,
@@ -594,7 +594,7 @@
       "BR-S-08"
     ],
     "ok": true,
-    "ms": 21.0,
+    "ms": 9.4,
     "valid": true,
     "rules": [],
     "explained": true,
@@ -611,7 +611,7 @@
       "BR-CO-15"
     ],
     "ok": true,
-    "ms": 18.6,
+    "ms": 9.4,
     "valid": true,
     "rules": [],
     "explained": true,
@@ -628,7 +628,7 @@
       "BR-CO-16"
     ],
     "ok": true,
-    "ms": 13.8,
+    "ms": 6.9,
     "valid": false,
     "rules": [],
     "explained": true,
@@ -645,7 +645,7 @@
       "BR-CO-15"
     ],
     "ok": true,
-    "ms": 11.6,
+    "ms": 5.8,
     "valid": true,
     "rules": [],
     "explained": false,
@@ -661,7 +661,7 @@
       "BR-CL-01"
     ],
     "ok": true,
-    "ms": 21.3,
+    "ms": 4.8,
     "valid": true,
     "rules": [],
     "explained": false,
@@ -677,7 +677,7 @@
       "BR-CL-14"
     ],
     "ok": true,
-    "ms": 8.2,
+    "ms": 17.0,
     "valid": true,
     "rules": [],
     "explained": false,
@@ -695,7 +695,7 @@
       "BR-S-08"
     ],
     "ok": true,
-    "ms": 9.0,
+    "ms": 7.3,
     "valid": true,
     "rules": [],
     "explained": false,
@@ -712,7 +712,7 @@
       "cvc-datatype-valid.1.2.1"
     ],
     "ok": true,
-    "ms": 10.5,
+    "ms": 18.4,
     "valid": true,
     "rules": [],
     "explained": false,
@@ -728,7 +728,7 @@
       "generic-error"
     ],
     "ok": true,
-    "ms": 36.3,
+    "ms": 34.7,
     "valid": true,
     "rules": [],
     "explained": false,
@@ -744,7 +744,7 @@
       "cvc-complex-type.2.4.a"
     ],
     "ok": true,
-    "ms": 29.3,
+    "ms": 35.9,
     "valid": true,
     "rules": [],
     "explained": false,
@@ -760,7 +760,7 @@
       "cvc-complex-type.2.4.a"
     ],
     "ok": true,
-    "ms": 27.0,
+    "ms": 27.6,
     "valid": false,
     "rules": [],
     "explained": true,
@@ -776,7 +776,7 @@
       "BR-05"
     ],
     "ok": true,
-    "ms": 24.5,
+    "ms": 32.6,
     "valid": true,
     "rules": [],
     "explained": false,
@@ -792,7 +792,7 @@
       "BR-DE-15"
     ],
     "ok": true,
-    "ms": 19.8,
+    "ms": 13.0,
     "valid": true,
     "rules": [],
     "explained": false,
@@ -808,7 +808,7 @@
       "BR-06"
     ],
     "ok": true,
-    "ms": 29.6,
+    "ms": 16.9,
     "valid": true,
     "rules": [],
     "explained": false,
@@ -825,7 +825,7 @@
       "PEPPOL-EN16931-R008"
     ],
     "ok": true,
-    "ms": 30.1,
+    "ms": 11.3,
     "valid": true,
     "rules": [],
     "explained": false,
@@ -841,7 +841,7 @@
       "BR-DE-2"
     ],
     "ok": true,
-    "ms": 29.2,
+    "ms": 8.5,
     "valid": true,
     "rules": [],
     "explained": false,
@@ -857,7 +857,7 @@
       "BR-DE-1"
     ],
     "ok": true,
-    "ms": 21.4,
+    "ms": 6.3,
     "valid": true,
     "rules": [],
     "explained": false,
@@ -874,7 +874,7 @@
       "BR-CO-13"
     ],
     "ok": true,
-    "ms": 17.8,
+    "ms": 7.3,
     "valid": true,
     "rules": [],
     "explained": false,
@@ -890,7 +890,7 @@
       "BR-CO-10"
     ],
     "ok": true,
-    "ms": 12.0,
+    "ms": 5.2,
     "valid": true,
     "rules": [],
     "explained": true,
@@ -907,7 +907,7 @@
       "BR-CO-15"
     ],
     "ok": true,
-    "ms": 8.0,
+    "ms": 5.1,
     "valid": true,
     "rules": [],
     "explained": true,
@@ -924,7 +924,7 @@
       "BR-CO-16"
     ],
     "ok": true,
-    "ms": 6.1,
+    "ms": 6.0,
     "valid": false,
     "rules": [],
     "explained": true,
@@ -941,7 +941,7 @@
       "BR-CO-15"
     ],
     "ok": true,
-    "ms": 8.6,
+    "ms": 9.4,
     "valid": true,
     "rules": [],
     "explained": false,
@@ -957,7 +957,7 @@
       "BR-CL-01"
     ],
     "ok": true,
-    "ms": 7.4,
+    "ms": 13.8,
     "valid": true,
     "rules": [],
     "explained": false,
@@ -990,7 +990,7 @@
       "BR-S-08"
     ],
     "ok": true,
-    "ms": 8.8,
+    "ms": 7.9,
     "valid": true,
     "rules": [],
     "explained": false,
@@ -1007,7 +1007,7 @@
       "cvc-datatype-valid.1.2.1"
     ],
     "ok": true,
-    "ms": 10.6,
+    "ms": 8.4,
     "valid": true,
     "rules": [],
     "explained": false,
@@ -1023,7 +1023,7 @@
       "generic-error"
     ],
     "ok": true,
-    "ms": 12.9,
+    "ms": 6.8,
     "valid": true,
     "rules": [],
     "explained": false,
@@ -1039,7 +1039,7 @@
       "cvc-complex-type.2.4.a"
     ],
     "ok": true,
-    "ms": 8.7,
+    "ms": 7.8,
     "valid": true,
     "rules": [],
     "explained": false,
@@ -1055,7 +1055,7 @@
       "cvc-complex-type.2.4.a"
     ],
     "ok": true,
-    "ms": 7.4,
+    "ms": 7.6,
     "valid": false,
     "rules": [],
     "explained": true,
@@ -1071,7 +1071,7 @@
       "BR-05"
     ],
     "ok": true,
-    "ms": 5.9,
+    "ms": 8.1,
     "valid": true,
     "rules": [],
     "explained": false,
@@ -1087,7 +1087,7 @@
       "BR-DE-15"
     ],
     "ok": true,
-    "ms": 7.2,
+    "ms": 6.8,
     "valid": true,
     "rules": [],
     "explained": false,
@@ -1103,7 +1103,7 @@
       "BR-06"
     ],
     "ok": true,
-    "ms": 7.5,
+    "ms": 9.7,
     "valid": true,
     "rules": [],
     "explained": false,
@@ -1120,7 +1120,7 @@
       "PEPPOL-EN16931-R008"
     ],
     "ok": true,
-    "ms": 6.6,
+    "ms": 14.0,
     "valid": true,
     "rules": [],
     "explained": false,
@@ -1136,7 +1136,7 @@
       "BR-DE-2"
     ],
     "ok": true,
-    "ms": 8.2,
+    "ms": 13.1,
     "valid": true,
     "rules": [],
     "explained": false,
@@ -1152,7 +1152,7 @@
       "BR-DE-1"
     ],
     "ok": true,
-    "ms": 9.0,
+    "ms": 8.8,
     "valid": true,
     "rules": [],
     "explained": false,
@@ -1169,7 +1169,7 @@
       "BR-CO-13"
     ],
     "ok": true,
-    "ms": 10.7,
+    "ms": 6.6,
     "valid": true,
     "rules": [],
     "explained": false,
@@ -1186,7 +1186,7 @@
       "BR-O-08"
     ],
     "ok": true,
-    "ms": 5.8,
+    "ms": 8.4,
     "valid": true,
     "rules": [],
     "explained": true,
@@ -1203,7 +1203,7 @@
       "BR-CO-15"
     ],
     "ok": true,
-    "ms": 7.3,
+    "ms": 5.6,
     "valid": true,
     "rules": [],
     "explained": true,
@@ -1220,7 +1220,7 @@
       "BR-CO-16"
     ],
     "ok": true,
-    "ms": 9.5,
+    "ms": 7.7,
     "valid": false,
     "rules": [],
     "explained": true,
@@ -1237,7 +1237,7 @@
       "BR-CO-15"
     ],
     "ok": true,
-    "ms": 8.2,
+    "ms": 13.7,
     "valid": true,
     "rules": [],
     "explained": false,
@@ -1253,7 +1253,7 @@
       "BR-CL-01"
     ],
     "ok": true,
-    "ms": 6.1,
+    "ms": 9.8,
     "valid": true,
     "rules": [],
     "explained": false,
@@ -1269,7 +1269,7 @@
       "BR-CL-14"
     ],
     "ok": true,
-    "ms": 7.1,
+    "ms": 11.4,
     "valid": true,
     "rules": [],
     "explained": false,
@@ -1287,7 +1287,7 @@
       "BR-O-12"
     ],
     "ok": true,
-    "ms": 5.3,
+    "ms": 6.6,
     "valid": true,
     "rules": [],
     "explained": false,
@@ -1304,7 +1304,7 @@
       "cvc-datatype-valid.1.2.1"
     ],
     "ok": true,
-    "ms": 5.4,
+    "ms": 7.8,
     "valid": true,
     "rules": [],
     "explained": false,
@@ -1320,7 +1320,7 @@
       "generic-error"
     ],
     "ok": true,
-    "ms": 6.7,
+    "ms": 6.1,
     "valid": true,
     "rules": [],
     "explained": false,
@@ -1336,7 +1336,7 @@
       "cvc-complex-type.2.4.a"
     ],
     "ok": true,
-    "ms": 11.5,
+    "ms": 8.7,
     "valid": true,
     "rules": [],
     "explained": false,
@@ -1352,7 +1352,7 @@
       "cvc-complex-type.2.4.a"
     ],
     "ok": true,
-    "ms": 9.6,
+    "ms": 7.0,
     "valid": false,
     "rules": [],
     "explained": true,
@@ -1368,7 +1368,7 @@
       "BR-05"
     ],
     "ok": true,
-    "ms": 10.1,
+    "ms": 8.6,
     "valid": true,
     "rules": [],
     "explained": false,
@@ -1384,7 +1384,7 @@
       "BR-DE-15"
     ],
     "ok": true,
-    "ms": 13.2,
+    "ms": 10.8,
     "valid": true,
     "rules": [],
     "explained": false,
@@ -1400,7 +1400,7 @@
       "BR-06"
     ],
     "ok": true,
-    "ms": 8.5,
+    "ms": 17.3,
     "valid": true,
     "rules": [],
     "explained": false,
@@ -1417,7 +1417,7 @@
       "PEPPOL-EN16931-R008"
     ],
     "ok": true,
-    "ms": 6.3,
+    "ms": 13.8,
     "valid": true,
     "rules": [],
     "explained": false,
@@ -1433,7 +1433,7 @@
       "BR-DE-2"
     ],
     "ok": true,
-    "ms": 25.5,
+    "ms": 7.7,
     "valid": true,
     "rules": [],
     "explained": false,
@@ -1450,7 +1450,7 @@
       "BR-CO-13"
     ],
     "ok": true,
-    "ms": 10.9,
+    "ms": 7.2,
     "valid": true,
     "rules": [],
     "explained": false,
@@ -1467,7 +1467,7 @@
       "BR-S-08"
     ],
     "ok": true,
-    "ms": 8.5,
+    "ms": 6.7,
     "valid": true,
     "rules": [],
     "explained": true,
@@ -1484,7 +1484,7 @@
       "BR-CO-15"
     ],
     "ok": true,
-    "ms": 7.3,
+    "ms": 10.0,
     "valid": true,
     "rules": [],
     "explained": true,
@@ -1501,7 +1501,7 @@
       "BR-CO-16"
     ],
     "ok": true,
-    "ms": 6.2,
+    "ms": 15.5,
     "valid": false,
     "rules": [],
     "explained": true,
@@ -1518,7 +1518,7 @@
       "BR-CO-15"
     ],
     "ok": true,
-    "ms": 6.0,
+    "ms": 11.4,
     "valid": true,
     "rules": [],
     "explained": false,
@@ -1534,7 +1534,7 @@
       "BR-CL-01"
     ],
     "ok": true,
-    "ms": 6.6,
+    "ms": 10.7,
     "valid": true,
     "rules": [],
     "explained": false,
@@ -1550,7 +1550,7 @@
       "BR-CL-14"
     ],
     "ok": true,
-    "ms": 9.4,
+    "ms": 17.4,
     "valid": true,
     "rules": [],
     "explained": false,
@@ -1567,7 +1567,7 @@
       "BR-S-08"
     ],
     "ok": true,
-    "ms": 16.3,
+    "ms": 8.7,
     "valid": true,
     "rules": [],
     "explained": false,
@@ -1584,7 +1584,7 @@
       "cvc-datatype-valid.1.2.1"
     ],
     "ok": true,
-    "ms": 9.3,
+    "ms": 6.0,
     "valid": true,
     "rules": [],
     "explained": false,
@@ -1600,7 +1600,7 @@
       "generic-error"
     ],
     "ok": true,
-    "ms": 11.1,
+    "ms": 7.2,
     "valid": true,
     "rules": [],
     "explained": false,
@@ -1616,7 +1616,7 @@
       "cvc-complex-type.2.4.a"
     ],
     "ok": true,
-    "ms": 27.7,
+    "ms": 16.9,
     "valid": false,
     "rules": [],
     "explained": true,
@@ -1632,7 +1632,7 @@
       "cvc-complex-type.2.4.a"
     ],
     "ok": true,
-    "ms": 28.3,
+    "ms": 14.6,
     "valid": false,
     "rules": [],
     "explained": true,
@@ -1648,7 +1648,7 @@
       "BR-05"
     ],
     "ok": true,
-    "ms": 32.7,
+    "ms": 11.2,
     "valid": false,
     "rules": [],
     "explained": true,
@@ -1664,7 +1664,7 @@
       "BR-DE-15"
     ],
     "ok": true,
-    "ms": 40.7,
+    "ms": 11.1,
     "valid": false,
     "rules": [],
     "explained": true,
@@ -1680,7 +1680,7 @@
       "BR-06"
     ],
     "ok": true,
-    "ms": 40.8,
+    "ms": 20.1,
     "valid": false,
     "rules": [],
     "explained": true,
@@ -1697,7 +1697,7 @@
       "PEPPOL-EN16931-R008"
     ],
     "ok": true,
-    "ms": 21.5,
+    "ms": 19.2,
     "valid": false,
     "rules": [],
     "explained": true,
@@ -1713,7 +1713,7 @@
       "BR-DE-2"
     ],
     "ok": true,
-    "ms": 29.8,
+    "ms": 10.9,
     "valid": false,
     "rules": [],
     "explained": true,
@@ -1729,7 +1729,7 @@
       "BR-DE-1"
     ],
     "ok": true,
-    "ms": 55.3,
+    "ms": 12.8,
     "valid": false,
     "rules": [],
     "explained": true,
@@ -1746,7 +1746,7 @@
       "BR-CO-13"
     ],
     "ok": true,
-    "ms": 20.2,
+    "ms": 12.5,
     "valid": false,
     "rules": [],
     "explained": true,
@@ -1762,7 +1762,7 @@
       "BR-CO-10"
     ],
     "ok": true,
-    "ms": 19.8,
+    "ms": 16.5,
     "valid": false,
     "rules": [],
     "explained": true,
@@ -1779,7 +1779,7 @@
       "BR-CO-15"
     ],
     "ok": true,
-    "ms": 22.2,
+    "ms": 13.1,
     "valid": false,
     "rules": [],
     "explained": true,
@@ -1797,7 +1797,7 @@
       "BR-DEX-09"
     ],
     "ok": true,
-    "ms": 24.1,
+    "ms": 12.4,
     "valid": false,
     "rules": [],
     "explained": true,
@@ -1814,7 +1814,7 @@
       "BR-CO-15"
     ],
     "ok": true,
-    "ms": 17.6,
+    "ms": 11.7,
     "valid": false,
     "rules": [],
     "explained": true,
@@ -1830,7 +1830,7 @@
       "BR-CL-01"
     ],
     "ok": true,
-    "ms": 19.1,
+    "ms": 11.1,
     "valid": false,
     "rules": [],
     "explained": true,
@@ -1846,7 +1846,7 @@
       "BR-CL-14"
     ],
     "ok": true,
-    "ms": 17.0,
+    "ms": 11.5,
     "valid": false,
     "rules": [],
     "explained": true,
@@ -1863,7 +1863,7 @@
       "PEPPOL-EN16931-R130"
     ],
     "ok": true,
-    "ms": 19.3,
+    "ms": 10.6,
     "valid": false,
     "rules": [],
     "explained": true,
@@ -1880,7 +1880,7 @@
       "BR-S-08"
     ],
     "ok": true,
-    "ms": 29.0,
+    "ms": 10.8,
     "valid": false,
     "rules": [],
     "explained": true,
@@ -1897,7 +1897,7 @@
       "cvc-datatype-valid.1.2.1"
     ],
     "ok": true,
-    "ms": 35.3,
+    "ms": 9.9,
     "valid": false,
     "rules": [],
     "explained": true,
@@ -1913,7 +1913,7 @@
       "generic-error"
     ],
     "ok": true,
-    "ms": 19.4,
+    "ms": 10.5,
     "valid": false,
     "rules": [],
     "explained": true,
@@ -1929,7 +1929,7 @@
       "cvc-complex-type.2.4.a"
     ],
     "ok": true,
-    "ms": 10.1,
+    "ms": 3.1,
     "valid": false,
     "rules": [],
     "explained": true,
@@ -1945,7 +1945,7 @@
       "cvc-complex-type.2.4.a"
     ],
     "ok": true,
-    "ms": 13.8,
+    "ms": 2.9,
     "valid": false,
     "rules": [],
     "explained": true,
@@ -1961,7 +1961,7 @@
       "BR-05"
     ],
     "ok": true,
-    "ms": 9.3,
+    "ms": 3.0,
     "valid": false,
     "rules": [],
     "explained": true,
@@ -1977,7 +1977,7 @@
       "BR-DE-15"
     ],
     "ok": true,
-    "ms": 5.5,
+    "ms": 2.6,
     "valid": false,
     "rules": [],
     "explained": true,
@@ -1993,7 +1993,7 @@
       "BR-06"
     ],
     "ok": true,
-    "ms": 12.5,
+    "ms": 2.9,
     "valid": false,
     "rules": [],
     "explained": true,
@@ -2010,7 +2010,7 @@
       "PEPPOL-EN16931-R008"
     ],
     "ok": true,
-    "ms": 17.3,
+    "ms": 2.5,
     "valid": false,
     "rules": [],
     "explained": true,
@@ -2026,7 +2026,7 @@
       "BR-DE-2"
     ],
     "ok": true,
-    "ms": 10.9,
+    "ms": 2.4,
     "valid": false,
     "rules": [],
     "explained": true,
@@ -2042,7 +2042,7 @@
       "BR-DE-1"
     ],
     "ok": true,
-    "ms": 18.3,
+    "ms": 2.5,
     "valid": false,
     "rules": [],
     "explained": true,
@@ -2059,7 +2059,7 @@
       "BR-CO-13"
     ],
     "ok": true,
-    "ms": 10.0,
+    "ms": 2.6,
     "valid": false,
     "rules": [],
     "explained": true,
@@ -2076,7 +2076,7 @@
       "BR-S-08"
     ],
     "ok": true,
-    "ms": 10.8,
+    "ms": 2.8,
     "valid": false,
     "rules": [],
     "explained": true,
@@ -2093,7 +2093,7 @@
       "BR-CO-15"
     ],
     "ok": true,
-    "ms": 9.6,
+    "ms": 3.2,
     "valid": false,
     "rules": [],
     "explained": true,
@@ -2111,7 +2111,7 @@
       "BR-DEX-09"
     ],
     "ok": true,
-    "ms": 7.5,
+    "ms": 3.1,
     "valid": false,
     "rules": [],
     "explained": true,
@@ -2128,7 +2128,7 @@
       "BR-CO-15"
     ],
     "ok": true,
-    "ms": 6.3,
+    "ms": 2.7,
     "valid": false,
     "rules": [],
     "explained": true,
@@ -2144,7 +2144,7 @@
       "BR-CL-01"
     ],
     "ok": true,
-    "ms": 10.9,
+    "ms": 2.7,
     "valid": false,
     "rules": [],
     "explained": true,
@@ -2160,7 +2160,7 @@
       "BR-CL-14"
     ],
     "ok": true,
-    "ms": 10.2,
+    "ms": 2.6,
     "valid": false,
     "rules": [],
     "explained": true,
@@ -2177,7 +2177,7 @@
       "BR-S-08"
     ],
     "ok": true,
-    "ms": 8.6,
+    "ms": 2.5,
     "valid": false,
     "rules": [],
     "explained": true,
@@ -2194,7 +2194,7 @@
       "cvc-datatype-valid.1.2.1"
     ],
     "ok": true,
-    "ms": 7.5,
+    "ms": 2.5,
     "valid": false,
     "rules": [],
     "explained": true,
@@ -2210,7 +2210,7 @@
       "generic-error"
     ],
     "ok": true,
-    "ms": 7.9,
+    "ms": 2.5,
     "valid": false,
     "rules": [],
     "explained": true,
@@ -2226,7 +2226,7 @@
       "cvc-complex-type.2.4.a"
     ],
     "ok": true,
-    "ms": 75.4,
+    "ms": 26.0,
     "valid": false,
     "rules": [],
     "explained": true,
@@ -2242,7 +2242,7 @@
       "cvc-complex-type.2.4.a"
     ],
     "ok": true,
-    "ms": 107.0,
+    "ms": 24.5,
     "valid": false,
     "rules": [],
     "explained": true,
@@ -2258,7 +2258,7 @@
       "BR-05"
     ],
     "ok": true,
-    "ms": 99.2,
+    "ms": 34.9,
     "valid": false,
     "rules": [],
     "explained": true,
@@ -2274,7 +2274,7 @@
       "BR-DE-15"
     ],
     "ok": true,
-    "ms": 58.6,
+    "ms": 24.8,
     "valid": false,
     "rules": [],
     "explained": true,
@@ -2290,7 +2290,7 @@
       "BR-06"
     ],
     "ok": true,
-    "ms": 70.6,
+    "ms": 24.5,
     "valid": false,
     "rules": [],
     "explained": true,
@@ -2307,7 +2307,7 @@
       "PEPPOL-EN16931-R008"
     ],
     "ok": true,
-    "ms": 64.2,
+    "ms": 24.8,
     "valid": false,
     "rules": [],
     "explained": true,
@@ -2323,7 +2323,7 @@
       "BR-DE-2"
     ],
     "ok": true,
-    "ms": 116.8,
+    "ms": 24.4,
     "valid": false,
     "rules": [],
     "explained": true,
@@ -2339,7 +2339,7 @@
       "BR-DE-1"
     ],
     "ok": true,
-    "ms": 164.7,
+    "ms": 24.5,
     "valid": false,
     "rules": [],
     "explained": true,
@@ -2356,7 +2356,7 @@
       "BR-CO-13"
     ],
     "ok": true,
-    "ms": 56.2,
+    "ms": 24.2,
     "valid": false,
     "rules": [],
     "explained": true,
@@ -2373,7 +2373,7 @@
       "BR-S-08"
     ],
     "ok": true,
-    "ms": 69.2,
+    "ms": 24.1,
     "valid": false,
     "rules": [],
     "explained": true,
@@ -2390,7 +2390,7 @@
       "BR-CO-15"
     ],
     "ok": true,
-    "ms": 150.7,
+    "ms": 23.9,
     "valid": false,
     "rules": [],
     "explained": true,
@@ -2408,7 +2408,7 @@
       "BR-DEX-09"
     ],
     "ok": true,
-    "ms": 56.8,
+    "ms": 23.7,
     "valid": false,
     "rules": [],
     "explained": true,
@@ -2425,7 +2425,7 @@
       "BR-CO-15"
     ],
     "ok": true,
-    "ms": 154.0,
+    "ms": 24.2,
     "valid": false,
     "rules": [],
     "explained": true,
@@ -2441,7 +2441,7 @@
       "BR-CL-01"
     ],
     "ok": true,
-    "ms": 66.8,
+    "ms": 23.9,
     "valid": false,
     "rules": [],
     "explained": true,
@@ -2457,7 +2457,7 @@
       "BR-CL-14"
     ],
     "ok": true,
-    "ms": 69.7,
+    "ms": 25.2,
     "valid": false,
     "rules": [],
     "explained": true,
@@ -2474,7 +2474,7 @@
       "BR-S-08"
     ],
     "ok": true,
-    "ms": 68.6,
+    "ms": 24.5,
     "valid": false,
     "rules": [],
     "explained": true,
@@ -2491,7 +2491,7 @@
       "cvc-datatype-valid.1.2.1"
     ],
     "ok": true,
-    "ms": 75.1,
+    "ms": 24.8,
     "valid": false,
     "rules": [],
     "explained": true,
@@ -2507,7 +2507,7 @@
       "generic-error"
     ],
     "ok": true,
-    "ms": 58.5,
+    "ms": 24.2,
     "valid": false,
     "rules": [],
     "explained": true,
@@ -2523,7 +2523,7 @@
       "cvc-complex-type.2.4.a"
     ],
     "ok": true,
-    "ms": 21.2,
+    "ms": 5.1,
     "valid": false,
     "rules": [],
     "explained": true,
@@ -2539,7 +2539,7 @@
       "cvc-complex-type.2.4.a"
     ],
     "ok": true,
-    "ms": 21.5,
+    "ms": 5.0,
     "valid": false,
     "rules": [],
     "explained": true,
@@ -2555,7 +2555,7 @@
       "BR-05"
     ],
     "ok": true,
-    "ms": 15.0,
+    "ms": 5.1,
     "valid": false,
     "rules": [],
     "explained": true,
@@ -2571,7 +2571,7 @@
       "BR-DE-15"
     ],
     "ok": true,
-    "ms": 13.8,
+    "ms": 5.0,
     "valid": false,
     "rules": [],
     "explained": true,
@@ -2587,7 +2587,7 @@
       "BR-06"
     ],
     "ok": true,
-    "ms": 17.1,
+    "ms": 5.3,
     "valid": false,
     "rules": [],
     "explained": true,
@@ -2604,7 +2604,7 @@
       "PEPPOL-EN16931-R008"
     ],
     "ok": true,
-    "ms": 11.2,
+    "ms": 5.1,
     "valid": false,
     "rules": [],
     "explained": true,
@@ -2620,7 +2620,7 @@
       "BR-DE-2"
     ],
     "ok": true,
-    "ms": 13.8,
+    "ms": 4.9,
     "valid": false,
     "rules": [],
     "explained": true,
@@ -2636,7 +2636,7 @@
       "BR-DE-1"
     ],
     "ok": true,
-    "ms": 16.2,
+    "ms": 5.3,
     "valid": false,
     "rules": [],
     "explained": true,
@@ -2653,7 +2653,7 @@
       "BR-CO-13"
     ],
     "ok": true,
-    "ms": 13.8,
+    "ms": 4.9,
     "valid": false,
     "rules": [],
     "explained": true,
@@ -2670,7 +2670,7 @@
       "BR-S-08"
     ],
     "ok": true,
-    "ms": 14.6,
+    "ms": 4.9,
     "valid": false,
     "rules": [],
     "explained": true,
@@ -2687,7 +2687,7 @@
       "BR-CO-15"
     ],
     "ok": true,
-    "ms": 15.3,
+    "ms": 5.1,
     "valid": false,
     "rules": [],
     "explained": true,
@@ -2705,7 +2705,7 @@
       "BR-DEX-09"
     ],
     "ok": true,
-    "ms": 20.9,
+    "ms": 4.9,
     "valid": false,
     "rules": [],
     "explained": true,
@@ -2722,7 +2722,7 @@
       "BR-CO-15"
     ],
     "ok": true,
-    "ms": 18.8,
+    "ms": 5.1,
     "valid": false,
     "rules": [],
     "explained": true,
@@ -2738,7 +2738,7 @@
       "BR-CL-01"
     ],
     "ok": true,
-    "ms": 14.3,
+    "ms": 4.9,
     "valid": false,
     "rules": [],
     "explained": true,
@@ -2754,7 +2754,7 @@
       "BR-CL-14"
     ],
     "ok": true,
-    "ms": 15.1,
+    "ms": 4.9,
     "valid": false,
     "rules": [],
     "explained": true,
@@ -2771,7 +2771,7 @@
       "BR-S-08"
     ],
     "ok": true,
-    "ms": 24.0,
+    "ms": 4.9,
     "valid": false,
     "rules": [],
     "explained": true,
@@ -2788,7 +2788,7 @@
       "cvc-datatype-valid.1.2.1"
     ],
     "ok": true,
-    "ms": 24.4,
+    "ms": 4.9,
     "valid": false,
     "rules": [],
     "explained": true,
@@ -2804,7 +2804,7 @@
       "generic-error"
     ],
     "ok": true,
-    "ms": 24.5,
+    "ms": 5.1,
     "valid": false,
     "rules": [],
     "explained": true,
@@ -2820,7 +2820,7 @@
       "cvc-complex-type.2.4.a"
     ],
     "ok": true,
-    "ms": 18.8,
+    "ms": 2.6,
     "valid": false,
     "rules": [],
     "explained": true,
@@ -2836,7 +2836,7 @@
       "cvc-complex-type.2.4.a"
     ],
     "ok": true,
-    "ms": 14.9,
+    "ms": 2.5,
     "valid": false,
     "rules": [],
     "explained": true,
@@ -2854,7 +2854,7 @@
       "BR-DEX-14"
     ],
     "ok": true,
-    "ms": 21.5,
+    "ms": 3.6,
     "valid": false,
     "rules": [],
     "explained": true,
@@ -2871,7 +2871,7 @@
       "BR-DE-15"
     ],
     "ok": true,
-    "ms": 12.9,
+    "ms": 2.7,
     "valid": false,
     "rules": [],
     "explained": true,
@@ -2888,7 +2888,7 @@
       "BR-CO-16"
     ],
     "ok": true,
-    "ms": 10.2,
+    "ms": 2.7,
     "valid": false,
     "rules": [],
     "explained": true,
@@ -2906,7 +2906,7 @@
       "PEPPOL-EN16931-R008"
     ],
     "ok": true,
-    "ms": 8.5,
+    "ms": 2.8,
     "valid": false,
     "rules": [],
     "explained": true,
@@ -2923,7 +2923,7 @@
       "BR-DE-2"
     ],
     "ok": true,
-    "ms": 29.5,
+    "ms": 3.4,
     "valid": false,
     "rules": [],
     "explained": true,
@@ -2940,7 +2940,7 @@
       "BR-DE-1"
     ],
     "ok": true,
-    "ms": 48.1,
+    "ms": 3.1,
     "valid": false,
     "rules": [],
     "explained": true,
@@ -2958,7 +2958,7 @@
       "BR-CO-16"
     ],
     "ok": true,
-    "ms": 30.6,
+    "ms": 2.7,
     "valid": false,
     "rules": [],
     "explained": true,
@@ -2975,7 +2975,7 @@
       "BR-CO-16"
     ],
     "ok": true,
-    "ms": 10.7,
+    "ms": 2.6,
     "valid": false,
     "rules": [],
     "explained": true,
@@ -2993,7 +2993,7 @@
       "BR-CO-16"
     ],
     "ok": true,
-    "ms": 10.0,
+    "ms": 2.5,
     "valid": false,
     "rules": [],
     "explained": true,
@@ -3011,7 +3011,7 @@
       "BR-DEX-09"
     ],
     "ok": true,
-    "ms": 7.9,
+    "ms": 2.5,
     "valid": false,
     "rules": [],
     "explained": true,
@@ -3030,7 +3030,7 @@
       "BR-DEX-14"
     ],
     "ok": true,
-    "ms": 7.7,
+    "ms": 2.6,
     "valid": false,
     "rules": [],
     "explained": true,
@@ -3047,7 +3047,7 @@
       "BR-CO-16"
     ],
     "ok": true,
-    "ms": 9.1,
+    "ms": 2.5,
     "valid": false,
     "rules": [],
     "explained": true,
@@ -3064,7 +3064,7 @@
       "BR-CO-16"
     ],
     "ok": true,
-    "ms": 8.5,
+    "ms": 2.6,
     "valid": false,
     "rules": [],
     "explained": true,
@@ -3082,7 +3082,7 @@
       "BR-S-08"
     ],
     "ok": true,
-    "ms": 12.5,
+    "ms": 2.7,
     "valid": false,
     "rules": [],
     "explained": true,
@@ -3099,7 +3099,7 @@
       "cvc-datatype-valid.1.2.1"
     ],
     "ok": true,
-    "ms": 6.5,
+    "ms": 2.6,
     "valid": false,
     "rules": [],
     "explained": true,
@@ -3115,7 +3115,7 @@
       "generic-error"
     ],
     "ok": true,
-    "ms": 9.7,
+    "ms": 2.7,
     "valid": false,
     "rules": [],
     "explained": true,
@@ -3129,7 +3129,7 @@
     "mutator": null,
     "reference_rules": [],
     "ok": true,
-    "ms": 8.2,
+    "ms": 2.1,
     "valid": false,
     "rules": [
       "BR-DE-17"
@@ -3145,7 +3145,7 @@
     "mutator": null,
     "reference_rules": [],
     "ok": true,
-    "ms": 22.3,
+    "ms": 1.6,
     "valid": true,
     "rules": [],
     "explained": false,
@@ -3159,7 +3159,7 @@
     "mutator": null,
     "reference_rules": [],
     "ok": true,
-    "ms": 20.6,
+    "ms": 2.6,
     "valid": false,
     "rules": [
       "BR-DE-07"
@@ -3175,7 +3175,7 @@
     "mutator": null,
     "reference_rules": [],
     "ok": true,
-    "ms": 17.8,
+    "ms": 1.9,
     "valid": false,
     "rules": [
       "BR-DE-17"
@@ -3191,7 +3191,7 @@
     "mutator": null,
     "reference_rules": [],
     "ok": true,
-    "ms": 25.1,
+    "ms": 2.1,
     "valid": false,
     "rules": [
       "BR-DE-01",
@@ -3208,7 +3208,7 @@
     "mutator": null,
     "reference_rules": [],
     "ok": true,
-    "ms": 23.4,
+    "ms": 3.7,
     "valid": false,
     "rules": [
       "BR-DE-17"
@@ -3224,7 +3224,7 @@
     "mutator": null,
     "reference_rules": [],
     "ok": true,
-    "ms": 16.3,
+    "ms": 2.5,
     "valid": false,
     "rules": [
       "BR-DE-17"
@@ -3240,7 +3240,7 @@
     "mutator": null,
     "reference_rules": [],
     "ok": true,
-    "ms": 61.3,
+    "ms": 8.9,
     "valid": false,
     "rules": [
       "BR-DE-17"
@@ -3256,7 +3256,7 @@
     "mutator": null,
     "reference_rules": [],
     "ok": true,
-    "ms": 56.9,
+    "ms": 3.2,
     "valid": true,
     "rules": [],
     "explained": false,
@@ -3270,7 +3270,7 @@
     "mutator": null,
     "reference_rules": [],
     "ok": true,
-    "ms": 10.3,
+    "ms": 1.8,
     "valid": false,
     "rules": [
       "BR-DE-17"
@@ -3288,7 +3288,7 @@
       "cvc-complex-type.2.4.a"
     ],
     "ok": true,
-    "ms": 15.6,
+    "ms": 1.8,
     "valid": false,
     "rules": [
       "BR-01",
@@ -3307,7 +3307,7 @@
       "cvc-complex-type.2.4.a"
     ],
     "ok": true,
-    "ms": 17.3,
+    "ms": 3.1,
     "valid": false,
     "rules": [
       "BR-02",
@@ -3326,7 +3326,7 @@
       "BR-05"
     ],
     "ok": true,
-    "ms": 12.0,
+    "ms": 2.3,
     "valid": false,
     "rules": [
       "BR-DE-17"
@@ -3344,7 +3344,7 @@
       "BR-DE-15"
     ],
     "ok": true,
-    "ms": 4.9,
+    "ms": 1.4,
     "valid": false,
     "rules": [
       "BR-DE-13",
@@ -3363,7 +3363,7 @@
       "BR-06"
     ],
     "ok": true,
-    "ms": 7.1,
+    "ms": 1.2,
     "valid": false,
     "rules": [
       "BR-DE-17"
@@ -3382,7 +3382,7 @@
       "PEPPOL-EN16931-R008"
     ],
     "ok": true,
-    "ms": 10.5,
+    "ms": 1.2,
     "valid": false,
     "rules": [
       "BR-DE-17"
@@ -3400,7 +3400,7 @@
       "BR-DE-2"
     ],
     "ok": true,
-    "ms": 5.1,
+    "ms": 1.1,
     "valid": false,
     "rules": [
       "BR-DE-03",
@@ -3421,7 +3421,7 @@
       "BR-DE-1"
     ],
     "ok": true,
-    "ms": 7.9,
+    "ms": 1.2,
     "valid": false,
     "rules": [
       "BR-DE-01",
@@ -3442,7 +3442,7 @@
       "BR-CO-13"
     ],
     "ok": true,
-    "ms": 6.8,
+    "ms": 1.1,
     "valid": false,
     "rules": [
       "BR-DE-17"
@@ -3460,7 +3460,7 @@
       "BR-CO-10"
     ],
     "ok": true,
-    "ms": 9.8,
+    "ms": 1.2,
     "valid": false,
     "rules": [
       "BR-DE-17"
@@ -3479,7 +3479,7 @@
       "BR-CO-15"
     ],
     "ok": true,
-    "ms": 9.4,
+    "ms": 1.3,
     "valid": false,
     "rules": [
       "BR-DE-17"
@@ -3498,7 +3498,7 @@
       "BR-CO-16"
     ],
     "ok": true,
-    "ms": 6.3,
+    "ms": 1.7,
     "valid": false,
     "rules": [
       "BR-DE-17"
@@ -3517,7 +3517,7 @@
       "BR-CO-15"
     ],
     "ok": true,
-    "ms": 13.6,
+    "ms": 1.0,
     "valid": false,
     "rules": [
       "BR-DE-17"
@@ -3535,7 +3535,7 @@
       "BR-CL-01"
     ],
     "ok": true,
-    "ms": 11.6,
+    "ms": 1.1,
     "valid": false,
     "rules": [
       "BR-DE-17"
@@ -3553,7 +3553,7 @@
       "BR-CL-14"
     ],
     "ok": true,
-    "ms": 7.4,
+    "ms": 1.1,
     "valid": true,
     "rules": [],
     "explained": false,
@@ -3570,7 +3570,7 @@
       "BR-S-08"
     ],
     "ok": true,
-    "ms": 3.8,
+    "ms": 0.9,
     "valid": false,
     "rules": [
       "BR-DE-17"
@@ -3589,7 +3589,7 @@
       "cvc-datatype-valid.1.2.1"
     ],
     "ok": true,
-    "ms": 7.7,
+    "ms": 1.1,
     "valid": false,
     "rules": [
       "BR-DE-17"
@@ -3607,7 +3607,7 @@
       "generic-error"
     ],
     "ok": true,
-    "ms": 5.9,
+    "ms": 1.0,
     "valid": false,
     "rules": [
       "BR-DE-17"
@@ -3625,7 +3625,7 @@
       "cvc-complex-type.2.4.a"
     ],
     "ok": true,
-    "ms": 6.9,
+    "ms": 0.9,
     "valid": false,
     "rules": [
       "BR-01"
@@ -3643,7 +3643,7 @@
       "cvc-complex-type.2.4.a"
     ],
     "ok": true,
-    "ms": 8.1,
+    "ms": 0.9,
     "valid": false,
     "rules": [
       "BR-02"
@@ -3661,7 +3661,7 @@
       "BR-05"
     ],
     "ok": true,
-    "ms": 7.7,
+    "ms": 0.9,
     "valid": true,
     "rules": [],
     "explained": false,
@@ -3677,7 +3677,7 @@
       "BR-DE-15"
     ],
     "ok": true,
-    "ms": 10.1,
+    "ms": 0.9,
     "valid": false,
     "rules": [
       "BR-DE-13"
@@ -3698,7 +3698,7 @@
       "UBL-SR-21"
     ],
     "ok": true,
-    "ms": 7.0,
+    "ms": 1.9,
     "valid": true,
     "rules": [],
     "explained": false,
@@ -3715,7 +3715,7 @@
       "PEPPOL-EN16931-R008"
     ],
     "ok": true,
-    "ms": 10.0,
+    "ms": 1.3,
     "valid": true,
     "rules": [],
     "explained": false,
@@ -3731,7 +3731,7 @@
       "BR-DE-2"
     ],
     "ok": true,
-    "ms": 5.0,
+    "ms": 2.7,
     "valid": false,
     "rules": [
       "BR-DE-03",
@@ -3751,7 +3751,7 @@
       "BR-DE-1"
     ],
     "ok": true,
-    "ms": 15.3,
+    "ms": 1.2,
     "valid": false,
     "rules": [
       "BR-DE-01",
@@ -3771,7 +3771,7 @@
       "BR-CO-13"
     ],
     "ok": true,
-    "ms": 4.6,
+    "ms": 1.1,
     "valid": true,
     "rules": [],
     "explained": false,
@@ -3788,7 +3788,7 @@
       "BR-S-08"
     ],
     "ok": true,
-    "ms": 3.1,
+    "ms": 0.9,
     "valid": true,
     "rules": [],
     "explained": false,
@@ -3805,7 +3805,7 @@
       "BR-CO-15"
     ],
     "ok": true,
-    "ms": 6.8,
+    "ms": 0.8,
     "valid": true,
     "rules": [],
     "explained": false,
@@ -3822,7 +3822,7 @@
       "BR-CO-16"
     ],
     "ok": true,
-    "ms": 3.9,
+    "ms": 0.8,
     "valid": true,
     "rules": [],
     "explained": false,
@@ -3839,7 +3839,7 @@
       "BR-CO-15"
     ],
     "ok": true,
-    "ms": 8.9,
+    "ms": 1.1,
     "valid": true,
     "rules": [],
     "explained": false,
@@ -3855,7 +3855,7 @@
       "BR-CL-01"
     ],
     "ok": true,
-    "ms": 5.5,
+    "ms": 1.0,
     "valid": true,
     "rules": [],
     "explained": false,
@@ -3871,7 +3871,7 @@
       "BR-CL-14"
     ],
     "ok": true,
-    "ms": 7.7,
+    "ms": 1.2,
     "valid": true,
     "rules": [],
     "explained": false,
@@ -3889,7 +3889,7 @@
       "BR-S-08"
     ],
     "ok": true,
-    "ms": 10.3,
+    "ms": 0.9,
     "valid": true,
     "rules": [],
     "explained": false,
@@ -3906,7 +3906,7 @@
       "cvc-datatype-valid.1.2.1"
     ],
     "ok": true,
-    "ms": 11.9,
+    "ms": 0.9,
     "valid": true,
     "rules": [],
     "explained": false,
@@ -3922,7 +3922,7 @@
       "generic-error"
     ],
     "ok": true,
-    "ms": 7.1,
+    "ms": 1.8,
     "valid": true,
     "rules": [],
     "explained": false,
@@ -3938,7 +3938,7 @@
       "cvc-complex-type.2.4.a"
     ],
     "ok": true,
-    "ms": 9.0,
+    "ms": 1.1,
     "valid": false,
     "rules": [
       "BR-01",
@@ -3957,7 +3957,7 @@
       "cvc-complex-type.2.4.a"
     ],
     "ok": true,
-    "ms": 5.5,
+    "ms": 1.1,
     "valid": false,
     "rules": [
       "BR-02",
@@ -3976,7 +3976,7 @@
       "BR-05"
     ],
     "ok": true,
-    "ms": 6.0,
+    "ms": 0.9,
     "valid": false,
     "rules": [
       "BR-DE-07"
@@ -3994,7 +3994,7 @@
       "BR-DE-15"
     ],
     "ok": true,
-    "ms": 9.9,
+    "ms": 1.0,
     "valid": false,
     "rules": [
       "BR-DE-07",
@@ -4013,7 +4013,7 @@
       "BR-06"
     ],
     "ok": true,
-    "ms": 4.4,
+    "ms": 1.0,
     "valid": false,
     "rules": [
       "BR-DE-07"
@@ -4032,7 +4032,7 @@
       "PEPPOL-EN16931-R008"
     ],
     "ok": true,
-    "ms": 5.4,
+    "ms": 0.9,
     "valid": false,
     "rules": [
       "BR-DE-07"
@@ -4050,7 +4050,7 @@
       "BR-DE-2"
     ],
     "ok": true,
-    "ms": 6.6,
+    "ms": 1.0,
     "valid": false,
     "rules": [
       "BR-DE-03",
@@ -4071,7 +4071,7 @@
       "BR-DE-1"
     ],
     "ok": true,
-    "ms": 10.5,
+    "ms": 1.0,
     "valid": false,
     "rules": [
       "BR-DE-01",
@@ -4092,7 +4092,7 @@
       "BR-CO-13"
     ],
     "ok": true,
-    "ms": 6.3,
+    "ms": 1.0,
     "valid": false,
     "rules": [
       "BR-DE-07"
@@ -4110,7 +4110,7 @@
       "BR-CO-10"
     ],
     "ok": true,
-    "ms": 8.3,
+    "ms": 1.0,
     "valid": false,
     "rules": [
       "BR-DE-07"
@@ -4129,7 +4129,7 @@
       "BR-CO-15"
     ],
     "ok": true,
-    "ms": 4.4,
+    "ms": 0.9,
     "valid": false,
     "rules": [
       "BR-DE-07"
@@ -4148,7 +4148,7 @@
       "BR-CO-16"
     ],
     "ok": true,
-    "ms": 11.0,
+    "ms": 0.9,
     "valid": false,
     "rules": [
       "BR-DE-07"
@@ -4167,7 +4167,7 @@
       "BR-CO-15"
     ],
     "ok": true,
-    "ms": 4.6,
+    "ms": 1.2,
     "valid": false,
     "rules": [
       "BR-DE-07"
@@ -4185,7 +4185,7 @@
       "BR-CL-01"
     ],
     "ok": true,
-    "ms": 3.1,
+    "ms": 1.3,
     "valid": false,
     "rules": [
       "BR-DE-07"
@@ -4203,7 +4203,7 @@
       "BR-CL-14"
     ],
     "ok": true,
-    "ms": 6.2,
+    "ms": 1.0,
     "valid": false,
     "rules": [
       "BR-DE-07"
@@ -4222,7 +4222,7 @@
       "BR-S-08"
     ],
     "ok": true,
-    "ms": 6.5,
+    "ms": 1.0,
     "valid": false,
     "rules": [
       "BR-DE-07"
@@ -4241,7 +4241,7 @@
       "cvc-datatype-valid.1.2.1"
     ],
     "ok": true,
-    "ms": 29.2,
+    "ms": 0.9,
     "valid": false,
     "rules": [
       "BR-DE-07"
@@ -4259,7 +4259,7 @@
       "generic-error"
     ],
     "ok": true,
-    "ms": 10.4,
+    "ms": 0.9,
     "valid": false,
     "rules": [
       "BR-DE-07"
@@ -4277,7 +4277,7 @@
       "cvc-complex-type.2.4.a"
     ],
     "ok": true,
-    "ms": 16.5,
+    "ms": 0.8,
     "valid": false,
     "rules": [
       "BR-01",
@@ -4296,7 +4296,7 @@
       "cvc-complex-type.2.4.a"
     ],
     "ok": true,
-    "ms": 27.8,
+    "ms": 0.8,
     "valid": false,
     "rules": [
       "BR-02",
@@ -4315,7 +4315,7 @@
       "BR-05"
     ],
     "ok": true,
-    "ms": 17.1,
+    "ms": 0.8,
     "valid": false,
     "rules": [
       "BR-DE-17"
@@ -4333,7 +4333,7 @@
       "BR-DE-15"
     ],
     "ok": true,
-    "ms": 5.9,
+    "ms": 0.8,
     "valid": false,
     "rules": [
       "BR-DE-13",
@@ -4352,7 +4352,7 @@
       "BR-06"
     ],
     "ok": true,
-    "ms": 104.5,
+    "ms": 0.9,
     "valid": false,
     "rules": [
       "BR-DE-17"
@@ -4371,7 +4371,7 @@
       "PEPPOL-EN16931-R008"
     ],
     "ok": true,
-    "ms": 31.2,
+    "ms": 0.8,
     "valid": false,
     "rules": [
       "BR-DE-17"
@@ -4389,7 +4389,7 @@
       "BR-DE-2"
     ],
     "ok": true,
-    "ms": 6.2,
+    "ms": 0.8,
     "valid": false,
     "rules": [
       "BR-DE-03",
@@ -4410,7 +4410,7 @@
       "BR-DE-1"
     ],
     "ok": true,
-    "ms": 4.4,
+    "ms": 0.8,
     "valid": false,
     "rules": [
       "BR-DE-01",
@@ -4431,7 +4431,7 @@
       "BR-CO-13"
     ],
     "ok": true,
-    "ms": 24.5,
+    "ms": 0.8,
     "valid": false,
     "rules": [
       "BR-DE-17"
@@ -4450,7 +4450,7 @@
       "BR-O-08"
     ],
     "ok": true,
-    "ms": 15.1,
+    "ms": 0.7,
     "valid": false,
     "rules": [
       "BR-DE-17"
@@ -4469,7 +4469,7 @@
       "BR-CO-15"
     ],
     "ok": true,
-    "ms": 17.6,
+    "ms": 0.7,
     "valid": false,
     "rules": [
       "BR-DE-17"
@@ -4488,7 +4488,7 @@
       "BR-CO-16"
     ],
     "ok": true,
-    "ms": 11.8,
+    "ms": 0.7,
     "valid": false,
     "rules": [
       "BR-DE-17"
@@ -4507,7 +4507,7 @@
       "BR-CO-15"
     ],
     "ok": true,
-    "ms": 6.3,
+    "ms": 0.7,
     "valid": false,
     "rules": [
       "BR-DE-17"
@@ -4525,7 +4525,7 @@
       "BR-CL-01"
     ],
     "ok": true,
-    "ms": 3.7,
+    "ms": 0.8,
     "valid": false,
     "rules": [
       "BR-DE-17"
@@ -4543,7 +4543,7 @@
       "BR-CL-14"
     ],
     "ok": true,
-    "ms": 3.8,
+    "ms": 0.8,
     "valid": true,
     "rules": [],
     "explained": false,
@@ -4561,7 +4561,7 @@
       "BR-O-12"
     ],
     "ok": true,
-    "ms": 3.6,
+    "ms": 0.8,
     "valid": false,
     "rules": [
       "BR-DE-17"
@@ -4580,7 +4580,7 @@
       "cvc-datatype-valid.1.2.1"
     ],
     "ok": true,
-    "ms": 3.3,
+    "ms": 0.8,
     "valid": false,
     "rules": [
       "BR-DE-17"
@@ -4598,7 +4598,7 @@
       "generic-error"
     ],
     "ok": true,
-    "ms": 2.6,
+    "ms": 0.8,
     "valid": false,
     "rules": [
       "BR-DE-17"
@@ -4616,7 +4616,7 @@
       "cvc-complex-type.2.4.a"
     ],
     "ok": true,
-    "ms": 2.6,
+    "ms": 1.2,
     "valid": false,
     "rules": [
       "BR-01",
@@ -4636,7 +4636,7 @@
       "cvc-complex-type.2.4.a"
     ],
     "ok": true,
-    "ms": 2.6,
+    "ms": 1.1,
     "valid": false,
     "rules": [
       "BR-02",
@@ -4656,7 +4656,7 @@
       "BR-05"
     ],
     "ok": true,
-    "ms": 4.9,
+    "ms": 1.1,
     "valid": false,
     "rules": [
       "BR-DE-01",
@@ -4675,7 +4675,7 @@
       "BR-DE-15"
     ],
     "ok": true,
-    "ms": 5.7,
+    "ms": 2.1,
     "valid": false,
     "rules": [
       "BR-DE-01",
@@ -4695,7 +4695,7 @@
       "BR-06"
     ],
     "ok": true,
-    "ms": 4.3,
+    "ms": 1.3,
     "valid": false,
     "rules": [
       "BR-DE-01",
@@ -4715,7 +4715,7 @@
       "PEPPOL-EN16931-R008"
     ],
     "ok": true,
-    "ms": 5.9,
+    "ms": 1.1,
     "valid": false,
     "rules": [
       "BR-DE-01",
@@ -4734,7 +4734,7 @@
       "BR-DE-2"
     ],
     "ok": true,
-    "ms": 7.0,
+    "ms": 1.0,
     "valid": false,
     "rules": [
       "BR-DE-01",
@@ -4757,7 +4757,7 @@
       "BR-CO-13"
     ],
     "ok": true,
-    "ms": 6.2,
+    "ms": 1.0,
     "valid": false,
     "rules": [
       "BR-DE-01",
@@ -4777,7 +4777,7 @@
       "BR-S-08"
     ],
     "ok": true,
-    "ms": 3.9,
+    "ms": 1.0,
     "valid": false,
     "rules": [
       "BR-DE-01",
@@ -4797,7 +4797,7 @@
       "BR-CO-15"
     ],
     "ok": true,
-    "ms": 5.3,
+    "ms": 1.0,
     "valid": false,
     "rules": [
       "BR-DE-01",
@@ -4817,7 +4817,7 @@
       "BR-CO-16"
     ],
     "ok": true,
-    "ms": 4.2,
+    "ms": 1.0,
     "valid": false,
     "rules": [
       "BR-DE-01",
@@ -4837,7 +4837,7 @@
       "BR-CO-15"
     ],
     "ok": true,
-    "ms": 3.7,
+    "ms": 1.3,
     "valid": false,
     "rules": [
       "BR-DE-01",
@@ -4856,7 +4856,7 @@
       "BR-CL-01"
     ],
     "ok": true,
-    "ms": 4.7,
+    "ms": 1.3,
     "valid": false,
     "rules": [
       "BR-DE-01",
@@ -4875,7 +4875,7 @@
       "BR-CL-14"
     ],
     "ok": true,
-    "ms": 5.6,
+    "ms": 1.0,
     "valid": false,
     "rules": [
       "BR-DE-01",
@@ -4895,7 +4895,7 @@
       "BR-S-08"
     ],
     "ok": true,
-    "ms": 7.5,
+    "ms": 1.0,
     "valid": false,
     "rules": [
       "BR-DE-01",
@@ -4915,7 +4915,7 @@
       "cvc-datatype-valid.1.2.1"
     ],
     "ok": true,
-    "ms": 7.7,
+    "ms": 0.9,
     "valid": false,
     "rules": [
       "BR-DE-01",
@@ -4934,7 +4934,7 @@
       "generic-error"
     ],
     "ok": true,
-    "ms": 4.4,
+    "ms": 1.0,
     "valid": false,
     "rules": [
       "BR-DE-01",
@@ -4953,7 +4953,7 @@
       "cvc-complex-type.2.4.a"
     ],
     "ok": true,
-    "ms": 7.3,
+    "ms": 1.6,
     "valid": false,
     "rules": [
       "BR-01",
@@ -4972,7 +4972,7 @@
       "cvc-complex-type.2.4.a"
     ],
     "ok": true,
-    "ms": 9.8,
+    "ms": 1.6,
     "valid": false,
     "rules": [
       "BR-02",
@@ -4991,7 +4991,7 @@
       "BR-05"
     ],
     "ok": true,
-    "ms": 14.9,
+    "ms": 1.6,
     "valid": false,
     "rules": [
       "BR-DE-17"
@@ -5009,7 +5009,7 @@
       "BR-DE-15"
     ],
     "ok": true,
-    "ms": 11.5,
+    "ms": 1.8,
     "valid": false,
     "rules": [
       "BR-DE-13",
@@ -5028,7 +5028,7 @@
       "BR-06"
     ],
     "ok": true,
-    "ms": 7.0,
+    "ms": 1.8,
     "valid": false,
     "rules": [
       "BR-DE-17"
@@ -5047,7 +5047,7 @@
       "PEPPOL-EN16931-R008"
     ],
     "ok": true,
-    "ms": 4.9,
+    "ms": 2.2,
     "valid": false,
     "rules": [
       "BR-DE-17"
@@ -5065,7 +5065,7 @@
       "BR-DE-2"
     ],
     "ok": true,
-    "ms": 6.3,
+    "ms": 3.2,
     "valid": false,
     "rules": [
       "BR-DE-03",
@@ -5086,7 +5086,7 @@
       "BR-DE-1"
     ],
     "ok": true,
-    "ms": 7.4,
+    "ms": 2.0,
     "valid": false,
     "rules": [
       "BR-DE-01",
@@ -5107,7 +5107,7 @@
       "BR-CO-13"
     ],
     "ok": true,
-    "ms": 12.9,
+    "ms": 1.5,
     "valid": false,
     "rules": [
       "BR-DE-17"
@@ -5125,7 +5125,7 @@
       "BR-CO-10"
     ],
     "ok": true,
-    "ms": 6.5,
+    "ms": 1.6,
     "valid": false,
     "rules": [
       "BR-DE-17"
@@ -5144,7 +5144,7 @@
       "BR-CO-15"
     ],
     "ok": true,
-    "ms": 27.7,
+    "ms": 1.7,
     "valid": false,
     "rules": [
       "BR-DE-17"
@@ -5164,7 +5164,7 @@
       "BR-DEX-09"
     ],
     "ok": true,
-    "ms": 38.9,
+    "ms": 1.6,
     "valid": false,
     "rules": [
       "BR-DE-17"
@@ -5183,7 +5183,7 @@
       "BR-CO-15"
     ],
     "ok": true,
-    "ms": 21.3,
+    "ms": 1.9,
     "valid": false,
     "rules": [
       "BR-DE-17"
@@ -5201,7 +5201,7 @@
       "BR-CL-01"
     ],
     "ok": true,
-    "ms": 8.8,
+    "ms": 1.6,
     "valid": false,
     "rules": [
       "BR-DE-17"
@@ -5219,7 +5219,7 @@
       "BR-CL-14"
     ],
     "ok": true,
-    "ms": 12.2,
+    "ms": 1.5,
     "valid": true,
     "rules": [],
     "explained": false,
@@ -5236,7 +5236,7 @@
       "PEPPOL-EN16931-R130"
     ],
     "ok": true,
-    "ms": 5.9,
+    "ms": 1.6,
     "valid": false,
     "rules": [
       "BR-DE-17"
@@ -5255,7 +5255,7 @@
       "BR-S-08"
     ],
     "ok": true,
-    "ms": 9.1,
+    "ms": 1.5,
     "valid": false,
     "rules": [
       "BR-DE-17"
@@ -5274,7 +5274,7 @@
       "cvc-datatype-valid.1.2.1"
     ],
     "ok": true,
-    "ms": 7.9,
+    "ms": 1.4,
     "valid": false,
     "rules": [
       "BR-DE-17"
@@ -5292,7 +5292,7 @@
       "generic-error"
     ],
     "ok": true,
-    "ms": 6.2,
+    "ms": 1.4,
     "valid": false,
     "rules": [
       "BR-DE-17"
@@ -5310,7 +5310,7 @@
       "cvc-complex-type.2.4.a"
     ],
     "ok": true,
-    "ms": 3.8,
+    "ms": 0.9,
     "valid": false,
     "rules": [
       "BR-01",
@@ -5329,7 +5329,7 @@
       "cvc-complex-type.2.4.a"
     ],
     "ok": true,
-    "ms": 5.5,
+    "ms": 0.9,
     "valid": false,
     "rules": [
       "BR-02",
@@ -5348,7 +5348,7 @@
       "BR-05"
     ],
     "ok": true,
-    "ms": 4.2,
+    "ms": 0.9,
     "valid": false,
     "rules": [
       "BR-DE-17"
@@ -5366,7 +5366,7 @@
       "BR-DE-15"
     ],
     "ok": true,
-    "ms": 17.5,
+    "ms": 0.8,
     "valid": false,
     "rules": [
       "BR-DE-13",
@@ -5385,7 +5385,7 @@
       "BR-06"
     ],
     "ok": true,
-    "ms": 6.6,
+    "ms": 0.8,
     "valid": false,
     "rules": [
       "BR-DE-17"
@@ -5404,7 +5404,7 @@
       "PEPPOL-EN16931-R008"
     ],
     "ok": true,
-    "ms": 5.1,
+    "ms": 0.8,
     "valid": false,
     "rules": [
       "BR-DE-17"
@@ -5422,7 +5422,7 @@
       "BR-DE-2"
     ],
     "ok": true,
-    "ms": 5.5,
+    "ms": 0.8,
     "valid": false,
     "rules": [
       "BR-DE-03",
@@ -5443,7 +5443,7 @@
       "BR-DE-1"
     ],
     "ok": true,
-    "ms": 4.8,
+    "ms": 0.8,
     "valid": false,
     "rules": [
       "BR-DE-01",
@@ -5464,7 +5464,7 @@
       "BR-CO-13"
     ],
     "ok": true,
-    "ms": 6.2,
+    "ms": 0.8,
     "valid": false,
     "rules": [
       "BR-DE-17"
@@ -5483,7 +5483,7 @@
       "BR-S-08"
     ],
     "ok": true,
-    "ms": 5.7,
+    "ms": 0.9,
     "valid": false,
     "rules": [
       "BR-DE-17"
@@ -5502,7 +5502,7 @@
       "BR-CO-15"
     ],
     "ok": true,
-    "ms": 6.4,
+    "ms": 0.8,
     "valid": false,
     "rules": [
       "BR-DE-17"
@@ -5522,7 +5522,7 @@
       "BR-DEX-09"
     ],
     "ok": true,
-    "ms": 8.1,
+    "ms": 0.9,
     "valid": false,
     "rules": [
       "BR-DE-17"
@@ -5541,7 +5541,7 @@
       "BR-CO-15"
     ],
     "ok": true,
-    "ms": 7.4,
+    "ms": 0.9,
     "valid": false,
     "rules": [
       "BR-DE-17"
@@ -5559,7 +5559,7 @@
       "BR-CL-01"
     ],
     "ok": true,
-    "ms": 13.7,
+    "ms": 0.8,
     "valid": false,
     "rules": [
       "BR-DE-17"
@@ -5577,7 +5577,7 @@
       "BR-CL-14"
     ],
     "ok": true,
-    "ms": 16.5,
+    "ms": 0.8,
     "valid": true,
     "rules": [],
     "explained": false,
@@ -5594,7 +5594,7 @@
       "BR-S-08"
     ],
     "ok": true,
-    "ms": 25.2,
+    "ms": 1.1,
     "valid": false,
     "rules": [
       "BR-DE-17"
@@ -5613,7 +5613,7 @@
       "cvc-datatype-valid.1.2.1"
     ],
     "ok": true,
-    "ms": 13.1,
+    "ms": 1.5,
     "valid": false,
     "rules": [
       "BR-DE-17"
@@ -5631,7 +5631,7 @@
       "generic-error"
     ],
     "ok": true,
-    "ms": 6.5,
+    "ms": 1.4,
     "valid": false,
     "rules": [
       "BR-DE-17"
@@ -5649,7 +5649,7 @@
       "cvc-complex-type.2.4.a"
     ],
     "ok": true,
-    "ms": 15.2,
+    "ms": 4.6,
     "valid": false,
     "rules": [
       "BR-01",
@@ -5668,7 +5668,7 @@
       "cvc-complex-type.2.4.a"
     ],
     "ok": true,
-    "ms": 20.0,
+    "ms": 4.1,
     "valid": false,
     "rules": [
       "BR-02",
@@ -5687,7 +5687,7 @@
       "BR-05"
     ],
     "ok": true,
-    "ms": 25.2,
+    "ms": 5.6,
     "valid": false,
     "rules": [
       "BR-DE-17"
@@ -5705,7 +5705,7 @@
       "BR-DE-15"
     ],
     "ok": true,
-    "ms": 64.8,
+    "ms": 4.2,
     "valid": false,
     "rules": [
       "BR-DE-13",
@@ -5724,7 +5724,7 @@
       "BR-06"
     ],
     "ok": true,
-    "ms": 23.3,
+    "ms": 4.1,
     "valid": false,
     "rules": [
       "BR-DE-17"
@@ -5743,7 +5743,7 @@
       "PEPPOL-EN16931-R008"
     ],
     "ok": true,
-    "ms": 23.7,
+    "ms": 4.5,
     "valid": false,
     "rules": [
       "BR-DE-17"
@@ -5761,7 +5761,7 @@
       "BR-DE-2"
     ],
     "ok": true,
-    "ms": 29.7,
+    "ms": 4.7,
     "valid": false,
     "rules": [
       "BR-DE-03",
@@ -5782,7 +5782,7 @@
       "BR-DE-1"
     ],
     "ok": true,
-    "ms": 21.7,
+    "ms": 4.2,
     "valid": false,
     "rules": [
       "BR-DE-01",
@@ -5803,7 +5803,7 @@
       "BR-CO-13"
     ],
     "ok": true,
-    "ms": 136.8,
+    "ms": 4.2,
     "valid": false,
     "rules": [
       "BR-DE-17"
@@ -5822,7 +5822,7 @@
       "BR-S-08"
     ],
     "ok": true,
-    "ms": 32.4,
+    "ms": 5.4,
     "valid": false,
     "rules": [
       "BR-DE-17"
@@ -5841,7 +5841,7 @@
       "BR-CO-15"
     ],
     "ok": true,
-    "ms": 41.2,
+    "ms": 4.8,
     "valid": false,
     "rules": [
       "BR-DE-17"
@@ -5861,7 +5861,7 @@
       "BR-DEX-09"
     ],
     "ok": true,
-    "ms": 26.7,
+    "ms": 4.0,
     "valid": false,
     "rules": [
       "BR-DE-17"
@@ -5880,7 +5880,7 @@
       "BR-CO-15"
     ],
     "ok": true,
-    "ms": 55.1,
+    "ms": 4.0,
     "valid": false,
     "rules": [
       "BR-DE-17"
@@ -5898,7 +5898,7 @@
       "BR-CL-01"
     ],
     "ok": true,
-    "ms": 18.7,
+    "ms": 4.3,
     "valid": false,
     "rules": [
       "BR-DE-17"
@@ -5916,7 +5916,7 @@
       "BR-CL-14"
     ],
     "ok": true,
-    "ms": 28.6,
+    "ms": 4.1,
     "valid": true,
     "rules": [],
     "explained": false,
@@ -5933,7 +5933,7 @@
       "BR-S-08"
     ],
     "ok": true,
-    "ms": 13.7,
+    "ms": 4.5,
     "valid": false,
     "rules": [
       "BR-DE-17"
@@ -5952,7 +5952,7 @@
       "cvc-datatype-valid.1.2.1"
     ],
     "ok": true,
-    "ms": 23.1,
+    "ms": 5.2,
     "valid": false,
     "rules": [
       "BR-DE-17"
@@ -5970,7 +5970,7 @@
       "generic-error"
     ],
     "ok": true,
-    "ms": 37.4,
+    "ms": 4.4,
     "valid": false,
     "rules": [
       "BR-DE-17"
@@ -5988,7 +5988,7 @@
       "cvc-complex-type.2.4.a"
     ],
     "ok": true,
-    "ms": 4.4,
+    "ms": 1.3,
     "valid": false,
     "rules": [
       "BR-01"
@@ -6006,7 +6006,7 @@
       "cvc-complex-type.2.4.a"
     ],
     "ok": true,
-    "ms": 4.3,
+    "ms": 1.2,
     "valid": false,
     "rules": [
       "BR-02"
@@ -6024,7 +6024,7 @@
       "BR-05"
     ],
     "ok": true,
-    "ms": 8.7,
+    "ms": 1.2,
     "valid": true,
     "rules": [],
     "explained": false,
@@ -6040,7 +6040,7 @@
       "BR-DE-15"
     ],
     "ok": true,
-    "ms": 8.8,
+    "ms": 1.2,
     "valid": false,
     "rules": [
       "BR-DE-13"
@@ -6058,7 +6058,7 @@
       "BR-06"
     ],
     "ok": true,
-    "ms": 5.1,
+    "ms": 1.2,
     "valid": true,
     "rules": [],
     "explained": false,
@@ -6075,7 +6075,7 @@
       "PEPPOL-EN16931-R008"
     ],
     "ok": true,
-    "ms": 4.4,
+    "ms": 1.2,
     "valid": true,
     "rules": [],
     "explained": false,
@@ -6091,7 +6091,7 @@
       "BR-DE-2"
     ],
     "ok": true,
-    "ms": 5.2,
+    "ms": 1.2,
     "valid": false,
     "rules": [
       "BR-DE-03",
@@ -6111,7 +6111,7 @@
       "BR-DE-1"
     ],
     "ok": true,
-    "ms": 5.6,
+    "ms": 1.2,
     "valid": false,
     "rules": [
       "BR-DE-01",
@@ -6131,7 +6131,7 @@
       "BR-CO-13"
     ],
     "ok": true,
-    "ms": 8.5,
+    "ms": 1.1,
     "valid": true,
     "rules": [],
     "explained": false,
@@ -6148,7 +6148,7 @@
       "BR-S-08"
     ],
     "ok": true,
-    "ms": 4.5,
+    "ms": 1.1,
     "valid": true,
     "rules": [],
     "explained": false,
@@ -6165,7 +6165,7 @@
       "BR-CO-15"
     ],
     "ok": true,
-    "ms": 9.7,
+    "ms": 1.1,
     "valid": true,
     "rules": [],
     "explained": false,
@@ -6183,7 +6183,7 @@
       "BR-DEX-09"
     ],
     "ok": true,
-    "ms": 10.6,
+    "ms": 1.1,
     "valid": true,
     "rules": [],
     "explained": false,
@@ -6200,7 +6200,7 @@
       "BR-CO-15"
     ],
     "ok": true,
-    "ms": 6.3,
+    "ms": 1.1,
     "valid": true,
     "rules": [],
     "explained": false,
@@ -6216,7 +6216,7 @@
       "BR-CL-01"
     ],
     "ok": true,
-    "ms": 4.1,
+    "ms": 1.2,
     "valid": true,
     "rules": [],
     "explained": false,
@@ -6232,7 +6232,7 @@
       "BR-CL-14"
     ],
     "ok": true,
-    "ms": 3.7,
+    "ms": 1.1,
     "valid": true,
     "rules": [],
     "explained": false,
@@ -6249,7 +6249,7 @@
       "BR-S-08"
     ],
     "ok": true,
-    "ms": 6.9,
+    "ms": 1.1,
     "valid": true,
     "rules": [],
     "explained": false,
@@ -6266,7 +6266,7 @@
       "cvc-datatype-valid.1.2.1"
     ],
     "ok": true,
-    "ms": 7.3,
+    "ms": 1.1,
     "valid": true,
     "rules": [],
     "explained": false,
@@ -6282,7 +6282,7 @@
       "generic-error"
     ],
     "ok": true,
-    "ms": 8.8,
+    "ms": 1.2,
     "valid": true,
     "rules": [],
     "explained": false,
@@ -6298,7 +6298,7 @@
       "cvc-complex-type.2.4.a"
     ],
     "ok": true,
-    "ms": 11.8,
+    "ms": 0.9,
     "valid": false,
     "rules": [
       "BR-01",
@@ -6317,7 +6317,7 @@
       "cvc-complex-type.2.4.a"
     ],
     "ok": true,
-    "ms": 18.3,
+    "ms": 0.9,
     "valid": false,
     "rules": [
       "BR-02",
@@ -6338,7 +6338,7 @@
       "BR-DEX-14"
     ],
     "ok": true,
-    "ms": 6.3,
+    "ms": 1.0,
     "valid": false,
     "rules": [
       "BR-DE-17"
@@ -6357,7 +6357,7 @@
       "BR-DE-15"
     ],
     "ok": true,
-    "ms": 4.8,
+    "ms": 1.0,
     "valid": false,
     "rules": [
       "BR-DE-13",
@@ -6377,7 +6377,7 @@
       "BR-CO-16"
     ],
     "ok": true,
-    "ms": 7.1,
+    "ms": 1.3,
     "valid": false,
     "rules": [
       "BR-DE-17"
@@ -6397,7 +6397,7 @@
       "PEPPOL-EN16931-R008"
     ],
     "ok": true,
-    "ms": 3.7,
+    "ms": 0.9,
     "valid": false,
     "rules": [
       "BR-DE-17"
@@ -6416,7 +6416,7 @@
       "BR-DE-2"
     ],
     "ok": true,
-    "ms": 8.9,
+    "ms": 0.9,
     "valid": false,
     "rules": [
       "BR-DE-03",
@@ -6438,7 +6438,7 @@
       "BR-DE-1"
     ],
     "ok": true,
-    "ms": 4.4,
+    "ms": 0.9,
     "valid": false,
     "rules": [
       "BR-DE-01",
@@ -6460,7 +6460,7 @@
       "BR-CO-16"
     ],
     "ok": true,
-    "ms": 4.3,
+    "ms": 0.9,
     "valid": false,
     "rules": [
       "BR-DE-17"
@@ -6479,7 +6479,7 @@
       "BR-CO-16"
     ],
     "ok": true,
-    "ms": 3.0,
+    "ms": 0.9,
     "valid": false,
     "rules": [
       "BR-DE-17"
@@ -6499,7 +6499,7 @@
       "BR-CO-16"
     ],
     "ok": true,
-    "ms": 8.1,
+    "ms": 0.8,
     "valid": false,
     "rules": [
       "BR-DE-17"
@@ -6519,7 +6519,7 @@
       "BR-DEX-09"
     ],
     "ok": true,
-    "ms": 6.1,
+    "ms": 0.8,
     "valid": false,
     "rules": [
       "BR-DE-17"
@@ -6540,7 +6540,7 @@
       "BR-DEX-14"
     ],
     "ok": true,
-    "ms": 3.6,
+    "ms": 0.8,
     "valid": false,
     "rules": [
       "BR-DE-17"
@@ -6559,7 +6559,7 @@
       "BR-CO-16"
     ],
     "ok": true,
-    "ms": 5.7,
+    "ms": 1.0,
     "valid": false,
     "rules": [
       "BR-DE-17"
@@ -6578,7 +6578,7 @@
       "BR-CO-16"
     ],
     "ok": true,
-    "ms": 10.0,
+    "ms": 0.9,
     "valid": true,
     "rules": [],
     "explained": false,
@@ -6596,7 +6596,7 @@
       "BR-S-08"
     ],
     "ok": true,
-    "ms": 5.7,
+    "ms": 0.9,
     "valid": false,
     "rules": [
       "BR-DE-17"
@@ -6615,7 +6615,7 @@
       "cvc-datatype-valid.1.2.1"
     ],
     "ok": true,
-    "ms": 3.7,
+    "ms": 0.9,
     "valid": false,
     "rules": [
       "BR-DE-17"
@@ -6633,7 +6633,7 @@
       "generic-error"
     ],
     "ok": true,
-    "ms": 9.6,
+    "ms": 1.2,
     "valid": false,
     "rules": [
       "BR-DE-17"
@@ -6649,7 +6649,7 @@
     "mutator": null,
     "reference_rules": [],
     "ok": true,
-    "ms": 34.2,
+    "ms": 11.7,
     "valid": null,
     "rules": [],
     "explained": true,
@@ -6663,7 +6663,7 @@
     "mutator": null,
     "reference_rules": [],
     "ok": true,
-    "ms": 34.2,
+    "ms": 10.8,
     "valid": null,
     "rules": [],
     "explained": true,
@@ -6677,7 +6677,7 @@
     "mutator": null,
     "reference_rules": [],
     "ok": true,
-    "ms": 38.0,
+    "ms": 10.3,
     "valid": null,
     "rules": [],
     "explained": true,
@@ -6691,7 +6691,7 @@
     "mutator": null,
     "reference_rules": [],
     "ok": true,
-    "ms": 37.2,
+    "ms": 10.9,
     "valid": null,
     "rules": [],
     "explained": true,
@@ -6705,7 +6705,7 @@
     "mutator": null,
     "reference_rules": [],
     "ok": true,
-    "ms": 34.3,
+    "ms": 10.5,
     "valid": null,
     "rules": [],
     "explained": true,
@@ -6719,7 +6719,7 @@
     "mutator": null,
     "reference_rules": [],
     "ok": true,
-    "ms": 32.3,
+    "ms": 8.7,
     "valid": null,
     "rules": [],
     "explained": true,
@@ -6733,7 +6733,7 @@
     "mutator": null,
     "reference_rules": [],
     "ok": true,
-    "ms": 41.7,
+    "ms": 9.0,
     "valid": null,
     "rules": [],
     "explained": true,
@@ -6747,7 +6747,7 @@
     "mutator": null,
     "reference_rules": [],
     "ok": true,
-    "ms": 27.4,
+    "ms": 10.1,
     "valid": null,
     "rules": [],
     "explained": true,
@@ -6761,7 +6761,7 @@
     "mutator": null,
     "reference_rules": [],
     "ok": true,
-    "ms": 42.7,
+    "ms": 8.8,
     "valid": null,
     "rules": [],
     "explained": true,
@@ -6775,7 +6775,7 @@
     "mutator": null,
     "reference_rules": [],
     "ok": true,
-    "ms": 41.4,
+    "ms": 10.2,
     "valid": null,
     "rules": [],
     "explained": true,
@@ -6791,7 +6791,7 @@
       "cvc-complex-type.2.4.a"
     ],
     "ok": true,
-    "ms": 68.6,
+    "ms": 10.3,
     "valid": null,
     "rules": [],
     "explained": true,
@@ -6807,7 +6807,7 @@
       "cvc-complex-type.2.4.a"
     ],
     "ok": true,
-    "ms": 62.9,
+    "ms": 10.8,
     "valid": null,
     "rules": [],
     "explained": true,
@@ -6823,7 +6823,7 @@
       "BR-05"
     ],
     "ok": true,
-    "ms": 41.2,
+    "ms": 10.4,
     "valid": null,
     "rules": [],
     "explained": true,
@@ -6839,7 +6839,7 @@
       "BR-DE-15"
     ],
     "ok": true,
-    "ms": 29.9,
+    "ms": 10.2,
     "valid": null,
     "rules": [],
     "explained": true,
@@ -6855,7 +6855,7 @@
       "BR-06"
     ],
     "ok": true,
-    "ms": 41.1,
+    "ms": 10.5,
     "valid": null,
     "rules": [],
     "explained": true,
@@ -6872,7 +6872,7 @@
       "PEPPOL-EN16931-R008"
     ],
     "ok": true,
-    "ms": 32.6,
+    "ms": 10.4,
     "valid": null,
     "rules": [],
     "explained": true,
@@ -6888,7 +6888,7 @@
       "BR-DE-2"
     ],
     "ok": true,
-    "ms": 71.0,
+    "ms": 10.0,
     "valid": null,
     "rules": [],
     "explained": true,
@@ -6904,7 +6904,7 @@
       "BR-DE-1"
     ],
     "ok": true,
-    "ms": 24.0,
+    "ms": 10.7,
     "valid": null,
     "rules": [],
     "explained": true,
@@ -6921,7 +6921,7 @@
       "BR-CO-13"
     ],
     "ok": true,
-    "ms": 29.5,
+    "ms": 10.4,
     "valid": null,
     "rules": [],
     "explained": true,
@@ -6937,7 +6937,7 @@
       "BR-CO-10"
     ],
     "ok": true,
-    "ms": 108.1,
+    "ms": 10.7,
     "valid": null,
     "rules": [],
     "explained": true,
@@ -6954,7 +6954,7 @@
       "BR-CO-15"
     ],
     "ok": true,
-    "ms": 112.6,
+    "ms": 10.0,
     "valid": null,
     "rules": [],
     "explained": true,
@@ -6971,7 +6971,7 @@
       "BR-CO-16"
     ],
     "ok": true,
-    "ms": 148.9,
+    "ms": 12.1,
     "valid": null,
     "rules": [],
     "explained": true,
@@ -6988,7 +6988,7 @@
       "BR-CO-15"
     ],
     "ok": true,
-    "ms": 65.2,
+    "ms": 11.7,
     "valid": null,
     "rules": [],
     "explained": true,
@@ -7004,7 +7004,7 @@
       "BR-CL-01"
     ],
     "ok": true,
-    "ms": 79.1,
+    "ms": 12.3,
     "valid": null,
     "rules": [],
     "explained": true,
@@ -7020,7 +7020,7 @@
       "BR-CL-14"
     ],
     "ok": true,
-    "ms": 108.8,
+    "ms": 14.7,
     "valid": null,
     "rules": [],
     "explained": true,
@@ -7037,7 +7037,7 @@
       "BR-S-08"
     ],
     "ok": true,
-    "ms": 49.0,
+    "ms": 14.7,
     "valid": null,
     "rules": [],
     "explained": true,
@@ -7054,7 +7054,7 @@
       "cvc-datatype-valid.1.2.1"
     ],
     "ok": true,
-    "ms": 46.6,
+    "ms": 11.1,
     "valid": null,
     "rules": [],
     "explained": true,
@@ -7070,7 +7070,7 @@
       "generic-error"
     ],
     "ok": true,
-    "ms": 28.2,
+    "ms": 8.0,
     "valid": null,
     "rules": [],
     "explained": true,
@@ -7086,7 +7086,7 @@
       "cvc-complex-type.2.4.a"
     ],
     "ok": true,
-    "ms": 57.8,
+    "ms": 10.2,
     "valid": null,
     "rules": [],
     "explained": true,
@@ -7102,7 +7102,7 @@
       "cvc-complex-type.2.4.a"
     ],
     "ok": true,
-    "ms": 79.8,
+    "ms": 10.4,
     "valid": null,
     "rules": [],
     "explained": true,
@@ -7118,7 +7118,7 @@
       "BR-05"
     ],
     "ok": true,
-    "ms": 96.8,
+    "ms": 10.5,
     "valid": null,
     "rules": [],
     "explained": true,
@@ -7134,7 +7134,7 @@
       "BR-DE-15"
     ],
     "ok": true,
-    "ms": 27.1,
+    "ms": 9.9,
     "valid": null,
     "rules": [],
     "explained": true,
@@ -7153,7 +7153,7 @@
       "UBL-SR-21"
     ],
     "ok": true,
-    "ms": 29.1,
+    "ms": 10.0,
     "valid": null,
     "rules": [],
     "explained": true,
@@ -7170,7 +7170,7 @@
       "PEPPOL-EN16931-R008"
     ],
     "ok": true,
-    "ms": 36.9,
+    "ms": 10.3,
     "valid": null,
     "rules": [],
     "explained": true,
@@ -7186,7 +7186,7 @@
       "BR-DE-2"
     ],
     "ok": true,
-    "ms": 37.7,
+    "ms": 10.1,
     "valid": null,
     "rules": [],
     "explained": true,
@@ -7202,7 +7202,7 @@
       "BR-DE-1"
     ],
     "ok": true,
-    "ms": 44.5,
+    "ms": 9.8,
     "valid": null,
     "rules": [],
     "explained": true,
@@ -7219,7 +7219,7 @@
       "BR-CO-13"
     ],
     "ok": true,
-    "ms": 27.4,
+    "ms": 10.3,
     "valid": null,
     "rules": [],
     "explained": true,
@@ -7236,7 +7236,7 @@
       "BR-S-08"
     ],
     "ok": true,
-    "ms": 32.5,
+    "ms": 9.9,
     "valid": null,
     "rules": [],
     "explained": true,
@@ -7253,7 +7253,7 @@
       "BR-CO-15"
     ],
     "ok": true,
-    "ms": 61.1,
+    "ms": 9.9,
     "valid": null,
     "rules": [],
     "explained": true,
@@ -7270,7 +7270,7 @@
       "BR-CO-16"
     ],
     "ok": true,
-    "ms": 39.1,
+    "ms": 9.6,
     "valid": null,
     "rules": [],
     "explained": true,
@@ -7287,7 +7287,7 @@
       "BR-CO-15"
     ],
     "ok": true,
-    "ms": 28.1,
+    "ms": 10.1,
     "valid": null,
     "rules": [],
     "explained": true,
@@ -7303,7 +7303,7 @@
       "BR-CL-01"
     ],
     "ok": true,
-    "ms": 33.0,
+    "ms": 9.8,
     "valid": null,
     "rules": [],
     "explained": true,
@@ -7319,7 +7319,7 @@
       "BR-CL-14"
     ],
     "ok": true,
-    "ms": 46.2,
+    "ms": 9.8,
     "valid": null,
     "rules": [],
     "explained": true,
@@ -7337,7 +7337,7 @@
       "BR-S-08"
     ],
     "ok": true,
-    "ms": 48.3,
+    "ms": 10.2,
     "valid": null,
     "rules": [],
     "explained": true,
@@ -7354,7 +7354,7 @@
       "cvc-datatype-valid.1.2.1"
     ],
     "ok": true,
-    "ms": 23.0,
+    "ms": 11.1,
     "valid": null,
     "rules": [],
     "explained": true,
@@ -7370,7 +7370,7 @@
       "generic-error"
     ],
     "ok": true,
-    "ms": 41.4,
+    "ms": 7.7,
     "valid": null,
     "rules": [],
     "explained": true,
@@ -7386,7 +7386,7 @@
       "cvc-complex-type.2.4.a"
     ],
     "ok": true,
-    "ms": 61.7,
+    "ms": 12.0,
     "valid": null,
     "rules": [],
     "explained": true,
@@ -7402,7 +7402,7 @@
       "cvc-complex-type.2.4.a"
     ],
     "ok": true,
-    "ms": 36.5,
+    "ms": 12.0,
     "valid": null,
     "rules": [],
     "explained": true,
@@ -7418,7 +7418,7 @@
       "BR-05"
     ],
     "ok": true,
-    "ms": 37.6,
+    "ms": 10.4,
     "valid": null,
     "rules": [],
     "explained": true,
@@ -7434,7 +7434,7 @@
       "BR-DE-15"
     ],
     "ok": true,
-    "ms": 37.5,
+    "ms": 10.1,
     "valid": null,
     "rules": [],
     "explained": true,
@@ -7450,7 +7450,7 @@
       "BR-06"
     ],
     "ok": true,
-    "ms": 40.5,
+    "ms": 10.1,
     "valid": null,
     "rules": [],
     "explained": true,
@@ -7467,7 +7467,7 @@
       "PEPPOL-EN16931-R008"
     ],
     "ok": true,
-    "ms": 41.0,
+    "ms": 10.1,
     "valid": null,
     "rules": [],
     "explained": true,
@@ -7483,7 +7483,7 @@
       "BR-DE-2"
     ],
     "ok": true,
-    "ms": 78.6,
+    "ms": 9.9,
     "valid": null,
     "rules": [],
     "explained": true,
@@ -7499,7 +7499,7 @@
       "BR-DE-1"
     ],
     "ok": true,
-    "ms": 21.9,
+    "ms": 9.8,
     "valid": null,
     "rules": [],
     "explained": true,
@@ -7516,7 +7516,7 @@
       "BR-CO-13"
     ],
     "ok": true,
-    "ms": 35.6,
+    "ms": 9.8,
     "valid": null,
     "rules": [],
     "explained": true,
@@ -7532,7 +7532,7 @@
       "BR-CO-10"
     ],
     "ok": true,
-    "ms": 27.7,
+    "ms": 12.1,
     "valid": null,
     "rules": [],
     "explained": true,
@@ -7549,7 +7549,7 @@
       "BR-CO-15"
     ],
     "ok": true,
-    "ms": 27.1,
+    "ms": 11.3,
     "valid": null,
     "rules": [],
     "explained": true,
@@ -7566,7 +7566,7 @@
       "BR-CO-16"
     ],
     "ok": true,
-    "ms": 30.4,
+    "ms": 10.8,
     "valid": null,
     "rules": [],
     "explained": true,
@@ -7583,7 +7583,7 @@
       "BR-CO-15"
     ],
     "ok": true,
-    "ms": 51.7,
+    "ms": 11.8,
     "valid": null,
     "rules": [],
     "explained": true,
@@ -7599,7 +7599,7 @@
       "BR-CL-01"
     ],
     "ok": true,
-    "ms": 39.1,
+    "ms": 11.5,
     "valid": null,
     "rules": [],
     "explained": true,
@@ -7615,7 +7615,7 @@
       "BR-CL-14"
     ],
     "ok": true,
-    "ms": 61.0,
+    "ms": 11.0,
     "valid": null,
     "rules": [],
     "explained": true,
@@ -7632,7 +7632,7 @@
       "BR-S-08"
     ],
     "ok": true,
-    "ms": 92.9,
+    "ms": 11.4,
     "valid": null,
     "rules": [],
     "explained": true,
@@ -7649,7 +7649,7 @@
       "cvc-datatype-valid.1.2.1"
     ],
     "ok": true,
-    "ms": 131.4,
+    "ms": 11.1,
     "valid": null,
     "rules": [],
     "explained": true,
@@ -7665,7 +7665,7 @@
       "generic-error"
     ],
     "ok": true,
-    "ms": 55.5,
+    "ms": 7.7,
     "valid": null,
     "rules": [],
     "explained": true,
@@ -7681,7 +7681,7 @@
       "cvc-complex-type.2.4.a"
     ],
     "ok": true,
-    "ms": 38.8,
+    "ms": 10.9,
     "valid": null,
     "rules": [],
     "explained": true,
@@ -7697,7 +7697,7 @@
       "cvc-complex-type.2.4.a"
     ],
     "ok": true,
-    "ms": 32.3,
+    "ms": 11.9,
     "valid": null,
     "rules": [],
     "explained": true,
@@ -7713,7 +7713,7 @@
       "BR-05"
     ],
     "ok": true,
-    "ms": 43.5,
+    "ms": 15.2,
     "valid": null,
     "rules": [],
     "explained": true,
@@ -7729,7 +7729,7 @@
       "BR-DE-15"
     ],
     "ok": true,
-    "ms": 51.5,
+    "ms": 13.2,
     "valid": null,
     "rules": [],
     "explained": true,
@@ -7745,7 +7745,7 @@
       "BR-06"
     ],
     "ok": true,
-    "ms": 34.2,
+    "ms": 25.6,
     "valid": null,
     "rules": [],
     "explained": true,
@@ -7762,7 +7762,7 @@
       "PEPPOL-EN16931-R008"
     ],
     "ok": true,
-    "ms": 44.5,
+    "ms": 57.5,
     "valid": null,
     "rules": [],
     "explained": true,
@@ -7778,7 +7778,7 @@
       "BR-DE-2"
     ],
     "ok": true,
-    "ms": 69.8,
+    "ms": 34.7,
     "valid": null,
     "rules": [],
     "explained": true,
@@ -7794,7 +7794,7 @@
       "BR-DE-1"
     ],
     "ok": true,
-    "ms": 44.5,
+    "ms": 10.9,
     "valid": null,
     "rules": [],
     "explained": true,
@@ -7811,7 +7811,7 @@
       "BR-CO-13"
     ],
     "ok": true,
-    "ms": 31.7,
+    "ms": 10.9,
     "valid": null,
     "rules": [],
     "explained": true,
@@ -7828,7 +7828,7 @@
       "BR-O-08"
     ],
     "ok": true,
-    "ms": 31.7,
+    "ms": 11.3,
     "valid": null,
     "rules": [],
     "explained": true,
@@ -7845,7 +7845,7 @@
       "BR-CO-15"
     ],
     "ok": true,
-    "ms": 69.8,
+    "ms": 10.9,
     "valid": null,
     "rules": [],
     "explained": true,
@@ -7862,7 +7862,7 @@
       "BR-CO-16"
     ],
     "ok": true,
-    "ms": 59.8,
+    "ms": 10.3,
     "valid": null,
     "rules": [],
     "explained": true,
@@ -7879,7 +7879,7 @@
       "BR-CO-15"
     ],
     "ok": true,
-    "ms": 71.9,
+    "ms": 9.9,
     "valid": null,
     "rules": [],
     "explained": true,
@@ -7895,7 +7895,7 @@
       "BR-CL-01"
     ],
     "ok": true,
-    "ms": 31.1,
+    "ms": 10.8,
     "valid": null,
     "rules": [],
     "explained": true,
@@ -7911,7 +7911,7 @@
       "BR-CL-14"
     ],
     "ok": true,
-    "ms": 45.1,
+    "ms": 11.8,
     "valid": null,
     "rules": [],
     "explained": true,
@@ -7929,7 +7929,7 @@
       "BR-O-12"
     ],
     "ok": true,
-    "ms": 33.7,
+    "ms": 11.3,
     "valid": null,
     "rules": [],
     "explained": true,
@@ -7946,7 +7946,7 @@
       "cvc-datatype-valid.1.2.1"
     ],
     "ok": true,
-    "ms": 75.9,
+    "ms": 11.2,
     "valid": null,
     "rules": [],
     "explained": true,
@@ -7962,7 +7962,7 @@
       "generic-error"
     ],
     "ok": true,
-    "ms": 43.5,
+    "ms": 8.7,
     "valid": null,
     "rules": [],
     "explained": true,
@@ -7978,7 +7978,7 @@
       "cvc-complex-type.2.4.a"
     ],
     "ok": true,
-    "ms": 32.0,
+    "ms": 12.7,
     "valid": null,
     "rules": [],
     "explained": true,
@@ -7994,7 +7994,7 @@
       "cvc-complex-type.2.4.a"
     ],
     "ok": true,
-    "ms": 45.1,
+    "ms": 11.5,
     "valid": null,
     "rules": [],
     "explained": true,
@@ -8010,7 +8010,7 @@
       "BR-05"
     ],
     "ok": true,
-    "ms": 63.0,
+    "ms": 10.7,
     "valid": null,
     "rules": [],
     "explained": true,
@@ -8026,7 +8026,7 @@
       "BR-DE-15"
     ],
     "ok": true,
-    "ms": 117.0,
+    "ms": 10.7,
     "valid": null,
     "rules": [],
     "explained": true,
@@ -8042,7 +8042,7 @@
       "BR-06"
     ],
     "ok": true,
-    "ms": 49.4,
+    "ms": 10.2,
     "valid": null,
     "rules": [],
     "explained": true,
@@ -8059,7 +8059,7 @@
       "PEPPOL-EN16931-R008"
     ],
     "ok": true,
-    "ms": 35.9,
+    "ms": 10.7,
     "valid": null,
     "rules": [],
     "explained": true,
@@ -8075,7 +8075,7 @@
       "BR-DE-2"
     ],
     "ok": true,
-    "ms": 28.3,
+    "ms": 11.0,
     "valid": null,
     "rules": [],
     "explained": true,
@@ -8092,7 +8092,7 @@
       "BR-CO-13"
     ],
     "ok": true,
-    "ms": 52.8,
+    "ms": 10.0,
     "valid": null,
     "rules": [],
     "explained": true,
@@ -8109,7 +8109,7 @@
       "BR-S-08"
     ],
     "ok": true,
-    "ms": 56.6,
+    "ms": 11.0,
     "valid": null,
     "rules": [],
     "explained": true,
@@ -8126,7 +8126,7 @@
       "BR-CO-15"
     ],
     "ok": true,
-    "ms": 55.6,
+    "ms": 10.3,
     "valid": null,
     "rules": [],
     "explained": true,
@@ -8143,7 +8143,7 @@
       "BR-CO-16"
     ],
     "ok": true,
-    "ms": 29.5,
+    "ms": 10.2,
     "valid": null,
     "rules": [],
     "explained": true,
@@ -8160,7 +8160,7 @@
       "BR-CO-15"
     ],
     "ok": true,
-    "ms": 24.3,
+    "ms": 11.4,
     "valid": null,
     "rules": [],
     "explained": true,
@@ -8176,7 +8176,7 @@
       "BR-CL-01"
     ],
     "ok": true,
-    "ms": 31.3,
+    "ms": 10.7,
     "valid": null,
     "rules": [],
     "explained": true,
@@ -8192,7 +8192,7 @@
       "BR-CL-14"
     ],
     "ok": true,
-    "ms": 34.8,
+    "ms": 10.9,
     "valid": null,
     "rules": [],
     "explained": true,
@@ -8209,7 +8209,7 @@
       "BR-S-08"
     ],
     "ok": true,
-    "ms": 25.4,
+    "ms": 12.8,
     "valid": null,
     "rules": [],
     "explained": true,
@@ -8226,7 +8226,7 @@
       "cvc-datatype-valid.1.2.1"
     ],
     "ok": true,
-    "ms": 27.2,
+    "ms": 10.1,
     "valid": null,
     "rules": [],
     "explained": true,
@@ -8242,7 +8242,7 @@
       "generic-error"
     ],
     "ok": true,
-    "ms": 48.1,
+    "ms": 6.8,
     "valid": null,
     "rules": [],
     "explained": true,
@@ -8258,7 +8258,7 @@
       "cvc-complex-type.2.4.a"
     ],
     "ok": true,
-    "ms": 54.0,
+    "ms": 8.7,
     "valid": null,
     "rules": [],
     "explained": true,
@@ -8274,7 +8274,7 @@
       "cvc-complex-type.2.4.a"
     ],
     "ok": true,
-    "ms": 43.8,
+    "ms": 9.0,
     "valid": null,
     "rules": [],
     "explained": true,
@@ -8290,7 +8290,7 @@
       "BR-05"
     ],
     "ok": true,
-    "ms": 32.6,
+    "ms": 8.7,
     "valid": null,
     "rules": [],
     "explained": true,
@@ -8306,7 +8306,7 @@
       "BR-DE-15"
     ],
     "ok": true,
-    "ms": 70.5,
+    "ms": 8.9,
     "valid": null,
     "rules": [],
     "explained": true,
@@ -8322,7 +8322,7 @@
       "BR-06"
     ],
     "ok": true,
-    "ms": 36.9,
+    "ms": 8.6,
     "valid": null,
     "rules": [],
     "explained": true,
@@ -8339,7 +8339,7 @@
       "PEPPOL-EN16931-R008"
     ],
     "ok": true,
-    "ms": 45.1,
+    "ms": 9.3,
     "valid": null,
     "rules": [],
     "explained": true,
@@ -8355,7 +8355,7 @@
       "BR-DE-2"
     ],
     "ok": true,
-    "ms": 35.8,
+    "ms": 9.7,
     "valid": null,
     "rules": [],
     "explained": true,
@@ -8371,7 +8371,7 @@
       "BR-DE-1"
     ],
     "ok": true,
-    "ms": 32.1,
+    "ms": 8.8,
     "valid": null,
     "rules": [],
     "explained": true,
@@ -8388,7 +8388,7 @@
       "BR-CO-13"
     ],
     "ok": true,
-    "ms": 36.4,
+    "ms": 9.7,
     "valid": null,
     "rules": [],
     "explained": true,
@@ -8404,7 +8404,7 @@
       "BR-CO-10"
     ],
     "ok": true,
-    "ms": 38.9,
+    "ms": 8.4,
     "valid": null,
     "rules": [],
     "explained": true,
@@ -8421,7 +8421,7 @@
       "BR-CO-15"
     ],
     "ok": true,
-    "ms": 36.1,
+    "ms": 8.8,
     "valid": null,
     "rules": [],
     "explained": true,
@@ -8439,7 +8439,7 @@
       "BR-DEX-09"
     ],
     "ok": true,
-    "ms": 114.2,
+    "ms": 8.7,
     "valid": null,
     "rules": [],
     "explained": true,
@@ -8456,7 +8456,7 @@
       "BR-CO-15"
     ],
     "ok": true,
-    "ms": 46.3,
+    "ms": 8.5,
     "valid": null,
     "rules": [],
     "explained": true,
@@ -8472,7 +8472,7 @@
       "BR-CL-01"
     ],
     "ok": true,
-    "ms": 32.6,
+    "ms": 8.8,
     "valid": null,
     "rules": [],
     "explained": true,
@@ -8488,7 +8488,7 @@
       "BR-CL-14"
     ],
     "ok": true,
-    "ms": 35.9,
+    "ms": 8.7,
     "valid": null,
     "rules": [],
     "explained": true,
@@ -8505,7 +8505,7 @@
       "PEPPOL-EN16931-R130"
     ],
     "ok": true,
-    "ms": 35.3,
+    "ms": 9.0,
     "valid": null,
     "rules": [],
     "explained": true,
@@ -8522,7 +8522,7 @@
       "BR-S-08"
     ],
     "ok": true,
-    "ms": 50.7,
+    "ms": 8.9,
     "valid": null,
     "rules": [],
     "explained": true,
@@ -8539,7 +8539,7 @@
       "cvc-datatype-valid.1.2.1"
     ],
     "ok": true,
-    "ms": 34.0,
+    "ms": 11.5,
     "valid": null,
     "rules": [],
     "explained": true,
@@ -8555,7 +8555,7 @@
       "generic-error"
     ],
     "ok": true,
-    "ms": 44.9,
+    "ms": 7.2,
     "valid": null,
     "rules": [],
     "explained": true,
@@ -8571,7 +8571,7 @@
       "cvc-complex-type.2.4.a"
     ],
     "ok": true,
-    "ms": 39.3,
+    "ms": 8.9,
     "valid": null,
     "rules": [],
     "explained": true,
@@ -8587,7 +8587,7 @@
       "cvc-complex-type.2.4.a"
     ],
     "ok": true,
-    "ms": 28.5,
+    "ms": 9.0,
     "valid": null,
     "rules": [],
     "explained": true,
@@ -8603,7 +8603,7 @@
       "BR-05"
     ],
     "ok": true,
-    "ms": 52.5,
+    "ms": 8.5,
     "valid": null,
     "rules": [],
     "explained": true,
@@ -8619,7 +8619,7 @@
       "BR-DE-15"
     ],
     "ok": true,
-    "ms": 39.8,
+    "ms": 9.5,
     "valid": null,
     "rules": [],
     "explained": true,
@@ -8635,7 +8635,7 @@
       "BR-06"
     ],
     "ok": true,
-    "ms": 80.2,
+    "ms": 8.3,
     "valid": null,
     "rules": [],
     "explained": true,
@@ -8652,7 +8652,7 @@
       "PEPPOL-EN16931-R008"
     ],
     "ok": true,
-    "ms": 86.9,
+    "ms": 9.0,
     "valid": null,
     "rules": [],
     "explained": true,
@@ -8668,7 +8668,7 @@
       "BR-DE-2"
     ],
     "ok": true,
-    "ms": 65.9,
+    "ms": 8.4,
     "valid": null,
     "rules": [],
     "explained": true,
@@ -8684,7 +8684,7 @@
       "BR-DE-1"
     ],
     "ok": true,
-    "ms": 64.5,
+    "ms": 8.3,
     "valid": null,
     "rules": [],
     "explained": true,
@@ -8701,7 +8701,7 @@
       "BR-CO-13"
     ],
     "ok": true,
-    "ms": 163.2,
+    "ms": 8.6,
     "valid": null,
     "rules": [],
     "explained": true,
@@ -8718,7 +8718,7 @@
       "BR-S-08"
     ],
     "ok": true,
-    "ms": 40.4,
+    "ms": 8.4,
     "valid": null,
     "rules": [],
     "explained": true,
@@ -8735,7 +8735,7 @@
       "BR-CO-15"
     ],
     "ok": true,
-    "ms": 71.5,
+    "ms": 8.5,
     "valid": null,
     "rules": [],
     "explained": true,
@@ -8753,7 +8753,7 @@
       "BR-DEX-09"
     ],
     "ok": true,
-    "ms": 65.9,
+    "ms": 8.5,
     "valid": null,
     "rules": [],
     "explained": true,
@@ -8770,7 +8770,7 @@
       "BR-CO-15"
     ],
     "ok": true,
-    "ms": 81.6,
+    "ms": 8.8,
     "valid": null,
     "rules": [],
     "explained": true,
@@ -8786,7 +8786,7 @@
       "BR-CL-01"
     ],
     "ok": true,
-    "ms": 60.2,
+    "ms": 8.2,
     "valid": null,
     "rules": [],
     "explained": true,
@@ -8802,7 +8802,7 @@
       "BR-CL-14"
     ],
     "ok": true,
-    "ms": 45.9,
+    "ms": 8.7,
     "valid": null,
     "rules": [],
     "explained": true,
@@ -8819,7 +8819,7 @@
       "BR-S-08"
     ],
     "ok": true,
-    "ms": 52.6,
+    "ms": 9.2,
     "valid": null,
     "rules": [],
     "explained": true,
@@ -8836,7 +8836,7 @@
       "cvc-datatype-valid.1.2.1"
     ],
     "ok": true,
-    "ms": 36.4,
+    "ms": 8.7,
     "valid": null,
     "rules": [],
     "explained": true,
@@ -8852,7 +8852,7 @@
       "generic-error"
     ],
     "ok": true,
-    "ms": 42.3,
+    "ms": 7.1,
     "valid": null,
     "rules": [],
     "explained": true,
@@ -8868,7 +8868,7 @@
       "cvc-complex-type.2.4.a"
     ],
     "ok": true,
-    "ms": 30.9,
+    "ms": 9.4,
     "valid": null,
     "rules": [],
     "explained": true,
@@ -8884,7 +8884,7 @@
       "cvc-complex-type.2.4.a"
     ],
     "ok": true,
-    "ms": 47.6,
+    "ms": 9.7,
     "valid": null,
     "rules": [],
     "explained": true,
@@ -8900,7 +8900,7 @@
       "BR-05"
     ],
     "ok": true,
-    "ms": 111.3,
+    "ms": 9.2,
     "valid": null,
     "rules": [],
     "explained": true,
@@ -8916,7 +8916,7 @@
       "BR-DE-15"
     ],
     "ok": true,
-    "ms": 92.6,
+    "ms": 9.6,
     "valid": null,
     "rules": [],
     "explained": true,
@@ -8932,7 +8932,7 @@
       "BR-06"
     ],
     "ok": true,
-    "ms": 28.2,
+    "ms": 9.8,
     "valid": null,
     "rules": [],
     "explained": true,
@@ -8949,7 +8949,7 @@
       "PEPPOL-EN16931-R008"
     ],
     "ok": true,
-    "ms": 96.2,
+    "ms": 9.5,
     "valid": null,
     "rules": [],
     "explained": true,
@@ -8965,7 +8965,7 @@
       "BR-DE-2"
     ],
     "ok": true,
-    "ms": 39.9,
+    "ms": 70.2,
     "valid": null,
     "rules": [],
     "explained": true,
@@ -8981,7 +8981,7 @@
       "BR-DE-1"
     ],
     "ok": true,
-    "ms": 30.8,
+    "ms": 30.1,
     "valid": null,
     "rules": [],
     "explained": true,
@@ -8998,7 +8998,7 @@
       "BR-CO-13"
     ],
     "ok": true,
-    "ms": 78.8,
+    "ms": 12.1,
     "valid": null,
     "rules": [],
     "explained": true,
@@ -9015,7 +9015,7 @@
       "BR-S-08"
     ],
     "ok": true,
-    "ms": 71.1,
+    "ms": 10.1,
     "valid": null,
     "rules": [],
     "explained": true,
@@ -9032,7 +9032,7 @@
       "BR-CO-15"
     ],
     "ok": true,
-    "ms": 42.6,
+    "ms": 10.5,
     "valid": null,
     "rules": [],
     "explained": true,
@@ -9050,7 +9050,7 @@
       "BR-DEX-09"
     ],
     "ok": true,
-    "ms": 31.5,
+    "ms": 9.6,
     "valid": null,
     "rules": [],
     "explained": true,
@@ -9067,7 +9067,7 @@
       "BR-CO-15"
     ],
     "ok": true,
-    "ms": 28.2,
+    "ms": 9.7,
     "valid": null,
     "rules": [],
     "explained": true,
@@ -9083,7 +9083,7 @@
       "BR-CL-01"
     ],
     "ok": true,
-    "ms": 31.3,
+    "ms": 9.5,
     "valid": null,
     "rules": [],
     "explained": true,
@@ -9099,7 +9099,7 @@
       "BR-CL-14"
     ],
     "ok": true,
-    "ms": 40.4,
+    "ms": 9.7,
     "valid": null,
     "rules": [],
     "explained": true,
@@ -9116,7 +9116,7 @@
       "BR-S-08"
     ],
     "ok": true,
-    "ms": 46.0,
+    "ms": 9.9,
     "valid": null,
     "rules": [],
     "explained": true,
@@ -9133,7 +9133,7 @@
       "cvc-datatype-valid.1.2.1"
     ],
     "ok": true,
-    "ms": 72.0,
+    "ms": 9.4,
     "valid": null,
     "rules": [],
     "explained": true,
@@ -9149,7 +9149,7 @@
       "generic-error"
     ],
     "ok": true,
-    "ms": 95.5,
+    "ms": 8.1,
     "valid": null,
     "rules": [],
     "explained": true,
@@ -9165,7 +9165,7 @@
       "cvc-complex-type.2.4.a"
     ],
     "ok": true,
-    "ms": 68.4,
+    "ms": 8.3,
     "valid": null,
     "rules": [],
     "explained": true,
@@ -9181,7 +9181,7 @@
       "cvc-complex-type.2.4.a"
     ],
     "ok": true,
-    "ms": 56.2,
+    "ms": 9.1,
     "valid": null,
     "rules": [],
     "explained": true,
@@ -9197,7 +9197,7 @@
       "BR-05"
     ],
     "ok": true,
-    "ms": 69.8,
+    "ms": 8.6,
     "valid": null,
     "rules": [],
     "explained": true,
@@ -9213,7 +9213,7 @@
       "BR-DE-15"
     ],
     "ok": true,
-    "ms": 52.3,
+    "ms": 10.1,
     "valid": null,
     "rules": [],
     "explained": true,
@@ -9229,7 +9229,7 @@
       "BR-06"
     ],
     "ok": true,
-    "ms": 32.9,
+    "ms": 8.7,
     "valid": null,
     "rules": [],
     "explained": true,
@@ -9246,7 +9246,7 @@
       "PEPPOL-EN16931-R008"
     ],
     "ok": true,
-    "ms": 33.2,
+    "ms": 8.7,
     "valid": null,
     "rules": [],
     "explained": true,
@@ -9262,7 +9262,7 @@
       "BR-DE-2"
     ],
     "ok": true,
-    "ms": 30.9,
+    "ms": 8.9,
     "valid": null,
     "rules": [],
     "explained": true,
@@ -9278,7 +9278,7 @@
       "BR-DE-1"
     ],
     "ok": true,
-    "ms": 51.9,
+    "ms": 8.7,
     "valid": null,
     "rules": [],
     "explained": true,
@@ -9295,7 +9295,7 @@
       "BR-CO-13"
     ],
     "ok": true,
-    "ms": 113.0,
+    "ms": 9.5,
     "valid": null,
     "rules": [],
     "explained": true,
@@ -9312,7 +9312,7 @@
       "BR-S-08"
     ],
     "ok": true,
-    "ms": 39.5,
+    "ms": 8.5,
     "valid": null,
     "rules": [],
     "explained": true,
@@ -9329,7 +9329,7 @@
       "BR-CO-15"
     ],
     "ok": true,
-    "ms": 71.8,
+    "ms": 9.1,
     "valid": null,
     "rules": [],
     "explained": true,
@@ -9347,7 +9347,7 @@
       "BR-DEX-09"
     ],
     "ok": true,
-    "ms": 54.6,
+    "ms": 9.0,
     "valid": null,
     "rules": [],
     "explained": true,
@@ -9364,7 +9364,7 @@
       "BR-CO-15"
     ],
     "ok": true,
-    "ms": 70.3,
+    "ms": 8.3,
     "valid": null,
     "rules": [],
     "explained": true,
@@ -9380,7 +9380,7 @@
       "BR-CL-01"
     ],
     "ok": true,
-    "ms": 29.9,
+    "ms": 8.8,
     "valid": null,
     "rules": [],
     "explained": true,
@@ -9396,7 +9396,7 @@
       "BR-CL-14"
     ],
     "ok": true,
-    "ms": 24.6,
+    "ms": 8.3,
     "valid": null,
     "rules": [],
     "explained": true,
@@ -9413,7 +9413,7 @@
       "BR-S-08"
     ],
     "ok": true,
-    "ms": 31.2,
+    "ms": 8.9,
     "valid": null,
     "rules": [],
     "explained": true,
@@ -9430,7 +9430,7 @@
       "cvc-datatype-valid.1.2.1"
     ],
     "ok": true,
-    "ms": 43.2,
+    "ms": 8.5,
     "valid": null,
     "rules": [],
     "explained": true,
@@ -9446,7 +9446,7 @@
       "generic-error"
     ],
     "ok": true,
-    "ms": 34.6,
+    "ms": 7.1,
     "valid": null,
     "rules": [],
     "explained": true,
@@ -9462,7 +9462,7 @@
       "cvc-complex-type.2.4.a"
     ],
     "ok": true,
-    "ms": 160.9,
+    "ms": 8.9,
     "valid": null,
     "rules": [],
     "explained": true,
@@ -9478,7 +9478,7 @@
       "cvc-complex-type.2.4.a"
     ],
     "ok": true,
-    "ms": 106.0,
+    "ms": 8.5,
     "valid": null,
     "rules": [],
     "explained": true,
@@ -9496,7 +9496,7 @@
       "BR-DEX-14"
     ],
     "ok": true,
-    "ms": 41.0,
+    "ms": 8.4,
     "valid": null,
     "rules": [],
     "explained": true,
@@ -9513,7 +9513,7 @@
       "BR-DE-15"
     ],
     "ok": true,
-    "ms": 102.7,
+    "ms": 8.3,
     "valid": null,
     "rules": [],
     "explained": true,
@@ -9530,7 +9530,7 @@
       "BR-CO-16"
     ],
     "ok": true,
-    "ms": 34.6,
+    "ms": 8.7,
     "valid": null,
     "rules": [],
     "explained": true,
@@ -9548,7 +9548,7 @@
       "PEPPOL-EN16931-R008"
     ],
     "ok": true,
-    "ms": 29.1,
+    "ms": 8.4,
     "valid": null,
     "rules": [],
     "explained": true,
@@ -9565,7 +9565,7 @@
       "BR-DE-2"
     ],
     "ok": true,
-    "ms": 19.7,
+    "ms": 8.5,
     "valid": null,
     "rules": [],
     "explained": true,
@@ -9582,7 +9582,7 @@
       "BR-DE-1"
     ],
     "ok": true,
-    "ms": 22.1,
+    "ms": 9.9,
     "valid": null,
     "rules": [],
     "explained": true,
@@ -9600,7 +9600,7 @@
       "BR-CO-16"
     ],
     "ok": true,
-    "ms": 34.5,
+    "ms": 9.9,
     "valid": null,
     "rules": [],
     "explained": true,
@@ -9617,7 +9617,7 @@
       "BR-CO-16"
     ],
     "ok": true,
-    "ms": 43.1,
+    "ms": 10.8,
     "valid": null,
     "rules": [],
     "explained": true,
@@ -9635,7 +9635,7 @@
       "BR-CO-16"
     ],
     "ok": true,
-    "ms": 44.0,
+    "ms": 8.5,
     "valid": null,
     "rules": [],
     "explained": true,
@@ -9653,7 +9653,7 @@
       "BR-DEX-09"
     ],
     "ok": true,
-    "ms": 42.6,
+    "ms": 9.1,
     "valid": null,
     "rules": [],
     "explained": true,
@@ -9672,7 +9672,7 @@
       "BR-DEX-14"
     ],
     "ok": true,
-    "ms": 46.1,
+    "ms": 9.4,
     "valid": null,
     "rules": [],
     "explained": true,
@@ -9689,7 +9689,7 @@
       "BR-CO-16"
     ],
     "ok": true,
-    "ms": 28.2,
+    "ms": 8.3,
     "valid": null,
     "rules": [],
     "explained": true,
@@ -9706,7 +9706,7 @@
       "BR-CO-16"
     ],
     "ok": true,
-    "ms": 31.2,
+    "ms": 8.8,
     "valid": null,
     "rules": [],
     "explained": true,
@@ -9724,7 +9724,7 @@
       "BR-S-08"
     ],
     "ok": true,
-    "ms": 72.1,
+    "ms": 8.4,
     "valid": null,
     "rules": [],
     "explained": true,
@@ -9741,7 +9741,7 @@
       "cvc-datatype-valid.1.2.1"
     ],
     "ok": true,
-    "ms": 68.5,
+    "ms": 8.4,
     "valid": null,
     "rules": [],
     "explained": true,
@@ -9757,7 +9757,7 @@
       "generic-error"
     ],
     "ok": true,
-    "ms": 70.0,
+    "ms": 6.7,
     "valid": null,
     "rules": [],
     "explained": true,
@@ -9771,7 +9771,7 @@
     "mutator": null,
     "reference_rules": [],
     "ok": true,
-    "ms": 1146.0,
+    "ms": 1239.8,
     "valid": true,
     "rules": [],
     "explained": true,
@@ -9785,7 +9785,7 @@
     "mutator": null,
     "reference_rules": [],
     "ok": true,
-    "ms": 1100.7,
+    "ms": 850.6,
     "valid": true,
     "rules": [],
     "explained": false,
@@ -9799,7 +9799,7 @@
     "mutator": null,
     "reference_rules": [],
     "ok": true,
-    "ms": 1036.6,
+    "ms": 1005.1,
     "valid": true,
     "rules": [],
     "explained": true,
@@ -9813,7 +9813,7 @@
     "mutator": null,
     "reference_rules": [],
     "ok": true,
-    "ms": 2542.5,
+    "ms": 548.9,
     "valid": true,
     "rules": [],
     "explained": true,
@@ -9827,7 +9827,7 @@
     "mutator": null,
     "reference_rules": [],
     "ok": true,
-    "ms": 832.6,
+    "ms": 1319.5,
     "valid": true,
     "rules": [],
     "explained": false,
@@ -9841,7 +9841,7 @@
     "mutator": null,
     "reference_rules": [],
     "ok": true,
-    "ms": 1072.4,
+    "ms": 930.1,
     "valid": true,
     "rules": [
       "UBL-CR-646"
@@ -9857,7 +9857,7 @@
     "mutator": null,
     "reference_rules": [],
     "ok": true,
-    "ms": 980.7,
+    "ms": 894.2,
     "valid": true,
     "rules": [
       "UBL-CR-646"
@@ -9873,7 +9873,7 @@
     "mutator": null,
     "reference_rules": [],
     "ok": true,
-    "ms": 1550.2,
+    "ms": 1356.5,
     "valid": true,
     "rules": [
       "UBL-CR-646"
@@ -9889,7 +9889,7 @@
     "mutator": null,
     "reference_rules": [],
     "ok": true,
-    "ms": 1114.6,
+    "ms": 834.2,
     "valid": true,
     "rules": [
       "UBL-CR-646"
@@ -9905,7 +9905,7 @@
     "mutator": null,
     "reference_rules": [],
     "ok": true,
-    "ms": 1213.7,
+    "ms": 864.5,
     "valid": false,
     "rules": [
       "BR-CO-16",
@@ -9924,7 +9924,7 @@
       "cvc-complex-type.2.4.a"
     ],
     "ok": true,
-    "ms": 1031.8,
+    "ms": 424.8,
     "valid": false,
     "rules": [
       "BR-02"
@@ -9942,7 +9942,7 @@
       "cvc-complex-type.2.4.a"
     ],
     "ok": true,
-    "ms": 1814.5,
+    "ms": 880.0,
     "valid": false,
     "rules": [
       "BR-03"
@@ -9960,7 +9960,7 @@
       "BR-05"
     ],
     "ok": true,
-    "ms": 1478.9,
+    "ms": 1756.4,
     "valid": false,
     "rules": [
       "BR-05"
@@ -9978,7 +9978,7 @@
       "BR-DE-15"
     ],
     "ok": true,
-    "ms": 1755.4,
+    "ms": 1049.4,
     "valid": false,
     "rules": [
       "BR-DE-15"
@@ -9996,7 +9996,7 @@
       "BR-06"
     ],
     "ok": true,
-    "ms": 2111.7,
+    "ms": 1111.6,
     "valid": false,
     "rules": [
       "BR-06"
@@ -10015,7 +10015,7 @@
       "PEPPOL-EN16931-R008"
     ],
     "ok": true,
-    "ms": 3101.7,
+    "ms": 1083.6,
     "valid": false,
     "rules": [
       "BR-07",
@@ -10034,7 +10034,7 @@
       "BR-DE-2"
     ],
     "ok": true,
-    "ms": 2927.3,
+    "ms": 990.2,
     "valid": false,
     "rules": [
       "BR-DE-2"
@@ -10052,7 +10052,7 @@
       "BR-DE-1"
     ],
     "ok": true,
-    "ms": 1815.7,
+    "ms": 724.5,
     "valid": false,
     "rules": [
       "BR-DE-1"
@@ -10071,7 +10071,7 @@
       "BR-CO-13"
     ],
     "ok": true,
-    "ms": 2159.1,
+    "ms": 719.7,
     "valid": false,
     "rules": [
       "BR-CO-10",
@@ -10090,7 +10090,7 @@
       "BR-CO-10"
     ],
     "ok": true,
-    "ms": 2315.2,
+    "ms": 1232.9,
     "valid": false,
     "rules": [
       "BR-CO-10",
@@ -10110,7 +10110,7 @@
       "BR-CO-15"
     ],
     "ok": true,
-    "ms": 1744.2,
+    "ms": 821.5,
     "valid": false,
     "rules": [
       "BR-CO-14",
@@ -10130,7 +10130,7 @@
       "BR-CO-16"
     ],
     "ok": true,
-    "ms": 2524.4,
+    "ms": 826.2,
     "valid": false,
     "rules": [
       "BR-CO-15",
@@ -10150,7 +10150,7 @@
       "BR-CO-15"
     ],
     "ok": true,
-    "ms": 1660.4,
+    "ms": 1160.8,
     "valid": false,
     "rules": [
       "BR-CL-04",
@@ -10169,7 +10169,7 @@
       "BR-CL-01"
     ],
     "ok": true,
-    "ms": 2344.3,
+    "ms": 1074.3,
     "valid": false,
     "rules": [
       "BR-CL-01",
@@ -10188,7 +10188,7 @@
       "BR-CL-14"
     ],
     "ok": true,
-    "ms": 2450.8,
+    "ms": 834.3,
     "valid": false,
     "rules": [
       "BR-CL-14"
@@ -10207,7 +10207,7 @@
       "BR-S-08"
     ],
     "ok": true,
-    "ms": 1395.7,
+    "ms": 958.7,
     "valid": false,
     "rules": [
       "BR-CL-18",
@@ -10227,7 +10227,7 @@
       "cvc-datatype-valid.1.2.1"
     ],
     "ok": true,
-    "ms": 1410.6,
+    "ms": 1250.3,
     "valid": true,
     "rules": [
       "BR-TMP-6"
@@ -10245,7 +10245,7 @@
       "generic-error"
     ],
     "ok": true,
-    "ms": 908.4,
+    "ms": 622.3,
     "valid": false,
     "rules": [],
     "explained": true,
@@ -10261,7 +10261,7 @@
       "cvc-complex-type.2.4.a"
     ],
     "ok": true,
-    "ms": 1168.8,
+    "ms": 1013.3,
     "valid": false,
     "rules": [
       "BR-02"
@@ -10279,7 +10279,7 @@
       "cvc-complex-type.2.4.a"
     ],
     "ok": true,
-    "ms": 998.5,
+    "ms": 998.6,
     "valid": false,
     "rules": [
       "BR-03"
@@ -10297,7 +10297,7 @@
       "BR-05"
     ],
     "ok": true,
-    "ms": 1228.7,
+    "ms": 1243.3,
     "valid": false,
     "rules": [
       "BR-05"
@@ -10315,7 +10315,7 @@
       "BR-DE-15"
     ],
     "ok": true,
-    "ms": 2020.3,
+    "ms": 1038.7,
     "valid": false,
     "rules": [
       "BR-DE-15"
@@ -10336,7 +10336,7 @@
       "UBL-SR-21"
     ],
     "ok": true,
-    "ms": 971.0,
+    "ms": 1057.3,
     "valid": false,
     "rules": [
       "BR-06",
@@ -10358,7 +10358,7 @@
       "PEPPOL-EN16931-R008"
     ],
     "ok": true,
-    "ms": 1216.4,
+    "ms": 904.5,
     "valid": false,
     "rules": [
       "BR-07",
@@ -10377,7 +10377,7 @@
       "BR-DE-2"
     ],
     "ok": true,
-    "ms": 1297.7,
+    "ms": 953.6,
     "valid": false,
     "rules": [
       "BR-DE-2"
@@ -10395,7 +10395,7 @@
       "BR-DE-1"
     ],
     "ok": true,
-    "ms": 1247.3,
+    "ms": 1104.5,
     "valid": false,
     "rules": [
       "BR-DE-1"
@@ -10414,7 +10414,7 @@
       "BR-CO-13"
     ],
     "ok": true,
-    "ms": 1238.3,
+    "ms": 1031.3,
     "valid": false,
     "rules": [
       "BR-CO-10",
@@ -10434,7 +10434,7 @@
       "BR-S-08"
     ],
     "ok": true,
-    "ms": 1098.8,
+    "ms": 1134.4,
     "valid": false,
     "rules": [
       "BR-CO-10",
@@ -10455,7 +10455,7 @@
       "BR-CO-15"
     ],
     "ok": true,
-    "ms": 1087.4,
+    "ms": 460.2,
     "valid": false,
     "rules": [
       "BR-CO-14",
@@ -10475,7 +10475,7 @@
       "BR-CO-16"
     ],
     "ok": true,
-    "ms": 944.6,
+    "ms": 1236.5,
     "valid": false,
     "rules": [
       "BR-CO-15",
@@ -10495,7 +10495,7 @@
       "BR-CO-15"
     ],
     "ok": true,
-    "ms": 1208.7,
+    "ms": 1091.8,
     "valid": false,
     "rules": [
       "BR-CL-04",
@@ -10514,7 +10514,7 @@
       "BR-CL-01"
     ],
     "ok": true,
-    "ms": 1217.7,
+    "ms": 1112.1,
     "valid": false,
     "rules": [
       "BR-CL-01",
@@ -10533,7 +10533,7 @@
       "BR-CL-14"
     ],
     "ok": true,
-    "ms": 1149.9,
+    "ms": 1051.0,
     "valid": false,
     "rules": [
       "BR-CL-14"
@@ -10553,7 +10553,7 @@
       "BR-S-08"
     ],
     "ok": true,
-    "ms": 1180.2,
+    "ms": 1272.4,
     "valid": false,
     "rules": [
       "BR-CL-18",
@@ -10574,7 +10574,7 @@
       "cvc-datatype-valid.1.2.1"
     ],
     "ok": true,
-    "ms": 1085.2,
+    "ms": 967.7,
     "valid": true,
     "rules": [
       "BR-TMP-6"
@@ -10592,7 +10592,7 @@
       "generic-error"
     ],
     "ok": true,
-    "ms": 654.8,
+    "ms": 627.6,
     "valid": false,
     "rules": [],
     "explained": true,
@@ -10608,7 +10608,7 @@
       "cvc-complex-type.2.4.a"
     ],
     "ok": true,
-    "ms": 1282.3,
+    "ms": 2513.8,
     "valid": false,
     "rules": [
       "BR-02"
@@ -10626,7 +10626,7 @@
       "cvc-complex-type.2.4.a"
     ],
     "ok": true,
-    "ms": 1034.6,
+    "ms": 2464.9,
     "valid": false,
     "rules": [
       "BR-03"
@@ -10644,7 +10644,7 @@
       "BR-05"
     ],
     "ok": true,
-    "ms": 999.7,
+    "ms": 1166.4,
     "valid": false,
     "rules": [
       "BR-05"
@@ -10662,7 +10662,7 @@
       "BR-DE-15"
     ],
     "ok": true,
-    "ms": 1202.1,
+    "ms": 1551.1,
     "valid": false,
     "rules": [
       "BR-DE-15"
@@ -10680,7 +10680,7 @@
       "BR-06"
     ],
     "ok": true,
-    "ms": 1182.3,
+    "ms": 2297.6,
     "valid": false,
     "rules": [
       "BR-06"
@@ -10699,7 +10699,7 @@
       "PEPPOL-EN16931-R008"
     ],
     "ok": true,
-    "ms": 901.3,
+    "ms": 1018.4,
     "valid": false,
     "rules": [
       "BR-07",
@@ -10718,7 +10718,7 @@
       "BR-DE-2"
     ],
     "ok": true,
-    "ms": 1212.4,
+    "ms": 1255.1,
     "valid": false,
     "rules": [
       "BR-DE-2"
@@ -10736,7 +10736,7 @@
       "BR-DE-1"
     ],
     "ok": true,
-    "ms": 1095.5,
+    "ms": 934.5,
     "valid": false,
     "rules": [
       "BR-DE-1"
@@ -10755,7 +10755,7 @@
       "BR-CO-13"
     ],
     "ok": true,
-    "ms": 1115.4,
+    "ms": 1128.2,
     "valid": false,
     "rules": [
       "BR-CO-10",
@@ -10774,7 +10774,7 @@
       "BR-CO-10"
     ],
     "ok": true,
-    "ms": 1225.9,
+    "ms": 1382.6,
     "valid": false,
     "rules": [
       "BR-CO-10",
@@ -10794,7 +10794,7 @@
       "BR-CO-15"
     ],
     "ok": true,
-    "ms": 2489.6,
+    "ms": 1484.5,
     "valid": false,
     "rules": [
       "BR-CO-14",
@@ -10814,7 +10814,7 @@
       "BR-CO-16"
     ],
     "ok": true,
-    "ms": 1978.5,
+    "ms": 1436.2,
     "valid": false,
     "rules": [
       "BR-CO-15",
@@ -10834,7 +10834,7 @@
       "BR-CO-15"
     ],
     "ok": true,
-    "ms": 2958.3,
+    "ms": 1324.1,
     "valid": false,
     "rules": [
       "BR-CL-04",
@@ -10853,7 +10853,7 @@
       "BR-CL-01"
     ],
     "ok": true,
-    "ms": 1647.9,
+    "ms": 1533.0,
     "valid": false,
     "rules": [
       "BR-CL-01",
@@ -10872,7 +10872,7 @@
       "BR-CL-14"
     ],
     "ok": true,
-    "ms": 1915.4,
+    "ms": 1709.0,
     "valid": false,
     "rules": [
       "BR-CL-14"
@@ -10891,7 +10891,7 @@
       "BR-S-08"
     ],
     "ok": true,
-    "ms": 1719.6,
+    "ms": 725.6,
     "valid": false,
     "rules": [
       "BR-CL-18",
@@ -10911,7 +10911,7 @@
       "cvc-datatype-valid.1.2.1"
     ],
     "ok": true,
-    "ms": 1632.2,
+    "ms": 1165.3,
     "valid": true,
     "rules": [
       "BR-TMP-6"
@@ -10929,7 +10929,7 @@
       "generic-error"
     ],
     "ok": true,
-    "ms": 1890.4,
+    "ms": 387.4,
     "valid": false,
     "rules": [],
     "explained": true,
@@ -10945,7 +10945,7 @@
       "cvc-complex-type.2.4.a"
     ],
     "ok": true,
-    "ms": 1533.2,
+    "ms": 922.9,
     "valid": false,
     "rules": [
       "BR-02"
@@ -10963,7 +10963,7 @@
       "cvc-complex-type.2.4.a"
     ],
     "ok": true,
-    "ms": 1107.6,
+    "ms": 1092.0,
     "valid": false,
     "rules": [
       "BR-03"
@@ -10981,7 +10981,7 @@
       "BR-05"
     ],
     "ok": true,
-    "ms": 1550.3,
+    "ms": 1090.0,
     "valid": false,
     "rules": [
       "BR-05"
@@ -10999,7 +10999,7 @@
       "BR-DE-15"
     ],
     "ok": true,
-    "ms": 1577.7,
+    "ms": 802.4,
     "valid": false,
     "rules": [
       "BR-DE-15"
@@ -11017,7 +11017,7 @@
       "BR-06"
     ],
     "ok": true,
-    "ms": 2185.0,
+    "ms": 1028.6,
     "valid": false,
     "rules": [
       "BR-06"
@@ -11036,7 +11036,7 @@
       "PEPPOL-EN16931-R008"
     ],
     "ok": true,
-    "ms": 1486.2,
+    "ms": 1053.2,
     "valid": false,
     "rules": [
       "BR-07",
@@ -11055,7 +11055,7 @@
       "BR-DE-2"
     ],
     "ok": true,
-    "ms": 1314.2,
+    "ms": 971.6,
     "valid": false,
     "rules": [
       "BR-DE-2"
@@ -11073,7 +11073,7 @@
       "BR-DE-1"
     ],
     "ok": true,
-    "ms": 1570.5,
+    "ms": 999.9,
     "valid": false,
     "rules": [
       "BR-DE-1"
@@ -11092,7 +11092,7 @@
       "BR-CO-13"
     ],
     "ok": true,
-    "ms": 1482.9,
+    "ms": 1316.4,
     "valid": false,
     "rules": [
       "BR-CO-10",
@@ -11112,7 +11112,7 @@
       "BR-O-08"
     ],
     "ok": true,
-    "ms": 1588.3,
+    "ms": 1140.1,
     "valid": false,
     "rules": [
       "BR-CO-10",
@@ -11133,7 +11133,7 @@
       "BR-CO-15"
     ],
     "ok": true,
-    "ms": 1558.2,
+    "ms": 1427.2,
     "valid": false,
     "rules": [
       "BR-CO-14",
@@ -11153,7 +11153,7 @@
       "BR-CO-16"
     ],
     "ok": true,
-    "ms": 1206.5,
+    "ms": 1149.1,
     "valid": false,
     "rules": [
       "BR-CO-15",
@@ -11173,7 +11173,7 @@
       "BR-CO-15"
     ],
     "ok": true,
-    "ms": 2023.1,
+    "ms": 931.0,
     "valid": false,
     "rules": [
       "BR-CL-04",
@@ -11192,7 +11192,7 @@
       "BR-CL-01"
     ],
     "ok": true,
-    "ms": 1210.7,
+    "ms": 1189.3,
     "valid": false,
     "rules": [
       "BR-CL-01",
@@ -11211,7 +11211,7 @@
       "BR-CL-14"
     ],
     "ok": true,
-    "ms": 1699.4,
+    "ms": 1126.6,
     "valid": false,
     "rules": [
       "BR-CL-14"
@@ -11231,7 +11231,7 @@
       "BR-O-12"
     ],
     "ok": true,
-    "ms": 1536.3,
+    "ms": 932.3,
     "valid": false,
     "rules": [
       "BR-CL-18",
@@ -11252,7 +11252,7 @@
       "cvc-datatype-valid.1.2.1"
     ],
     "ok": true,
-    "ms": 1500.7,
+    "ms": 787.9,
     "valid": true,
     "rules": [
       "BR-TMP-6"
@@ -11270,7 +11270,7 @@
       "generic-error"
     ],
     "ok": true,
-    "ms": 1604.1,
+    "ms": 564.3,
     "valid": false,
     "rules": [],
     "explained": true,
@@ -11286,7 +11286,7 @@
       "cvc-complex-type.2.4.a"
     ],
     "ok": true,
-    "ms": 1783.1,
+    "ms": 1232.4,
     "valid": false,
     "rules": [
       "BR-02"
@@ -11304,7 +11304,7 @@
       "cvc-complex-type.2.4.a"
     ],
     "ok": true,
-    "ms": 1618.2,
+    "ms": 903.7,
     "valid": false,
     "rules": [
       "BR-03"
@@ -11322,7 +11322,7 @@
       "BR-05"
     ],
     "ok": true,
-    "ms": 1497.4,
+    "ms": 1145.4,
     "valid": false,
     "rules": [
       "BR-05"
@@ -11340,7 +11340,7 @@
       "BR-DE-15"
     ],
     "ok": true,
-    "ms": 1640.7,
+    "ms": 863.8,
     "valid": false,
     "rules": [
       "BR-DE-15"
@@ -11358,7 +11358,7 @@
       "BR-06"
     ],
     "ok": true,
-    "ms": 1230.4,
+    "ms": 886.0,
     "valid": false,
     "rules": [
       "BR-06"
@@ -11377,7 +11377,7 @@
       "PEPPOL-EN16931-R008"
     ],
     "ok": true,
-    "ms": 1518.2,
+    "ms": 1018.0,
     "valid": false,
     "rules": [
       "BR-07",
@@ -11396,7 +11396,7 @@
       "BR-DE-2"
     ],
     "ok": true,
-    "ms": 2111.0,
+    "ms": 1072.8,
     "valid": false,
     "rules": [
       "BR-DE-2"
@@ -11415,7 +11415,7 @@
       "BR-CO-13"
     ],
     "ok": true,
-    "ms": 1819.8,
+    "ms": 1157.2,
     "valid": false,
     "rules": [
       "BR-CO-10",
@@ -11435,7 +11435,7 @@
       "BR-S-08"
     ],
     "ok": true,
-    "ms": 1155.9,
+    "ms": 878.1,
     "valid": false,
     "rules": [
       "BR-CO-10",
@@ -11456,7 +11456,7 @@
       "BR-CO-15"
     ],
     "ok": true,
-    "ms": 2087.8,
+    "ms": 1262.8,
     "valid": false,
     "rules": [
       "BR-CO-14",
@@ -11476,7 +11476,7 @@
       "BR-CO-16"
     ],
     "ok": true,
-    "ms": 2421.9,
+    "ms": 948.5,
     "valid": false,
     "rules": [
       "BR-CO-15",
@@ -11496,7 +11496,7 @@
       "BR-CO-15"
     ],
     "ok": true,
-    "ms": 3401.6,
+    "ms": 1167.6,
     "valid": false,
     "rules": [
       "BR-CL-04",
@@ -11515,7 +11515,7 @@
       "BR-CL-01"
     ],
     "ok": true,
-    "ms": 1368.2,
+    "ms": 1041.6,
     "valid": false,
     "rules": [
       "BR-CL-01",
@@ -11534,7 +11534,7 @@
       "BR-CL-14"
     ],
     "ok": true,
-    "ms": 1377.7,
+    "ms": 870.0,
     "valid": false,
     "rules": [
       "BR-CL-14"
@@ -11553,7 +11553,7 @@
       "BR-S-08"
     ],
     "ok": true,
-    "ms": 1211.7,
+    "ms": 1115.0,
     "valid": false,
     "rules": [
       "BR-CL-18",
@@ -11573,7 +11573,7 @@
       "cvc-datatype-valid.1.2.1"
     ],
     "ok": true,
-    "ms": 1563.6,
+    "ms": 1134.9,
     "valid": true,
     "rules": [
       "BR-TMP-6"
@@ -11591,7 +11591,7 @@
       "generic-error"
     ],
     "ok": true,
-    "ms": 989.5,
+    "ms": 855.2,
     "valid": false,
     "rules": [],
     "explained": true,
@@ -11607,7 +11607,7 @@
       "cvc-complex-type.2.4.a"
     ],
     "ok": true,
-    "ms": 1071.2,
+    "ms": 958.6,
     "valid": false,
     "rules": [
       "BR-02",
@@ -11626,7 +11626,7 @@
       "cvc-complex-type.2.4.a"
     ],
     "ok": true,
-    "ms": 1158.9,
+    "ms": 1054.3,
     "valid": false,
     "rules": [
       "BR-03",
@@ -11645,7 +11645,7 @@
       "BR-05"
     ],
     "ok": true,
-    "ms": 1150.0,
+    "ms": 932.5,
     "valid": false,
     "rules": [
       "BR-05",
@@ -11664,7 +11664,7 @@
       "BR-DE-15"
     ],
     "ok": true,
-    "ms": 1135.5,
+    "ms": 1257.4,
     "valid": true,
     "rules": [
       "UBL-CR-646"
@@ -11682,7 +11682,7 @@
       "BR-06"
     ],
     "ok": true,
-    "ms": 1272.0,
+    "ms": 912.4,
     "valid": false,
     "rules": [
       "BR-06",
@@ -11702,7 +11702,7 @@
       "PEPPOL-EN16931-R008"
     ],
     "ok": true,
-    "ms": 800.4,
+    "ms": 976.0,
     "valid": false,
     "rules": [
       "BR-07",
@@ -11721,7 +11721,7 @@
       "BR-DE-2"
     ],
     "ok": true,
-    "ms": 1864.1,
+    "ms": 988.8,
     "valid": true,
     "rules": [
       "UBL-CR-646"
@@ -11739,7 +11739,7 @@
       "BR-DE-1"
     ],
     "ok": true,
-    "ms": 1989.3,
+    "ms": 788.3,
     "valid": true,
     "rules": [
       "UBL-CR-646"
@@ -11758,7 +11758,7 @@
       "BR-CO-13"
     ],
     "ok": true,
-    "ms": 1455.5,
+    "ms": 804.0,
     "valid": false,
     "rules": [
       "BR-CO-10",
@@ -11778,7 +11778,7 @@
       "BR-CO-10"
     ],
     "ok": true,
-    "ms": 979.3,
+    "ms": 969.8,
     "valid": false,
     "rules": [
       "BR-CO-10",
@@ -11798,7 +11798,7 @@
       "BR-CO-15"
     ],
     "ok": true,
-    "ms": 1471.1,
+    "ms": 951.2,
     "valid": false,
     "rules": [
       "BR-CO-14",
@@ -11820,7 +11820,7 @@
       "BR-DEX-09"
     ],
     "ok": true,
-    "ms": 1241.7,
+    "ms": 890.1,
     "valid": false,
     "rules": [
       "BR-CO-15",
@@ -11841,7 +11841,7 @@
       "BR-CO-15"
     ],
     "ok": true,
-    "ms": 2358.3,
+    "ms": 801.1,
     "valid": false,
     "rules": [
       "BR-CL-04",
@@ -11861,7 +11861,7 @@
       "BR-CL-01"
     ],
     "ok": true,
-    "ms": 1155.8,
+    "ms": 849.6,
     "valid": false,
     "rules": [
       "BR-CL-01",
@@ -11880,7 +11880,7 @@
       "BR-CL-14"
     ],
     "ok": true,
-    "ms": 1054.0,
+    "ms": 867.0,
     "valid": false,
     "rules": [
       "BR-CL-14",
@@ -11900,7 +11900,7 @@
       "PEPPOL-EN16931-R130"
     ],
     "ok": true,
-    "ms": 2798.0,
+    "ms": 944.1,
     "valid": false,
     "rules": [
       "BR-CL-23",
@@ -11920,7 +11920,7 @@
       "BR-S-08"
     ],
     "ok": true,
-    "ms": 1468.8,
+    "ms": 842.8,
     "valid": false,
     "rules": [
       "BR-CL-18",
@@ -11941,7 +11941,7 @@
       "cvc-datatype-valid.1.2.1"
     ],
     "ok": true,
-    "ms": 1045.1,
+    "ms": 1493.2,
     "valid": true,
     "rules": [
       "UBL-CR-646"
@@ -11959,7 +11959,7 @@
       "generic-error"
     ],
     "ok": true,
-    "ms": 750.8,
+    "ms": 623.9,
     "valid": false,
     "rules": [],
     "explained": true,
@@ -11975,7 +11975,7 @@
       "cvc-complex-type.2.4.a"
     ],
     "ok": true,
-    "ms": 960.2,
+    "ms": 758.5,
     "valid": false,
     "rules": [
       "BR-02",
@@ -11994,7 +11994,7 @@
       "cvc-complex-type.2.4.a"
     ],
     "ok": true,
-    "ms": 1034.4,
+    "ms": 806.2,
     "valid": false,
     "rules": [
       "BR-03",
@@ -12013,7 +12013,7 @@
       "BR-05"
     ],
     "ok": true,
-    "ms": 1145.3,
+    "ms": 1050.1,
     "valid": false,
     "rules": [
       "BR-05",
@@ -12032,7 +12032,7 @@
       "BR-DE-15"
     ],
     "ok": true,
-    "ms": 3098.0,
+    "ms": 735.7,
     "valid": true,
     "rules": [
       "UBL-CR-646"
@@ -12050,7 +12050,7 @@
       "BR-06"
     ],
     "ok": true,
-    "ms": 1990.7,
+    "ms": 1146.9,
     "valid": false,
     "rules": [
       "BR-06",
@@ -12070,7 +12070,7 @@
       "PEPPOL-EN16931-R008"
     ],
     "ok": true,
-    "ms": 1859.3,
+    "ms": 1157.4,
     "valid": false,
     "rules": [
       "BR-07",
@@ -12089,7 +12089,7 @@
       "BR-DE-2"
     ],
     "ok": true,
-    "ms": 1414.9,
+    "ms": 837.4,
     "valid": true,
     "rules": [
       "UBL-CR-646"
@@ -12107,7 +12107,7 @@
       "BR-DE-1"
     ],
     "ok": true,
-    "ms": 1738.1,
+    "ms": 1476.6,
     "valid": true,
     "rules": [
       "UBL-CR-646"
@@ -12126,7 +12126,7 @@
       "BR-CO-13"
     ],
     "ok": true,
-    "ms": 1572.2,
+    "ms": 1098.0,
     "valid": false,
     "rules": [
       "BR-CO-10",
@@ -12147,7 +12147,7 @@
       "BR-S-08"
     ],
     "ok": true,
-    "ms": 1774.1,
+    "ms": 1110.8,
     "valid": false,
     "rules": [
       "BR-CO-10",
@@ -12168,7 +12168,7 @@
       "BR-CO-15"
     ],
     "ok": true,
-    "ms": 1441.3,
+    "ms": 833.6,
     "valid": false,
     "rules": [
       "BR-CO-14",
@@ -12190,7 +12190,7 @@
       "BR-DEX-09"
     ],
     "ok": true,
-    "ms": 1045.4,
+    "ms": 708.8,
     "valid": false,
     "rules": [
       "BR-CO-15",
@@ -12211,7 +12211,7 @@
       "BR-CO-15"
     ],
     "ok": true,
-    "ms": 1317.2,
+    "ms": 808.5,
     "valid": false,
     "rules": [
       "BR-CL-04",
@@ -12231,7 +12231,7 @@
       "BR-CL-01"
     ],
     "ok": true,
-    "ms": 1360.6,
+    "ms": 1159.2,
     "valid": false,
     "rules": [
       "BR-CL-01",
@@ -12250,7 +12250,7 @@
       "BR-CL-14"
     ],
     "ok": true,
-    "ms": 1382.6,
+    "ms": 691.6,
     "valid": false,
     "rules": [
       "BR-CL-14",
@@ -12270,7 +12270,7 @@
       "BR-S-08"
     ],
     "ok": true,
-    "ms": 1054.1,
+    "ms": 797.5,
     "valid": false,
     "rules": [
       "BR-CL-18",
@@ -12291,7 +12291,7 @@
       "cvc-datatype-valid.1.2.1"
     ],
     "ok": true,
-    "ms": 1064.5,
+    "ms": 885.3,
     "valid": true,
     "rules": [
       "UBL-CR-646"
@@ -12309,7 +12309,7 @@
       "generic-error"
     ],
     "ok": true,
-    "ms": 952.6,
+    "ms": 409.1,
     "valid": false,
     "rules": [],
     "explained": true,
@@ -12325,7 +12325,7 @@
       "cvc-complex-type.2.4.a"
     ],
     "ok": true,
-    "ms": 1535.8,
+    "ms": 912.5,
     "valid": false,
     "rules": [
       "BR-02",
@@ -12344,7 +12344,7 @@
       "cvc-complex-type.2.4.a"
     ],
     "ok": true,
-    "ms": 1194.1,
+    "ms": 1037.3,
     "valid": false,
     "rules": [
       "BR-03",
@@ -12363,7 +12363,7 @@
       "BR-05"
     ],
     "ok": true,
-    "ms": 1549.3,
+    "ms": 973.1,
     "valid": false,
     "rules": [
       "BR-05",
@@ -12382,7 +12382,7 @@
       "BR-DE-15"
     ],
     "ok": true,
-    "ms": 1180.8,
+    "ms": 824.4,
     "valid": true,
     "rules": [
       "UBL-CR-646"
@@ -12400,7 +12400,7 @@
       "BR-06"
     ],
     "ok": true,
-    "ms": 1258.2,
+    "ms": 1198.3,
     "valid": false,
     "rules": [
       "BR-06",
@@ -12420,7 +12420,7 @@
       "PEPPOL-EN16931-R008"
     ],
     "ok": true,
-    "ms": 1306.8,
+    "ms": 860.2,
     "valid": false,
     "rules": [
       "BR-07",
@@ -12439,7 +12439,7 @@
       "BR-DE-2"
     ],
     "ok": true,
-    "ms": 1559.7,
+    "ms": 943.7,
     "valid": true,
     "rules": [
       "UBL-CR-646"
@@ -12457,7 +12457,7 @@
       "BR-DE-1"
     ],
     "ok": true,
-    "ms": 1230.6,
+    "ms": 722.3,
     "valid": true,
     "rules": [
       "UBL-CR-646"
@@ -12476,7 +12476,7 @@
       "BR-CO-13"
     ],
     "ok": true,
-    "ms": 1573.1,
+    "ms": 1444.9,
     "valid": false,
     "rules": [
       "BR-CO-10",
@@ -12497,7 +12497,7 @@
       "BR-S-08"
     ],
     "ok": true,
-    "ms": 1391.0,
+    "ms": 994.3,
     "valid": false,
     "rules": [
       "BR-CO-10",
@@ -12518,7 +12518,7 @@
       "BR-CO-15"
     ],
     "ok": true,
-    "ms": 1168.6,
+    "ms": 988.7,
     "valid": false,
     "rules": [
       "BR-CO-14",
@@ -12540,7 +12540,7 @@
       "BR-DEX-09"
     ],
     "ok": true,
-    "ms": 1084.0,
+    "ms": 1103.7,
     "valid": false,
     "rules": [
       "BR-CO-15",
@@ -12561,7 +12561,7 @@
       "BR-CO-15"
     ],
     "ok": true,
-    "ms": 1177.4,
+    "ms": 1085.6,
     "valid": false,
     "rules": [
       "BR-CL-04",
@@ -12581,7 +12581,7 @@
       "BR-CL-01"
     ],
     "ok": true,
-    "ms": 653.1,
+    "ms": 916.2,
     "valid": false,
     "rules": [
       "BR-CL-01",
@@ -12600,7 +12600,7 @@
       "BR-CL-14"
     ],
     "ok": true,
-    "ms": 997.2,
+    "ms": 756.8,
     "valid": false,
     "rules": [
       "BR-CL-14",
@@ -12620,7 +12620,7 @@
       "BR-S-08"
     ],
     "ok": true,
-    "ms": 1030.4,
+    "ms": 1134.6,
     "valid": false,
     "rules": [
       "BR-CL-18",
@@ -12641,7 +12641,7 @@
       "cvc-datatype-valid.1.2.1"
     ],
     "ok": true,
-    "ms": 2293.4,
+    "ms": 1053.4,
     "valid": true,
     "rules": [
       "UBL-CR-646"
@@ -12659,7 +12659,7 @@
       "generic-error"
     ],
     "ok": true,
-    "ms": 761.3,
+    "ms": 584.9,
     "valid": false,
     "rules": [],
     "explained": true,
@@ -12675,7 +12675,7 @@
       "cvc-complex-type.2.4.a"
     ],
     "ok": true,
-    "ms": 1390.8,
+    "ms": 1173.7,
     "valid": false,
     "rules": [
       "BR-02",
@@ -12694,7 +12694,7 @@
       "cvc-complex-type.2.4.a"
     ],
     "ok": true,
-    "ms": 1766.5,
+    "ms": 927.9,
     "valid": false,
     "rules": [
       "BR-03",
@@ -12713,7 +12713,7 @@
       "BR-05"
     ],
     "ok": true,
-    "ms": 1625.5,
+    "ms": 911.1,
     "valid": false,
     "rules": [
       "BR-05",
@@ -12732,7 +12732,7 @@
       "BR-DE-15"
     ],
     "ok": true,
-    "ms": 1204.9,
+    "ms": 839.3,
     "valid": true,
     "rules": [
       "UBL-CR-646"
@@ -12750,7 +12750,7 @@
       "BR-06"
     ],
     "ok": true,
-    "ms": 1136.8,
+    "ms": 931.8,
     "valid": false,
     "rules": [
       "BR-06",
@@ -12770,7 +12770,7 @@
       "PEPPOL-EN16931-R008"
     ],
     "ok": true,
-    "ms": 4840.1,
+    "ms": 987.4,
     "valid": false,
     "rules": [
       "BR-07",
@@ -12789,7 +12789,7 @@
       "BR-DE-2"
     ],
     "ok": true,
-    "ms": 2103.5,
+    "ms": 974.2,
     "valid": true,
     "rules": [
       "UBL-CR-646"
@@ -12807,7 +12807,7 @@
       "BR-DE-1"
     ],
     "ok": true,
-    "ms": 3170.0,
+    "ms": 977.2,
     "valid": true,
     "rules": [
       "UBL-CR-646"
@@ -12826,7 +12826,7 @@
       "BR-CO-13"
     ],
     "ok": true,
-    "ms": 2177.9,
+    "ms": 756.2,
     "valid": false,
     "rules": [
       "BR-CO-10",
@@ -12847,7 +12847,7 @@
       "BR-S-08"
     ],
     "ok": true,
-    "ms": 1819.9,
+    "ms": 937.1,
     "valid": false,
     "rules": [
       "BR-CO-10",
@@ -12868,7 +12868,7 @@
       "BR-CO-15"
     ],
     "ok": true,
-    "ms": 1951.9,
+    "ms": 1116.2,
     "valid": false,
     "rules": [
       "BR-CO-14",
@@ -12890,7 +12890,7 @@
       "BR-DEX-09"
     ],
     "ok": true,
-    "ms": 1429.4,
+    "ms": 869.3,
     "valid": false,
     "rules": [
       "BR-CO-15",
@@ -12911,7 +12911,7 @@
       "BR-CO-15"
     ],
     "ok": true,
-    "ms": 1408.4,
+    "ms": 930.8,
     "valid": false,
     "rules": [
       "BR-CL-04",
@@ -12931,7 +12931,7 @@
       "BR-CL-01"
     ],
     "ok": true,
-    "ms": 1166.8,
+    "ms": 1364.2,
     "valid": false,
     "rules": [
       "BR-CL-01",
@@ -12950,7 +12950,7 @@
       "BR-CL-14"
     ],
     "ok": true,
-    "ms": 834.3,
+    "ms": 962.0,
     "valid": false,
     "rules": [
       "BR-CL-14",
@@ -12970,7 +12970,7 @@
       "BR-S-08"
     ],
     "ok": true,
-    "ms": 892.3,
+    "ms": 1009.7,
     "valid": false,
     "rules": [
       "BR-CL-18",
@@ -12991,7 +12991,7 @@
       "cvc-datatype-valid.1.2.1"
     ],
     "ok": true,
-    "ms": 782.3,
+    "ms": 1010.7,
     "valid": true,
     "rules": [
       "UBL-CR-646"
@@ -13009,7 +13009,7 @@
       "generic-error"
     ],
     "ok": true,
-    "ms": 477.5,
+    "ms": 969.3,
     "valid": false,
     "rules": [],
     "explained": true,
@@ -13025,7 +13025,7 @@
       "cvc-complex-type.2.4.a"
     ],
     "ok": true,
-    "ms": 1170.8,
+    "ms": 988.7,
     "valid": false,
     "rules": [
       "BR-02",
@@ -13045,7 +13045,7 @@
       "cvc-complex-type.2.4.a"
     ],
     "ok": true,
-    "ms": 1224.7,
+    "ms": 1045.7,
     "valid": false,
     "rules": [
       "BR-03",
@@ -13067,7 +13067,7 @@
       "BR-DEX-14"
     ],
     "ok": true,
-    "ms": 1297.2,
+    "ms": 1007.0,
     "valid": false,
     "rules": [
       "BR-05",
@@ -13088,7 +13088,7 @@
       "BR-DE-15"
     ],
     "ok": true,
-    "ms": 1033.7,
+    "ms": 962.0,
     "valid": false,
     "rules": [
       "BR-CO-16",
@@ -13108,7 +13108,7 @@
       "BR-CO-16"
     ],
     "ok": true,
-    "ms": 2775.7,
+    "ms": 915.9,
     "valid": false,
     "rules": [
       "BR-06",
@@ -13130,7 +13130,7 @@
       "PEPPOL-EN16931-R008"
     ],
     "ok": true,
-    "ms": 1165.6,
+    "ms": 1330.6,
     "valid": false,
     "rules": [
       "BR-07",
@@ -13151,7 +13151,7 @@
       "BR-DE-2"
     ],
     "ok": true,
-    "ms": 1315.2,
+    "ms": 1249.0,
     "valid": false,
     "rules": [
       "BR-CO-16",
@@ -13171,7 +13171,7 @@
       "BR-DE-1"
     ],
     "ok": true,
-    "ms": 1321.2,
+    "ms": 928.2,
     "valid": false,
     "rules": [
       "BR-CO-16",
@@ -13192,7 +13192,7 @@
       "BR-CO-16"
     ],
     "ok": true,
-    "ms": 1192.3,
+    "ms": 1163.1,
     "valid": false,
     "rules": [
       "BR-CO-10",
@@ -13214,7 +13214,7 @@
       "BR-CO-16"
     ],
     "ok": true,
-    "ms": 928.2,
+    "ms": 1157.4,
     "valid": false,
     "rules": [
       "BR-CO-10",
@@ -13236,7 +13236,7 @@
       "BR-CO-16"
     ],
     "ok": true,
-    "ms": 1424.6,
+    "ms": 1100.2,
     "valid": false,
     "rules": [
       "BR-CO-14",
@@ -13259,7 +13259,7 @@
       "BR-DEX-09"
     ],
     "ok": true,
-    "ms": 1229.8,
+    "ms": 836.2,
     "valid": false,
     "rules": [
       "BR-CO-15",
@@ -13282,7 +13282,7 @@
       "BR-DEX-14"
     ],
     "ok": true,
-    "ms": 1009.8,
+    "ms": 1388.8,
     "valid": false,
     "rules": [
       "BR-CL-04",
@@ -13304,7 +13304,7 @@
       "BR-CO-16"
     ],
     "ok": true,
-    "ms": 2437.6,
+    "ms": 798.6,
     "valid": false,
     "rules": [
       "BR-CL-01",
@@ -13325,7 +13325,7 @@
       "BR-CO-16"
     ],
     "ok": true,
-    "ms": 2945.3,
+    "ms": 986.9,
     "valid": false,
     "rules": [
       "BR-CL-14",
@@ -13347,7 +13347,7 @@
       "BR-S-08"
     ],
     "ok": true,
-    "ms": 1732.0,
+    "ms": 1034.2,
     "valid": false,
     "rules": [
       "BR-CL-18",
@@ -13369,7 +13369,7 @@
       "cvc-datatype-valid.1.2.1"
     ],
     "ok": true,
-    "ms": 1486.9,
+    "ms": 1366.0,
     "valid": false,
     "rules": [
       "BR-CO-16",
@@ -13388,7 +13388,7 @@
       "generic-error"
     ],
     "ok": true,
-    "ms": 1088.0,
+    "ms": 501.7,
     "valid": false,
     "rules": [],
     "explained": true,

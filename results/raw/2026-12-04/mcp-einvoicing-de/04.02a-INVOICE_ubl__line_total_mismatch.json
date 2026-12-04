@@ -1,7 +1,7 @@
 {
   "case": "broken/04.02a-INVOICE_ubl__line_total_mismatch.xml",
   "ok": true,
-  "ms": 163.2,
+  "ms": 8.6,
   "raw": {
     "meta": null,
     "content": [

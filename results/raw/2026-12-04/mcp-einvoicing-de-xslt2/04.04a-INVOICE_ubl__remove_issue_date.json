@@ -1,7 +1,7 @@
 {
   "case": "broken/04.04a-INVOICE_ubl__remove_issue_date.xml",
   "ok": true,
-  "ms": 1766.5,
+  "ms": 927.9,
   "raw": {
     "meta": null,
     "content": [

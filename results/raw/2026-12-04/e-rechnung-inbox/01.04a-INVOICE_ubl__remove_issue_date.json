@@ -1,13 +1,13 @@
 {
   "case": "broken/01.04a-INVOICE_ubl__remove_issue_date.xml",
   "ok": true,
-  "ms": 7.4,
+  "ms": 7.6,
   "raw": {
     "meta": null,
     "content": [
       {
         "type": "text",
-        "text": "{\n  \"status\": \"invalid\",\n  \"score\": 55,\n  \"issueCount\": 1,\n  \"issues\": [\n    {\n      \"id\": \"d9e01f12-dbf5-45b5-8934-f8e21278da11\",\n      \"severity\": \"invalid\",\n      \"code\": \"invoice_date_invalid\",\n      \"field\": \"invoiceDate\",\n      \"message\": \"Das Rechnungsdatum (BT-2) fehlt oder ist kein gültiges Kalenderdatum.\"\n    }\n  ],\n  \"parsed\": {\n    \"invoiceNumber\": \"1234/78/901\",\n    \"invoiceDate\": \"\",\n    \"senderName\": \"[Seller name]\",\n    \"buyerName\": \"[Buyer name]\",\n    \"currency\": \"EUR\",\n    \"grossAmount\": 120,\n    \"customizationId\": \"urn:cen.eu:en16931:2017#compliant#urn:xeinkauf.de:kosit:xrechnung_3.0\",\n    \"specificationId\": \"urn:fdc:peppol.eu:2017:poacc:billing:01:1.0\"\n  }\n}",
+        "text": "{\n  \"status\": \"invalid\",\n  \"score\": 55,\n  \"issueCount\": 1,\n  \"issues\": [\n    {\n      \"id\": \"356f65f4-1129-43e1-9461-39099955e93e\",\n      \"severity\": \"invalid\",\n      \"code\": \"invoice_date_invalid\",\n      \"field\": \"invoiceDate\",\n      \"message\": \"Das Rechnungsdatum (BT-2) fehlt oder ist kein gültiges Kalenderdatum.\"\n    }\n  ],\n  \"parsed\": {\n    \"invoiceNumber\": \"1234/78/901\",\n    \"invoiceDate\": \"\",\n    \"senderName\": \"[Seller name]\",\n    \"buyerName\": \"[Buyer name]\",\n    \"currency\": \"EUR\",\n    \"grossAmount\": 120,\n    \"customizationId\": \"urn:cen.eu:en16931:2017#compliant#urn:xeinkauf.de:kosit:xrechnung_3.0\",\n    \"specificationId\": \"urn:fdc:peppol.eu:2017:poacc:billing:01:1.0\"\n  }\n}",
         "annotations": null,
         "meta": null
       }

@@ -1,13 +1,13 @@
 {
   "case": "broken/01.02a-INVOICE_ubl__gross_mismatch.xml",
   "ok": true,
-  "ms": 13.8,
+  "ms": 6.9,
   "raw": {
     "meta": null,
     "content": [
       {
         "type": "text",
-        "text": "{\n  \"status\": \"invalid\",\n  \"score\": 55,\n  \"issueCount\": 2,\n  \"issues\": [\n    {\n      \"id\": \"e9c4c29b-0b58-4fe9-9611-0f732fd7faf3\",\n      \"severity\": \"warning\",\n      \"code\": \"gross_total_mismatch\",\n      \"field\": \"grossAmount\",\n      \"message\": \"Netto + Umsatzsteuer entspricht nicht dem Rechnungsbetrag brutto. Bitte manuell prüfen.\"\n    },\n    {\n      \"id\": \"2021c335-f3dc-4f05-bdbb-f7bc6e8d3fbb\",\n      \"severity\": \"invalid\",\n      \"code\": \"ubl_amount_due_mismatch\",\n      \"field\": \"grossAmount\",\n      \"message\": \"UBL PayableAmount entspricht nicht TaxInclusiveAmount minus PrepaidAmount plus Rundung.\"\n    }\n  ],\n  \"parsed\": {\n    \"invoiceNumber\": \"123456\",\n    \"invoiceDate\": \"2016-06-21\",\n    \"senderName\": \"[Seller name]\",\n    \"buyerName\": \"[Buyer name]\",\n    \"currency\": \"EUR\",\n    \"grossAmount\": 13.6,\n    \"customizationId\": \"urn:cen.eu:en16931:2017#compliant#urn:xeinkauf.de:kosit:xrechnung_3.0\",\n    \"specificationId\": \"urn:fdc:peppol.eu:2017:poacc:billing:01:1.0\"\n  }\n}",
+        "text": "{\n  \"status\": \"invalid\",\n  \"score\": 55,\n  \"issueCount\": 2,\n  \"issues\": [\n    {\n      \"id\": \"f1bdd210-7e16-4ccf-b1e6-1b514763676c\",\n      \"severity\": \"warning\",\n      \"code\": \"gross_total_mismatch\",\n      \"field\": \"grossAmount\",\n      \"message\": \"Netto + Umsatzsteuer entspricht nicht dem Rechnungsbetrag brutto. Bitte manuell prüfen.\"\n    },\n    {\n      \"id\": \"bddaa94e-4d2c-47b5-a59a-55ad8cd4f79d\",\n      \"severity\": \"invalid\",\n      \"code\": \"ubl_amount_due_mismatch\",\n      \"field\": \"grossAmount\",\n      \"message\": \"UBL PayableAmount entspricht nicht TaxInclusiveAmount minus PrepaidAmount plus Rundung.\"\n    }\n  ],\n  \"parsed\": {\n    \"invoiceNumber\": \"123456\",\n    \"invoiceDate\": \"2016-06-21\",\n    \"senderName\": \"[Seller name]\",\n    \"buyerName\": \"[Buyer name]\",\n    \"currency\": \"EUR\",\n    \"grossAmount\": 13.6,\n    \"customizationId\": \"urn:cen.eu:en16931:2017#compliant#urn:xeinkauf.de:kosit:xrechnung_3.0\",\n    \"specificationId\": \"urn:fdc:peppol.eu:2017:poacc:billing:01:1.0\"\n  }\n}",
         "annotations": null,
         "meta": null
       }

@@ -1,13 +1,13 @@
 {
   "case": "broken/01.05a-INVOICE_ubl__line_amount_mismatch.xml",
   "ok": true,
-  "ms": 8.5,
+  "ms": 6.7,
   "raw": {
     "meta": null,
     "content": [
       {
         "type": "text",
-        "text": "{\n  \"status\": \"warning\",\n  \"score\": 90,\n  \"issueCount\": 1,\n  \"issues\": [\n    {\n      \"id\": \"0a78cf30-6c4f-47a0-8f5d-835e518adb27\",\n      \"severity\": \"warning\",\n      \"code\": \"line_total_mismatch\",\n      \"field\": \"netAmount\",\n      \"message\": \"Die Summe der Positionen weicht vom erkannten Nettobetrag ab. Bitte manuell prüfen.\"\n    }\n  ],\n  \"parsed\": {\n    \"invoiceNumber\": \"PRG1502112\",\n    \"invoiceDate\": \"2015-04-24\",\n    \"senderName\": \"[Seller name]\",\n    \"buyerName\": \"[Buyer name]\",\n    \"currency\": \"EUR\",\n    \"grossAmount\": 10555.3,\n    \"customizationId\": \"urn:cen.eu:en16931:2017#compliant#urn:xeinkauf.de:kosit:xrechnung_3.0\",\n    \"specificationId\": \"urn:fdc:peppol.eu:2017:poacc:billing:01:1.0\"\n  }\n}",
+        "text": "{\n  \"status\": \"warning\",\n  \"score\": 90,\n  \"issueCount\": 1,\n  \"issues\": [\n    {\n      \"id\": \"6f4fd8a1-4442-4243-ad67-b3f219e5dd94\",\n      \"severity\": \"warning\",\n      \"code\": \"line_total_mismatch\",\n      \"field\": \"netAmount\",\n      \"message\": \"Die Summe der Positionen weicht vom erkannten Nettobetrag ab. Bitte manuell prüfen.\"\n    }\n  ],\n  \"parsed\": {\n    \"invoiceNumber\": \"PRG1502112\",\n    \"invoiceDate\": \"2015-04-24\",\n    \"senderName\": \"[Seller name]\",\n    \"buyerName\": \"[Buyer name]\",\n    \"currency\": \"EUR\",\n    \"grossAmount\": 10555.3,\n    \"customizationId\": \"urn:cen.eu:en16931:2017#compliant#urn:xeinkauf.de:kosit:xrechnung_3.0\",\n    \"specificationId\": \"urn:fdc:peppol.eu:2017:poacc:billing:01:1.0\"\n  }\n}",
         "annotations": null,
         "meta": null
       }

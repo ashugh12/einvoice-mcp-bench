@@ -1,7 +1,7 @@
 {
   "case": "broken/05.01a-INVOICE_ubl__remove_buyer_reference.xml",
   "ok": true,
-  "ms": 1033.7,
+  "ms": 962.0,
   "raw": {
     "meta": null,
     "content": [

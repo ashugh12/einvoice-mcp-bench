@@ -1,13 +1,13 @@
 {
   "case": "broken/04.02a-INVOICE_ubl__invalid_invoice_type.xml",
   "ok": true,
-  "ms": 10.9,
+  "ms": 2.7,
   "raw": {
     "meta": null,
     "content": [
       {
         "type": "text",
-        "text": "{\n  \"status\": \"invalid\",\n  \"score\": 55,\n  \"issueCount\": 2,\n  \"issues\": [\n    {\n      \"id\": \"814cb508-f95e-4dd8-ab63-3e80ac9aff05\",\n      \"severity\": \"warning\",\n      \"code\": \"line_total_mismatch\",\n      \"field\": \"netAmount\",\n      \"message\": \"Die Summe der Positionen weicht vom erkannten Nettobetrag ab. Bitte manuell prüfen.\"\n    },\n    {\n      \"id\": \"525019df-81d5-4be0-9499-136a320a4f3f\",\n      \"severity\": \"invalid\",\n      \"code\": \"unsupported_xrechnung_profile\",\n      \"field\": \"customizationId\",\n      \"message\": \"Die XRechnung verwendet keine von KoSIT unterstützte Standard-XRechnung-3.0/4.0-Profil-URN.\"\n    }\n  ],\n  \"parsed\": {\n    \"invoiceNumber\": \"12345\",\n    \"invoiceDate\": \"2019-05-15\",\n    \"senderName\": \"[Seller name]\",\n    \"buyerName\": \"[Buyer name]\",\n    \"currency\": \"EUR\",\n    \"grossAmount\": 32.99,\n    \"customizationId\": \"urn:cen.eu:en16931:2017#compliant#urn:xeinkauf.de:kosit:xrechnung_3.0#conformant#urn:xeinkauf.de:kosit:extension:xrechnung_3.0\",\n    \"specificationId\": \"urn:fdc:peppol.eu:2017:poacc:billing:01:1.0\"\n  }\n}",
+        "text": "{\n  \"status\": \"invalid\",\n  \"score\": 55,\n  \"issueCount\": 2,\n  \"issues\": [\n    {\n      \"id\": \"a9c3abd5-df45-445d-885e-b55354f3f044\",\n      \"severity\": \"warning\",\n      \"code\": \"line_total_mismatch\",\n      \"field\": \"netAmount\",\n      \"message\": \"Die Summe der Positionen weicht vom erkannten Nettobetrag ab. Bitte manuell prüfen.\"\n    },\n    {\n      \"id\": \"44ac5c75-b2e5-481b-b3ac-8fcf7db65e50\",\n      \"severity\": \"invalid\",\n      \"code\": \"unsupported_xrechnung_profile\",\n      \"field\": \"customizationId\",\n      \"message\": \"Die XRechnung verwendet keine von KoSIT unterstützte Standard-XRechnung-3.0/4.0-Profil-URN.\"\n    }\n  ],\n  \"parsed\": {\n    \"invoiceNumber\": \"12345\",\n    \"invoiceDate\": \"2019-05-15\",\n    \"senderName\": \"[Seller name]\",\n    \"buyerName\": \"[Buyer name]\",\n    \"currency\": \"EUR\",\n    \"grossAmount\": 32.99,\n    \"customizationId\": \"urn:cen.eu:en16931:2017#compliant#urn:xeinkauf.de:kosit:xrechnung_3.0#conformant#urn:xeinkauf.de:kosit:extension:xrechnung_3.0\",\n    \"specificationId\": \"urn:fdc:peppol.eu:2017:poacc:billing:01:1.0\"\n  }\n}",
         "annotations": null,
         "meta": null
       }

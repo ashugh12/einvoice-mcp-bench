@@ -1,7 +1,7 @@
 {
   "case": "broken/04.01a-INVOICE_ubl__remove_invoice_number.xml",
   "ok": true,
-  "ms": 7.3,
+  "ms": 1.6,
   "raw": {
     "meta": null,
     "content": [

@@ -1,7 +1,7 @@
 {
   "case": "broken/04.03a-INVOICE_ubl__invalid_invoice_type.xml",
   "ok": true,
-  "ms": 18.7,
+  "ms": 4.3,
   "raw": {
     "meta": null,
     "content": [

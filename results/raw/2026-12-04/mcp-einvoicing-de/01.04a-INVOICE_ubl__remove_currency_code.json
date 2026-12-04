@@ -1,7 +1,7 @@
 {
   "case": "broken/01.04a-INVOICE_ubl__remove_currency_code.xml",
   "ok": true,
-  "ms": 43.5,
+  "ms": 15.2,
   "raw": {
     "meta": null,
     "content": [

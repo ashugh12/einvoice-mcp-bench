@@ -1,13 +1,13 @@
 {
   "case": "broken/04.04a-INVOICE_ubl__remove_currency_code.xml",
   "ok": true,
-  "ms": 15.0,
+  "ms": 5.1,
   "raw": {
     "meta": null,
     "content": [
       {
         "type": "text",
-        "text": "{\n  \"status\": \"invalid\",\n  \"score\": 55,\n  \"issueCount\": 2,\n  \"issues\": [\n    {\n      \"id\": \"284b761d-beb5-44c9-aa94-d66e55d73214\",\n      \"severity\": \"warning\",\n      \"code\": \"line_total_mismatch\",\n      \"field\": \"netAmount\",\n      \"message\": \"Die Summe der Positionen weicht vom erkannten Nettobetrag ab. Bitte manuell prüfen.\"\n    },\n    {\n      \"id\": \"016f21a6-3258-4001-ba3f-98fa7ca2633c\",\n      \"severity\": \"invalid\",\n      \"code\": \"unsupported_xrechnung_profile\",\n      \"field\": \"customizationId\",\n      \"message\": \"Die XRechnung verwendet keine von KoSIT unterstützte Standard-XRechnung-3.0/4.0-Profil-URN.\"\n    }\n  ],\n  \"parsed\": {\n    \"invoiceNumber\": \"17794\",\n    \"invoiceDate\": \"2021-07-14\",\n    \"senderName\": \"Test Gerüstbau GmbH\",\n    \"buyerName\": \"Bau Auftraggeber\",\n    \"currency\": \"EUR\",\n    \"grossAmount\": 4175.44,\n    \"customizationId\": \"urn:cen.eu:en16931:2017#compliant#urn:xeinkauf.de:kosit:xrechnung_3.0#conformant#urn:xeinkauf.de:kosit:extension:xrechnung_3.0\",\n    \"specificationId\": \"urn:fdc:peppol.eu:2017:poacc:billing:01:1.0\"\n  }\n}",
+        "text": "{\n  \"status\": \"invalid\",\n  \"score\": 55,\n  \"issueCount\": 2,\n  \"issues\": [\n    {\n      \"id\": \"6cfb2d07-8255-4d43-9dad-f51b1936c28b\",\n      \"severity\": \"warning\",\n      \"code\": \"line_total_mismatch\",\n      \"field\": \"netAmount\",\n      \"message\": \"Die Summe der Positionen weicht vom erkannten Nettobetrag ab. Bitte manuell prüfen.\"\n    },\n    {\n      \"id\": \"51ba77b9-07f8-4fbe-91bf-cd2c53cc01f0\",\n      \"severity\": \"invalid\",\n      \"code\": \"unsupported_xrechnung_profile\",\n      \"field\": \"customizationId\",\n      \"message\": \"Die XRechnung verwendet keine von KoSIT unterstützte Standard-XRechnung-3.0/4.0-Profil-URN.\"\n    }\n  ],\n  \"parsed\": {\n    \"invoiceNumber\": \"17794\",\n    \"invoiceDate\": \"2021-07-14\",\n    \"senderName\": \"Test Gerüstbau GmbH\",\n    \"buyerName\": \"Bau Auftraggeber\",\n    \"currency\": \"EUR\",\n    \"grossAmount\": 4175.44,\n    \"customizationId\": \"urn:cen.eu:en16931:2017#compliant#urn:xeinkauf.de:kosit:xrechnung_3.0#conformant#urn:xeinkauf.de:kosit:extension:xrechnung_3.0\",\n    \"specificationId\": \"urn:fdc:peppol.eu:2017:poacc:billing:01:1.0\"\n  }\n}",
         "annotations": null,
         "meta": null
       }

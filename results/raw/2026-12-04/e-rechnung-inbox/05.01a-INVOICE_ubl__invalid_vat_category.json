@@ -1,13 +1,13 @@
 {
   "case": "broken/05.01a-INVOICE_ubl__invalid_vat_category.xml",
   "ok": true,
-  "ms": 12.5,
+  "ms": 2.7,
   "raw": {
     "meta": null,
     "content": [
       {
         "type": "text",
-        "text": "{\n  \"status\": \"invalid\",\n  \"score\": 55,\n  \"issueCount\": 2,\n  \"issues\": [\n    {\n      \"id\": \"d6c1ed4a-3228-4993-9d78-1b9da8445d6f\",\n      \"severity\": \"invalid\",\n      \"code\": \"unsupported_xrechnung_profile\",\n      \"field\": \"customizationId\",\n      \"message\": \"Die XRechnung verwendet keine von KoSIT unterstützte Standard-XRechnung-3.0/4.0-Profil-URN.\"\n    },\n    {\n      \"id\": \"277ab048-56e8-4361-a54b-95ff87e6e842\",\n      \"severity\": \"invalid\",\n      \"code\": \"ubl_amount_due_mismatch\",\n      \"field\": \"grossAmount\",\n      \"message\": \"UBL PayableAmount entspricht nicht TaxInclusiveAmount minus PrepaidAmount plus Rundung.\"\n    }\n  ],\n  \"parsed\": {\n    \"invoiceNumber\": \"123456XX\",\n    \"invoiceDate\": \"2016-04-04\",\n    \"senderName\": \"[Seller name]\",\n    \"buyerName\": \"[Buyer name]\",\n    \"currency\": \"EUR\",\n    \"grossAmount\": 336.9,\n    \"customizationId\": \"urn:cen.eu:en16931:2017#compliant#urn:xeinkauf.de:kosit:xrechnung_3.0#conformant#urn:xeinkauf.de:kosit:extension:xrechnung_3.0\",\n    \"specificationId\": \"urn:fdc:peppol.eu:2017:poacc:billing:01:1.0\"\n  }\n}",
+        "text": "{\n  \"status\": \"invalid\",\n  \"score\": 55,\n  \"issueCount\": 2,\n  \"issues\": [\n    {\n      \"id\": \"bd40fbda-78ca-4f0a-ba2f-6566c2131e16\",\n      \"severity\": \"invalid\",\n      \"code\": \"unsupported_xrechnung_profile\",\n      \"field\": \"customizationId\",\n      \"message\": \"Die XRechnung verwendet keine von KoSIT unterstützte Standard-XRechnung-3.0/4.0-Profil-URN.\"\n    },\n    {\n      \"id\": \"2caa05b2-72c4-4847-800e-b89a163e5756\",\n      \"severity\": \"invalid\",\n      \"code\": \"ubl_amount_due_mismatch\",\n      \"field\": \"grossAmount\",\n      \"message\": \"UBL PayableAmount entspricht nicht TaxInclusiveAmount minus PrepaidAmount plus Rundung.\"\n    }\n  ],\n  \"parsed\": {\n    \"invoiceNumber\": \"123456XX\",\n    \"invoiceDate\": \"2016-04-04\",\n    \"senderName\": \"[Seller name]\",\n    \"buyerName\": \"[Buyer name]\",\n    \"currency\": \"EUR\",\n    \"grossAmount\": 336.9,\n    \"customizationId\": \"urn:cen.eu:en16931:2017#compliant#urn:xeinkauf.de:kosit:xrechnung_3.0#conformant#urn:xeinkauf.de:kosit:extension:xrechnung_3.0\",\n    \"specificationId\": \"urn:fdc:peppol.eu:2017:poacc:billing:01:1.0\"\n  }\n}",
         "annotations": null,
         "meta": null
       }

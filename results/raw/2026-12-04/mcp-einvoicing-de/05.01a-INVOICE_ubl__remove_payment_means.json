@@ -1,7 +1,7 @@
 {
   "case": "broken/05.01a-INVOICE_ubl__remove_payment_means.xml",
   "ok": true,
-  "ms": 22.1,
+  "ms": 9.9,
   "raw": {
     "meta": null,
     "content": [

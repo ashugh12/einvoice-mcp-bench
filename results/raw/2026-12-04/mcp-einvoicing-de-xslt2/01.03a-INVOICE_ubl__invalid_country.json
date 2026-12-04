@@ -1,7 +1,7 @@
 {
   "case": "broken/01.03a-INVOICE_ubl__invalid_country.xml",
   "ok": true,
-  "ms": 1915.4,
+  "ms": 1709.0,
   "raw": {
     "meta": null,
     "content": [

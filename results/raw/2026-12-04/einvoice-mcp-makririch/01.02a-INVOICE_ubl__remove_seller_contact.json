@@ -1,7 +1,7 @@
 {
   "case": "broken/01.02a-INVOICE_ubl__remove_seller_contact.xml",
   "ok": true,
-  "ms": 5.0,
+  "ms": 2.7,
   "raw": {
     "meta": null,
     "content": [

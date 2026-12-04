@@ -1,7 +1,7 @@
 {
   "case": "broken/04.01a-INVOICE_ubl__invalid_vat_category.xml",
   "ok": true,
-  "ms": 1468.8,
+  "ms": 842.8,
   "raw": {
     "meta": null,
     "content": [

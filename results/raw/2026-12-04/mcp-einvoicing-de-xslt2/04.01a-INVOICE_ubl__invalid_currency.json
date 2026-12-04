@@ -1,7 +1,7 @@
 {
   "case": "broken/04.01a-INVOICE_ubl__invalid_currency.xml",
   "ok": true,
-  "ms": 2358.3,
+  "ms": 801.1,
   "raw": {
     "meta": null,
     "content": [

@@ -1,7 +1,7 @@
 {
   "case": "broken/01.01a-INVOICE_ubl__vat_total_mismatch.xml",
   "ok": true,
-  "ms": 112.6,
+  "ms": 10.0,
   "raw": {
     "meta": null,
     "content": [
