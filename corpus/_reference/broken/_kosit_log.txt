@@ -1,0 +1,659 @@
+java -jar /Users/ashutosh/einvoice-mcp-bench/tools/kosit/validator/validator-1.6.3-standalone.jar -s /Users/ashutosh/einvoice-mcp-bench/tools/kosit/xrechnung/xrechnung-3.0.2-validator-configuration-2026-08-31/scenarios.xml -r /Users/ashutosh/einvoice-mcp-bench/tools/kosit/xrechnung/xrechnung-3.0.2-validator-configuration-2026-08-31 -o /Users/ashutosh/einvoice-mcp-bench/corpus/_reference/broken /Users/ashutosh/einvoice-mcp-bench/corpus/broken/01.01a-INVOICE_ubl__remove_invoice_number.xml /Users/ashutosh/einvoice-mcp-bench/corpus/broken/01.01a-INVOICE_ubl__remove_issue_date.xml /Users/ashutosh/einvoice-mcp-bench/corpus/broken/01.01a-INVOICE_ubl__remove_currency_code.xml /Users/ashutosh/einvoice-mcp-bench/corpus/broken/01.01a-INVOICE_ubl__remove_buyer_reference.xml /Users/ashutosh/einvoice-mcp-bench/corpus/broken/01.01a-INVOICE_ubl__remove_seller_name.xml /Users/ashutosh/einvoice-mcp-bench/corpus/broken/01.01a-INVOICE_ubl__remove_buyer_name.xml /Users/ashutosh/einvoice-mcp-bench/corpus/broken/01.01a-INVOICE_ubl__remove_seller_contact.xml /Users/ashutosh/einvoice-mcp-bench/corpus/broken/01.01a-INVOICE_ubl__remove_payment_means.xml /Users/ashutosh/einvoice-mcp-bench/corpus/broken/01.01a-INVOICE_ubl__line_total_mismatch.xml /Users/ashutosh/einvoice-mcp-bench/corpus/broken/01.01a-INVOICE_ubl__line_amount_mismatch.xml /Users/ashutosh/einvoice-mcp-bench/corpus/broken/01.01a-INVOICE_ubl__vat_total_mismatch.xml /Users/ashutosh/einvoice-mcp-bench/corpus/broken/01.01a-INVOICE_ubl__gross_mismatch.xml /Users/ashutosh/einvoice-mcp-bench/corpus/broken/01.01a-INVOICE_ubl__invalid_currency.xml /Users/ashutosh/einvoice-mcp-bench/corpus/broken/01.01a-INVOICE_ubl__invalid_invoice_type.xml /Users/ashutosh/einvoice-mcp-bench/corpus/broken/01.01a-INVOICE_ubl__invalid_country.xml /Users/ashutosh/einvoice-mcp-bench/corpus/broken/01.01a-INVOICE_ubl__invalid_unit_code.xml /Users/ashutosh/einvoice-mcp-bench/corpus/broken/01.01a-INVOICE_ubl__invalid_vat_category.xml /Users/ashutosh/einvoice-mcp-bench/corpus/broken/01.01a-INVOICE_ubl__invalid_date_format.xml /Users/ashutosh/einvoice-mcp-bench/corpus/broken/01.01a-INVOICE_ubl__unclosed_tag.xml /Users/ashutosh/einvoice-mcp-bench/corpus/broken/01.02a-INVOICE_ubl__remove_invoice_number.xml /Users/ashutosh/einvoice-mcp-bench/corpus/broken/01.02a-INVOICE_ubl__remove_issue_date.xml /Users/ashutosh/einvoice-mcp-bench/corpus/broken/01.02a-INVOICE_ubl__remove_currency_code.xml /Users/ashutosh/einvoice-mcp-bench/corpus/broken/01.02a-INVOICE_ubl__remove_buyer_reference.xml /Users/ashutosh/einvoice-mcp-bench/corpus/broken/01.02a-INVOICE_ubl__remove_seller_name.xml /Users/ashutosh/einvoice-mcp-bench/corpus/broken/01.02a-INVOICE_ubl__remove_buyer_name.xml /Users/ashutosh/einvoice-mcp-bench/corpus/broken/01.02a-INVOICE_ubl__remove_seller_contact.xml /Users/ashutosh/einvoice-mcp-bench/corpus/broken/01.02a-INVOICE_ubl__remove_payment_means.xml /Users/ashutosh/einvoice-mcp-bench/corpus/broken/01.02a-INVOICE_ubl__line_total_mismatch.xml /Users/ashutosh/einvoice-mcp-bench/corpus/broken/01.02a-INVOICE_ubl__line_amount_mismatch.xml /Users/ashutosh/einvoice-mcp-bench/corpus/broken/01.02a-INVOICE_ubl__vat_total_mismatch.xml /Users/ashutosh/einvoice-mcp-bench/corpus/broken/01.02a-INVOICE_ubl__gross_mismatch.xml /Users/ashutosh/einvoice-mcp-bench/corpus/broken/01.02a-INVOICE_ubl__invalid_currency.xml /Users/ashutosh/einvoice-mcp-bench/corpus/broken/01.02a-INVOICE_ubl__invalid_invoice_type.xml /Users/ashutosh/einvoice-mcp-bench/corpus/broken/01.02a-INVOICE_ubl__invalid_country.xml /Users/ashutosh/einvoice-mcp-bench/corpus/broken/01.02a-INVOICE_ubl__invalid_unit_code.xml /Users/ashutosh/einvoice-mcp-bench/corpus/broken/01.02a-INVOICE_ubl__invalid_vat_category.xml /Users/ashutosh/einvoice-mcp-bench/corpus/broken/01.02a-INVOICE_ubl__invalid_date_format.xml /Users/ashutosh/einvoice-mcp-bench/corpus/broken/01.02a-INVOICE_ubl__unclosed_tag.xml /Users/ashutosh/einvoice-mcp-bench/corpus/broken/01.03a-INVOICE_ubl__remove_invoice_number.xml /Users/ashutosh/einvoice-mcp-bench/corpus/broken/01.03a-INVOICE_ubl__remove_issue_date.xml /Users/ashutosh/einvoice-mcp-bench/corpus/broken/01.03a-INVOICE_ubl__remove_currency_code.xml /Users/ashutosh/einvoice-mcp-bench/corpus/broken/01.03a-INVOICE_ubl__remove_buyer_reference.xml /Users/ashutosh/einvoice-mcp-bench/corpus/broken/01.03a-INVOICE_ubl__remove_seller_name.xml /Users/ashutosh/einvoice-mcp-bench/corpus/broken/01.03a-INVOICE_ubl__remove_buyer_name.xml /Users/ashutosh/einvoice-mcp-bench/corpus/broken/01.03a-INVOICE_ubl__remove_seller_contact.xml /Users/ashutosh/einvoice-mcp-bench/corpus/broken/01.03a-INVOICE_ubl__remove_payment_means.xml /Users/ashutosh/einvoice-mcp-bench/corpus/broken/01.03a-INVOICE_ubl__line_total_mismatch.xml /Users/ashutosh/einvoice-mcp-bench/corpus/broken/01.03a-INVOICE_ubl__line_amount_mismatch.xml /Users/ashutosh/einvoice-mcp-bench/corpus/broken/01.03a-INVOICE_ubl__vat_total_mismatch.xml /Users/ashutosh/einvoice-mcp-bench/corpus/broken/01.03a-INVOICE_ubl__gross_mismatch.xml /Users/ashutosh/einvoice-mcp-bench/corpus/broken/01.03a-INVOICE_ubl__invalid_currency.xml /Users/ashutosh/einvoice-mcp-bench/corpus/broken/01.03a-INVOICE_ubl__invalid_invoice_type.xml /Users/ashutosh/einvoice-mcp-bench/corpus/broken/01.03a-INVOICE_ubl__invalid_country.xml /Users/ashutosh/einvoice-mcp-bench/corpus/broken/01.03a-INVOICE_ubl__invalid_unit_code.xml /Users/ashutosh/einvoice-mcp-bench/corpus/broken/01.03a-INVOICE_ubl__invalid_vat_category.xml /Users/ashutosh/einvoice-mcp-bench/corpus/broken/01.03a-INVOICE_ubl__invalid_date_format.xml /Users/ashutosh/einvoice-mcp-bench/corpus/broken/01.03a-INVOICE_ubl__unclosed_tag.xml /Users/ashutosh/einvoice-mcp-bench/corpus/broken/01.04a-INVOICE_ubl__remove_invoice_number.xml /Users/ashutosh/einvoice-mcp-bench/corpus/broken/01.04a-INVOICE_ubl__remove_issue_date.xml /Users/ashutosh/einvoice-mcp-bench/corpus/broken/01.04a-INVOICE_ubl__remove_currency_code.xml /Users/ashutosh/einvoice-mcp-bench/corpus/broken/01.04a-INVOICE_ubl__remove_buyer_reference.xml /Users/ashutosh/einvoice-mcp-bench/corpus/broken/01.04a-INVOICE_ubl__remove_seller_name.xml /Users/ashutosh/einvoice-mcp-bench/corpus/broken/01.04a-INVOICE_ubl__remove_buyer_name.xml /Users/ashutosh/einvoice-mcp-bench/corpus/broken/01.04a-INVOICE_ubl__remove_seller_contact.xml /Users/ashutosh/einvoice-mcp-bench/corpus/broken/01.04a-INVOICE_ubl__remove_payment_means.xml /Users/ashutosh/einvoice-mcp-bench/corpus/broken/01.04a-INVOICE_ubl__line_total_mismatch.xml /Users/ashutosh/einvoice-mcp-bench/corpus/broken/01.04a-INVOICE_ubl__line_amount_mismatch.xml /Users/ashutosh/einvoice-mcp-bench/corpus/broken/01.04a-INVOICE_ubl__vat_total_mismatch.xml /Users/ashutosh/einvoice-mcp-bench/corpus/broken/01.04a-INVOICE_ubl__gross_mismatch.xml /Users/ashutosh/einvoice-mcp-bench/corpus/broken/01.04a-INVOICE_ubl__invalid_currency.xml /Users/ashutosh/einvoice-mcp-bench/corpus/broken/01.04a-INVOICE_ubl__invalid_invoice_type.xml /Users/ashutosh/einvoice-mcp-bench/corpus/broken/01.04a-INVOICE_ubl__invalid_country.xml /Users/ashutosh/einvoice-mcp-bench/corpus/broken/01.04a-INVOICE_ubl__invalid_unit_code.xml /Users/ashutosh/einvoice-mcp-bench/corpus/broken/01.04a-INVOICE_ubl__invalid_vat_category.xml /Users/ashutosh/einvoice-mcp-bench/corpus/broken/01.04a-INVOICE_ubl__invalid_date_format.xml /Users/ashutosh/einvoice-mcp-bench/corpus/broken/01.04a-INVOICE_ubl__unclosed_tag.xml /Users/ashutosh/einvoice-mcp-bench/corpus/broken/01.05a-INVOICE_ubl__remove_invoice_number.xml /Users/ashutosh/einvoice-mcp-bench/corpus/broken/01.05a-INVOICE_ubl__remove_issue_date.xml /Users/ashutosh/einvoice-mcp-bench/corpus/broken/01.05a-INVOICE_ubl__remove_currency_code.xml /Users/ashutosh/einvoice-mcp-bench/corpus/broken/01.05a-INVOICE_ubl__remove_buyer_reference.xml /Users/ashutosh/einvoice-mcp-bench/corpus/broken/01.05a-INVOICE_ubl__remove_seller_name.xml /Users/ashutosh/einvoice-mcp-bench/corpus/broken/01.05a-INVOICE_ubl__remove_buyer_name.xml /Users/ashutosh/einvoice-mcp-bench/corpus/broken/01.05a-INVOICE_ubl__remove_seller_contact.xml /Users/ashutosh/einvoice-mcp-bench/corpus/broken/01.05a-INVOICE_ubl__remove_payment_means.xml /Users/ashutosh/einvoice-mcp-bench/corpus/broken/01.05a-INVOICE_ubl__line_total_mismatch.xml /Users/ashutosh/einvoice-mcp-bench/corpus/broken/01.05a-INVOICE_ubl__line_amount_mismatch.xml /Users/ashutosh/einvoice-mcp-bench/corpus/broken/01.05a-INVOICE_ubl__vat_total_mismatch.xml /Users/ashutosh/einvoice-mcp-bench/corpus/broken/01.05a-INVOICE_ubl__gross_mismatch.xml /Users/ashutosh/einvoice-mcp-bench/corpus/broken/01.05a-INVOICE_ubl__invalid_currency.xml /Users/ashutosh/einvoice-mcp-bench/corpus/broken/01.05a-INVOICE_ubl__invalid_invoice_type.xml /Users/ashutosh/einvoice-mcp-bench/corpus/broken/01.05a-INVOICE_ubl__invalid_country.xml /Users/ashutosh/einvoice-mcp-bench/corpus/broken/01.05a-INVOICE_ubl__invalid_unit_code.xml /Users/ashutosh/einvoice-mcp-bench/corpus/broken/01.05a-INVOICE_ubl__invalid_vat_category.xml /Users/ashutosh/einvoice-mcp-bench/corpus/broken/01.05a-INVOICE_ubl__invalid_date_format.xml /Users/ashutosh/einvoice-mcp-bench/corpus/broken/01.05a-INVOICE_ubl__unclosed_tag.xml /Users/ashutosh/einvoice-mcp-bench/corpus/broken/04.01a-INVOICE_ubl__remove_invoice_number.xml /Users/ashutosh/einvoice-mcp-bench/corpus/broken/04.01a-INVOICE_ubl__remove_issue_date.xml /Users/ashutosh/einvoice-mcp-bench/corpus/broken/04.01a-INVOICE_ubl__remove_currency_code.xml /Users/ashutosh/einvoice-mcp-bench/corpus/broken/04.01a-INVOICE_ubl__remove_buyer_reference.xml /Users/ashutosh/einvoice-mcp-bench/corpus/broken/04.01a-INVOICE_ubl__remove_seller_name.xml /Users/ashutosh/einvoice-mcp-bench/corpus/broken/04.01a-INVOICE_ubl__remove_buyer_name.xml /Users/ashutosh/einvoice-mcp-bench/corpus/broken/04.01a-INVOICE_ubl__remove_seller_contact.xml /Users/ashutosh/einvoice-mcp-bench/corpus/broken/04.01a-INVOICE_ubl__remove_payment_means.xml /Users/ashutosh/einvoice-mcp-bench/corpus/broken/04.01a-INVOICE_ubl__line_total_mismatch.xml /Users/ashutosh/einvoice-mcp-bench/corpus/broken/04.01a-INVOICE_ubl__line_amount_mismatch.xml /Users/ashutosh/einvoice-mcp-bench/corpus/broken/04.01a-INVOICE_ubl__vat_total_mismatch.xml /Users/ashutosh/einvoice-mcp-bench/corpus/broken/04.01a-INVOICE_ubl__gross_mismatch.xml /Users/ashutosh/einvoice-mcp-bench/corpus/broken/04.01a-INVOICE_ubl__invalid_currency.xml /Users/ashutosh/einvoice-mcp-bench/corpus/broken/04.01a-INVOICE_ubl__invalid_invoice_type.xml /Users/ashutosh/einvoice-mcp-bench/corpus/broken/04.01a-INVOICE_ubl__invalid_country.xml /Users/ashutosh/einvoice-mcp-bench/corpus/broken/04.01a-INVOICE_ubl__invalid_unit_code.xml /Users/ashutosh/einvoice-mcp-bench/corpus/broken/04.01a-INVOICE_ubl__invalid_vat_category.xml /Users/ashutosh/einvoice-mcp-bench/corpus/broken/04.01a-INVOICE_ubl__invalid_date_format.xml /Users/ashutosh/einvoice-mcp-bench/corpus/broken/04.01a-INVOICE_ubl__unclosed_tag.xml /Users/ashutosh/einvoice-mcp-bench/corpus/broken/04.02a-INVOICE_ubl__remove_invoice_number.xml /Users/ashutosh/einvoice-mcp-bench/corpus/broken/04.02a-INVOICE_ubl__remove_issue_date.xml /Users/ashutosh/einvoice-mcp-bench/corpus/broken/04.02a-INVOICE_ubl__remove_currency_code.xml /Users/ashutosh/einvoice-mcp-bench/corpus/broken/04.02a-INVOICE_ubl__remove_buyer_reference.xml /Users/ashutosh/einvoice-mcp-bench/corpus/broken/04.02a-INVOICE_ubl__remove_seller_name.xml /Users/ashutosh/einvoice-mcp-bench/corpus/broken/04.02a-INVOICE_ubl__remove_buyer_name.xml /Users/ashutosh/einvoice-mcp-bench/corpus/broken/04.02a-INVOICE_ubl__remove_seller_contact.xml /Users/ashutosh/einvoice-mcp-bench/corpus/broken/04.02a-INVOICE_ubl__remove_payment_means.xml /Users/ashutosh/einvoice-mcp-bench/corpus/broken/04.02a-INVOICE_ubl__line_total_mismatch.xml /Users/ashutosh/einvoice-mcp-bench/corpus/broken/04.02a-INVOICE_ubl__line_amount_mismatch.xml /Users/ashutosh/einvoice-mcp-bench/corpus/broken/04.02a-INVOICE_ubl__vat_total_mismatch.xml /Users/ashutosh/einvoice-mcp-bench/corpus/broken/04.02a-INVOICE_ubl__gross_mismatch.xml /Users/ashutosh/einvoice-mcp-bench/corpus/broken/04.02a-INVOICE_ubl__invalid_currency.xml /Users/ashutosh/einvoice-mcp-bench/corpus/broken/04.02a-INVOICE_ubl__invalid_invoice_type.xml /Users/ashutosh/einvoice-mcp-bench/corpus/broken/04.02a-INVOICE_ubl__invalid_country.xml /Users/ashutosh/einvoice-mcp-bench/corpus/broken/04.02a-INVOICE_ubl__invalid_unit_code.xml /Users/ashutosh/einvoice-mcp-bench/corpus/broken/04.02a-INVOICE_ubl__invalid_vat_category.xml /Users/ashutosh/einvoice-mcp-bench/corpus/broken/04.02a-INVOICE_ubl__invalid_date_format.xml /Users/ashutosh/einvoice-mcp-bench/corpus/broken/04.02a-INVOICE_ubl__unclosed_tag.xml /Users/ashutosh/einvoice-mcp-bench/corpus/broken/04.03a-INVOICE_ubl__remove_invoice_number.xml /Users/ashutosh/einvoice-mcp-bench/corpus/broken/04.03a-INVOICE_ubl__remove_issue_date.xml /Users/ashutosh/einvoice-mcp-bench/corpus/broken/04.03a-INVOICE_ubl__remove_currency_code.xml /Users/ashutosh/einvoice-mcp-bench/corpus/broken/04.03a-INVOICE_ubl__remove_buyer_reference.xml /Users/ashutosh/einvoice-mcp-bench/corpus/broken/04.03a-INVOICE_ubl__remove_seller_name.xml /Users/ashutosh/einvoice-mcp-bench/corpus/broken/04.03a-INVOICE_ubl__remove_buyer_name.xml /Users/ashutosh/einvoice-mcp-bench/corpus/broken/04.03a-INVOICE_ubl__remove_seller_contact.xml /Users/ashutosh/einvoice-mcp-bench/corpus/broken/04.03a-INVOICE_ubl__remove_payment_means.xml /Users/ashutosh/einvoice-mcp-bench/corpus/broken/04.03a-INVOICE_ubl__line_total_mismatch.xml /Users/ashutosh/einvoice-mcp-bench/corpus/broken/04.03a-INVOICE_ubl__line_amount_mismatch.xml /Users/ashutosh/einvoice-mcp-bench/corpus/broken/04.03a-INVOICE_ubl__vat_total_mismatch.xml /Users/ashutosh/einvoice-mcp-bench/corpus/broken/04.03a-INVOICE_ubl__gross_mismatch.xml /Users/ashutosh/einvoice-mcp-bench/corpus/broken/04.03a-INVOICE_ubl__invalid_currency.xml /Users/ashutosh/einvoice-mcp-bench/corpus/broken/04.03a-INVOICE_ubl__invalid_invoice_type.xml /Users/ashutosh/einvoice-mcp-bench/corpus/broken/04.03a-INVOICE_ubl__invalid_country.xml /Users/ashutosh/einvoice-mcp-bench/corpus/broken/04.03a-INVOICE_ubl__invalid_unit_code.xml /Users/ashutosh/einvoice-mcp-bench/corpus/broken/04.03a-INVOICE_ubl__invalid_vat_category.xml /Users/ashutosh/einvoice-mcp-bench/corpus/broken/04.03a-INVOICE_ubl__invalid_date_format.xml /Users/ashutosh/einvoice-mcp-bench/corpus/broken/04.03a-INVOICE_ubl__unclosed_tag.xml /Users/ashutosh/einvoice-mcp-bench/corpus/broken/04.04a-INVOICE_ubl__remove_invoice_number.xml /Users/ashutosh/einvoice-mcp-bench/corpus/broken/04.04a-INVOICE_ubl__remove_issue_date.xml /Users/ashutosh/einvoice-mcp-bench/corpus/broken/04.04a-INVOICE_ubl__remove_currency_code.xml /Users/ashutosh/einvoice-mcp-bench/corpus/broken/04.04a-INVOICE_ubl__remove_buyer_reference.xml /Users/ashutosh/einvoice-mcp-bench/corpus/broken/04.04a-INVOICE_ubl__remove_seller_name.xml /Users/ashutosh/einvoice-mcp-bench/corpus/broken/04.04a-INVOICE_ubl__remove_buyer_name.xml /Users/ashutosh/einvoice-mcp-bench/corpus/broken/04.04a-INVOICE_ubl__remove_seller_contact.xml /Users/ashutosh/einvoice-mcp-bench/corpus/broken/04.04a-INVOICE_ubl__remove_payment_means.xml /Users/ashutosh/einvoice-mcp-bench/corpus/broken/04.04a-INVOICE_ubl__line_total_mismatch.xml /Users/ashutosh/einvoice-mcp-bench/corpus/broken/04.04a-INVOICE_ubl__line_amount_mismatch.xml /Users/ashutosh/einvoice-mcp-bench/corpus/broken/04.04a-INVOICE_ubl__vat_total_mismatch.xml /Users/ashutosh/einvoice-mcp-bench/corpus/broken/04.04a-INVOICE_ubl__gross_mismatch.xml /Users/ashutosh/einvoice-mcp-bench/corpus/broken/04.04a-INVOICE_ubl__invalid_currency.xml /Users/ashutosh/einvoice-mcp-bench/corpus/broken/04.04a-INVOICE_ubl__invalid_invoice_type.xml /Users/ashutosh/einvoice-mcp-bench/corpus/broken/04.04a-INVOICE_ubl__invalid_country.xml /Users/ashutosh/einvoice-mcp-bench/corpus/broken/04.04a-INVOICE_ubl__invalid_unit_code.xml /Users/ashutosh/einvoice-mcp-bench/corpus/broken/04.04a-INVOICE_ubl__invalid_vat_category.xml /Users/ashutosh/einvoice-mcp-bench/corpus/broken/04.04a-INVOICE_ubl__invalid_date_format.xml /Users/ashutosh/einvoice-mcp-bench/corpus/broken/04.04a-INVOICE_ubl__unclosed_tag.xml /Users/ashutosh/einvoice-mcp-bench/corpus/broken/05.01a-INVOICE_ubl__remove_invoice_number.xml /Users/ashutosh/einvoice-mcp-bench/corpus/broken/05.01a-INVOICE_ubl__remove_issue_date.xml /Users/ashutosh/einvoice-mcp-bench/corpus/broken/05.01a-INVOICE_ubl__remove_currency_code.xml /Users/ashutosh/einvoice-mcp-bench/corpus/broken/05.01a-INVOICE_ubl__remove_buyer_reference.xml /Users/ashutosh/einvoice-mcp-bench/corpus/broken/05.01a-INVOICE_ubl__remove_seller_name.xml /Users/ashutosh/einvoice-mcp-bench/corpus/broken/05.01a-INVOICE_ubl__remove_buyer_name.xml /Users/ashutosh/einvoice-mcp-bench/corpus/broken/05.01a-INVOICE_ubl__remove_seller_contact.xml /Users/ashutosh/einvoice-mcp-bench/corpus/broken/05.01a-INVOICE_ubl__remove_payment_means.xml /Users/ashutosh/einvoice-mcp-bench/corpus/broken/05.01a-INVOICE_ubl__line_total_mismatch.xml /Users/ashutosh/einvoice-mcp-bench/corpus/broken/05.01a-INVOICE_ubl__line_amount_mismatch.xml /Users/ashutosh/einvoice-mcp-bench/corpus/broken/05.01a-INVOICE_ubl__vat_total_mismatch.xml /Users/ashutosh/einvoice-mcp-bench/corpus/broken/05.01a-INVOICE_ubl__gross_mismatch.xml /Users/ashutosh/einvoice-mcp-bench/corpus/broken/05.01a-INVOICE_ubl__invalid_currency.xml /Users/ashutosh/einvoice-mcp-bench/corpus/broken/05.01a-INVOICE_ubl__invalid_invoice_type.xml /Users/ashutosh/einvoice-mcp-bench/corpus/broken/05.01a-INVOICE_ubl__invalid_country.xml /Users/ashutosh/einvoice-mcp-bench/corpus/broken/05.01a-INVOICE_ubl__invalid_unit_code.xml /Users/ashutosh/einvoice-mcp-bench/corpus/broken/05.01a-INVOICE_ubl__invalid_vat_category.xml /Users/ashutosh/einvoice-mcp-bench/corpus/broken/05.01a-INVOICE_ubl__invalid_date_format.xml /Users/ashutosh/einvoice-mcp-bench/corpus/broken/05.01a-INVOICE_ubl__unclosed_tag.xml
+
+KoSIT Validator version 1.6.3
+Loading scenarios from  file:///Users/ashutosh/einvoice-mcp-bench/tools/kosit/xrechnung/xrechnung-3.0.2-validator-configuration-2026-08-31/scenarios.xml
+Using repository  file:///Users/ashutosh/einvoice-mcp-bench/tools/kosit/xrechnung/xrechnung-3.0.2-validator-configuration-2026-08-31/
+
+Loaded "Validator Configuration XRechnung 3.0.2" by Coordination Office for IT Standards (KoSIT) from 2026-09-02 
+The following scenarios are available:
+  * EN16931 XRechnung (UBL Invoice)
+  * EN16931 XRechnung Extension (UBL Invoice)
+  * EN16931 XRechnung CVD (UBL Invoice)
+  * EN16931 XRechnung (UBL CreditNote)
+  * EN16931 XRechnung CVD (UBL CreditNote)
+  * EN16931 XRechnung (CII)
+  * EN16931 XRechnung Extension (CII)
+  * EN16931 XRechnung CVD (CII)
+  * EN16931 (UBL Invoice)
+  * EN16931 (UBL CreditNote)
+  * EN16931 (CII)
+
+
+Processing of 190 objects started
+64/190 objects processed
+151/190 objects processed
+Processing of 190 objects completed in 13,488ms
+Results:
+--------------------------------------------------------------------------------------------------------------------------------------------------------
+|File                                                        |Schema |Schematron|Acceptance|Error/Description                                           |
+|/Users/ashutosh/einvoice-mcp-bench/corpus/broken/01.01a-I...|   Y   |    N     |  REJECT  |[BR-CO-15]-Invoice total amount with VAT (BT-112) = Invoice |
+|ICE_ubl__gross_mismatch.xml                                 |       |          |          |total amount without VAT (BT-109) + Invoice total VAT amount|
+|                                                            |       |          |          | (BT-110).;[BR-CO-16]-Amount due for payment (BT-115) = I...|
+|/Users/ashutosh/einvoice-mcp-bench/corpus/broken/01.01a-I...|   Y   |    N     |  REJECT  |[BR-CL-14]-Country codes in an invoice MUST be coded using I|
+|ICE_ubl__invalid_country.xml                                |       |          |          |SO code list 3166-1;
+        [BR-DE-TMP-32] Eine Rechnung so|
+|                                                            |       |          |          |llte zur Angabe des Liefer-/Leistungsdatums entweder BT-7...|
+|/Users/ashutosh/einvoice-mcp-bench/corpus/broken/01.01a-I...|   Y   |    N     |  REJECT  |[BR-CO-15]-Invoice total amount with VAT (BT-112) = Invoice |
+|ICE_ubl__invalid_currency.xml                               |       |          |          |total amount without VAT (BT-109) + Invoice total VAT amount|
+|                                                            |       |          |          | (BT-110).;[BR-CL-04]-Invoice currency code MUST be coded...|
+|/Users/ashutosh/einvoice-mcp-bench/corpus/broken/01.01a-I...|   N   |    Y     |  REJECT  |cvc-datatype-valid.1.2.1: '2016/04/04' is not a valid value |
+|ICE_ubl__invalid_date_format.xml                            |       |          |          |for 'date'.;cvc-complex-type.2.2: Element 'cbc:IssueDate' mu|
+|                                                            |       |          |          |st have no element [children], and the value must be valid. |
+|/Users/ashutosh/einvoice-mcp-bench/corpus/broken/01.01a-I...|   Y   |    N     |  REJECT  |[BR-CL-01]-The document type code MUST be coded by the invoi|
+|ICE_ubl__invalid_invoice_type.xml                           |       |          |          |ce and credit note related code lists of UNTDID 1001.;[BR-DE|
+|                                                            |       |          |          |-17] Mit dem Element "Invoice type code" (BT-3) sollen au...|
+|/Users/ashutosh/einvoice-mcp-bench/corpus/broken/01.01a-I...|   Y   |    N     |ACCEPTABLE|[BR-CL-23]-Unit code MUST be coded according to the UN/ECE R|
+|ICE_ubl__invalid_unit_code.xml                              |       |          |          |ecommendation 20 with
+      Rec 21 extension;
+        [BR-DE|
+|                                                            |       |          |          |-TMP-32] Eine Rechnung sollte zur Angabe des Liefer-/Leis...|
+|/Users/ashutosh/einvoice-mcp-bench/corpus/broken/01.01a-I...|   Y   |    N     |  REJECT  |[BR-S-08]-For each different value of VAT category rate (BT-|
+|ICE_ubl__invalid_vat_category.xml                           |       |          |          |119) where the VAT category code (BT-118) is "Standard rated|
+|                                                            |       |          |          |", the VAT category taxable amount (BT-116) in a VAT brea...|
+|/Users/ashutosh/einvoice-mcp-bench/corpus/broken/01.01a-I...|   Y   |    N     |  REJECT  |[BR-CO-10]-Sum of Invoice line net amount (BT-106) = Σ Invoi|
+|ICE_ubl__line_amount_mismatch.xml                           |       |          |          |ce line net amount (BT-131).;[PEPPOL-EN16931-R120]-Invoice l|
+|                                                            |       |          |          |ine net amount MUST equal (Invoiced quantity * (Item net ...|
+|/Users/ashutosh/einvoice-mcp-bench/corpus/broken/01.01a-I...|   Y   |    N     |  REJECT  |[BR-CO-10]-Sum of Invoice line net amount (BT-106) = Σ Invoi|
+|ICE_ubl__line_total_mismatch.xml                            |       |          |          |ce line net amount (BT-131).;[BR-CO-13]-Invoice total amount|
+|                                                            |       |          |          | without VAT (BT-109) = Σ Invoice line net amount (BT-131...|
+|/Users/ashutosh/einvoice-mcp-bench/corpus/broken/01.01a-I...|   Y   |    N     |  REJECT  |[BR-07]-An Invoice shall contain the Buyer name (BT-44).;[PE|
+|ICE_ubl__remove_buyer_name.xml                              |       |          |          |PPOL-EN16931-R008]-Document MUST not contain empty elements.|
+|                                                            |       |          |          |;
+        [BR-DE-TMP-32] Eine Rechnung sollte zur Angabe ...|
+|/Users/ashutosh/einvoice-mcp-bench/corpus/broken/01.01a-I...|   Y   |    N     |  REJECT  |[BR-DE-15] Das Element "Buyer reference" (BT-10) muss übermi|
+|ICE_ubl__remove_buyer_reference.xml                         |       |          |          |ttelt werden.;
+        [BR-DE-TMP-32] Eine Rechnung sollte z|
+|                                                            |       |          |          |ur Angabe des Liefer-/Leistungsdatums entweder BT-72 "Act...|
+|/Users/ashutosh/einvoice-mcp-bench/corpus/broken/01.01a-I...|   Y   |    N     |  REJECT  |[BR-05]-An Invoice shall have an Invoice currency code (BT-5|
+|ICE_ubl__remove_currency_code.xml                           |       |          |          |).;
+        [BR-DE-TMP-32] Eine Rechnung sollte zur Angabe d|
+|                                                            |       |          |          |es Liefer-/Leistungsdatums entweder BT-72 "Actual deliver...|
+|/Users/ashutosh/einvoice-mcp-bench/corpus/broken/01.01a-I...|   N   |    Y     |  REJECT  |cvc-complex-type.2.4.a: Invalid content was found starting w|
+|ICE_ubl__remove_invoice_number.xml                          |       |          |          |ith element '{"urn:oasis:names:specification:ubl:schema:xsd:|
+|                                                            |       |          |          |CommonBasicComponents-2":IssueDate}'. One of '{"urn:oasis...|
+|/Users/ashutosh/einvoice-mcp-bench/corpus/broken/01.01a-I...|   N   |    Y     |  REJECT  |cvc-complex-type.2.4.a: Invalid content was found starting w|
+|ICE_ubl__remove_issue_date.xml                              |       |          |          |ith element '{"urn:oasis:names:specification:ubl:schema:xsd:|
+|                                                            |       |          |          |CommonBasicComponents-2":InvoiceTypeCode}'. One of '{"urn...|
+|/Users/ashutosh/einvoice-mcp-bench/corpus/broken/01.01a-I...|   Y   |    N     |  REJECT  |[BR-DE-1] Eine Rechnung (INVOICE) muss Angaben zu "PAYMENT I|
+|ICE_ubl__remove_payment_means.xml                           |       |          |          |NSTRUCTIONS" (BG-16) enthalten.;
+        [BR-DE-TMP-32] Eine|
+|                                                            |       |          |          | Rechnung sollte zur Angabe des Liefer-/Leistungsdatums e...|
+|/Users/ashutosh/einvoice-mcp-bench/corpus/broken/01.01a-I...|   Y   |    N     |  REJECT  |
+        [BR-DE-TMP-32] Eine Rechnung sollte zur Angabe des |
+|ICE_ubl__remove_seller_contact.xml                          |       |          |          |Liefer-/Leistungsdatums entweder BT-72 "Actual delivery date|
+|                                                            |       |          |          |", BG-14 "Invoicing period" oder in jeder Rechnungspositi...|
+|/Users/ashutosh/einvoice-mcp-bench/corpus/broken/01.01a-I...|   Y   |    N     |  REJECT  |[BR-06]-An Invoice shall contain the Seller name (BT-27).;
+ |
+|ICE_ubl__remove_seller_name.xml                             |       |          |          |       [BR-DE-TMP-32] Eine Rechnung sollte zur Angabe des Li|
+|                                                            |       |          |          |efer-/Leistungsdatums entweder BT-72 "Actual delivery dat...|
+|/Users/ashutosh/einvoice-mcp-bench/corpus/broken/01.01a-I...|   N   |    Y     |  REJECT  |IOException while reading resource /Users/ashutosh/einvoice-|
+|ICE_ubl__unclosed_tag.xml                                   |       |          |          |mcp-bench/corpus/broken/01.01a-INVOICE_ubl__unclosed_tag.xml|
+|                                                            |       |          |          |: SXXP0003   Error reported by XML parser: XML document s...|
+|/Users/ashutosh/einvoice-mcp-bench/corpus/broken/01.01a-I...|   Y   |    N     |  REJECT  |[BR-CO-15]-Invoice total amount with VAT (BT-112) = Invoice |
+|ICE_ubl__vat_total_mismatch.xml                             |       |          |          |total amount without VAT (BT-109) + Invoice total VAT amount|
+|                                                            |       |          |          | (BT-110).;[BR-CO-14]-Invoice total VAT amount (BT-110) =...|
+|/Users/ashutosh/einvoice-mcp-bench/corpus/broken/01.02a-I...|   Y   |    N     |  REJECT  |[BR-CO-15]-Invoice total amount with VAT (BT-112) = Invoice |
+|ICE_ubl__gross_mismatch.xml                                 |       |          |          |total amount without VAT (BT-109) + Invoice total VAT amount|
+|                                                            |       |          |          | (BT-110).;[BR-CO-16]-Amount due for payment (BT-115) = I...|
+|/Users/ashutosh/einvoice-mcp-bench/corpus/broken/01.02a-I...|   Y   |    N     |  REJECT  |[BR-CL-14]-Country codes in an invoice MUST be coded using I|
+|ICE_ubl__invalid_country.xml                                |       |          |          |SO code list 3166-1                                         |
+|/Users/ashutosh/einvoice-mcp-bench/corpus/broken/01.02a-I...|   Y   |    N     |  REJECT  |[BR-CO-15]-Invoice total amount with VAT (BT-112) = Invoice |
+|ICE_ubl__invalid_currency.xml                               |       |          |          |total amount without VAT (BT-109) + Invoice total VAT amount|
+|                                                            |       |          |          | (BT-110).;[BR-CL-04]-Invoice currency code MUST be coded...|
+|/Users/ashutosh/einvoice-mcp-bench/corpus/broken/01.02a-I...|   N   |    Y     |  REJECT  |cvc-datatype-valid.1.2.1: '2016/06/21' is not a valid value |
+|ICE_ubl__invalid_date_format.xml                            |       |          |          |for 'date'.;cvc-complex-type.2.2: Element 'cbc:IssueDate' mu|
+|                                                            |       |          |          |st have no element [children], and the value must be valid. |
+|/Users/ashutosh/einvoice-mcp-bench/corpus/broken/01.02a-I...|   Y   |    N     |  REJECT  |[BR-CL-01]-The document type code MUST be coded by the invoi|
+|ICE_ubl__invalid_invoice_type.xml                           |       |          |          |ce and credit note related code lists of UNTDID 1001.;[BR-DE|
+|                                                            |       |          |          |-17] Mit dem Element "Invoice type code" (BT-3) sollen au...|
+|/Users/ashutosh/einvoice-mcp-bench/corpus/broken/01.02a-I...|   Y   |    N     |ACCEPTABLE|[BR-CL-23]-Unit code MUST be coded according to the UN/ECE R|
+|ICE_ubl__invalid_unit_code.xml                              |       |          |          |ecommendation 20 with
+      Rec 21 extension                |
+|/Users/ashutosh/einvoice-mcp-bench/corpus/broken/01.02a-I...|   Y   |    N     |  REJECT  |[BR-S-01]-An Invoice that contains an Invoice line (BG-25), |
+|ICE_ubl__invalid_vat_category.xml                           |       |          |          |a Document level allowance (BG-20) or a Document level charg|
+|                                                            |       |          |          |e (BG-21) where the VAT category code (BT-151, BT-95 or B...|
+|/Users/ashutosh/einvoice-mcp-bench/corpus/broken/01.02a-I...|   Y   |    N     |  REJECT  |[BR-S-08]-For each different value of VAT category rate (BT-|
+|ICE_ubl__line_amount_mismatch.xml                           |       |          |          |119) where the VAT category code (BT-118) is "Standard rated|
+|                                                            |       |          |          |", the VAT category taxable amount (BT-116) in a VAT brea...|
+|/Users/ashutosh/einvoice-mcp-bench/corpus/broken/01.02a-I...|   Y   |    N     |  REJECT  |[BR-CO-10]-Sum of Invoice line net amount (BT-106) = Σ Invoi|
+|ICE_ubl__line_total_mismatch.xml                            |       |          |          |ce line net amount (BT-131).;[BR-CO-13]-Invoice total amount|
+|                                                            |       |          |          | without VAT (BT-109) = Σ Invoice line net amount (BT-131...|
+|/Users/ashutosh/einvoice-mcp-bench/corpus/broken/01.02a-I...|   Y   |    N     |  REJECT  |[BR-07]-An Invoice shall contain the Buyer name (BT-44).;[PE|
+|ICE_ubl__remove_buyer_name.xml                              |       |          |          |PPOL-EN16931-R008]-Document MUST not contain empty elements.|
+|/Users/ashutosh/einvoice-mcp-bench/corpus/broken/01.02a-I...|   Y   |    N     |  REJECT  |[BR-DE-15] Das Element "Buyer reference" (BT-10) muss übermi|
+|ICE_ubl__remove_buyer_reference.xml                         |       |          |          |ttelt werden.                                               |
+|/Users/ashutosh/einvoice-mcp-bench/corpus/broken/01.02a-I...|   Y   |    N     |  REJECT  |[BR-05]-An Invoice shall have an Invoice currency code (BT-5|
+|ICE_ubl__remove_currency_code.xml                           |       |          |          |).                                                          |
+|/Users/ashutosh/einvoice-mcp-bench/corpus/broken/01.02a-I...|   N   |    Y     |  REJECT  |cvc-complex-type.2.4.a: Invalid content was found starting w|
+|ICE_ubl__remove_invoice_number.xml                          |       |          |          |ith element '{"urn:oasis:names:specification:ubl:schema:xsd:|
+|                                                            |       |          |          |CommonBasicComponents-2":IssueDate}'. One of '{"urn:oasis...|
+|/Users/ashutosh/einvoice-mcp-bench/corpus/broken/01.02a-I...|   N   |    Y     |  REJECT  |cvc-complex-type.2.4.a: Invalid content was found starting w|
+|ICE_ubl__remove_issue_date.xml                              |       |          |          |ith element '{"urn:oasis:names:specification:ubl:schema:xsd:|
+|                                                            |       |          |          |CommonBasicComponents-2":InvoiceTypeCode}'. One of '{"urn...|
+|/Users/ashutosh/einvoice-mcp-bench/corpus/broken/01.02a-I...|   Y   |    N     |  REJECT  |[BR-DE-1] Eine Rechnung (INVOICE) muss Angaben zu "PAYMENT I|
+|ICE_ubl__remove_payment_means.xml                           |       |          |          |NSTRUCTIONS" (BG-16) enthalten.                             |
+|/Users/ashutosh/einvoice-mcp-bench/corpus/broken/01.02a-I...|   Y   |    N     |  REJECT  |[BR-DE-2] Die Gruppe "SELLER CONTACT" (BG-6) muss übermittel|
+|ICE_ubl__remove_seller_contact.xml                          |       |          |          |t werden.                                                   |
+|/Users/ashutosh/einvoice-mcp-bench/corpus/broken/01.02a-I...|   Y   |    N     |  REJECT  |[BR-06]-An Invoice shall contain the Seller name (BT-27).;[U|
+|ICE_ubl__remove_seller_name.xml                             |       |          |          |BL-SR-19]-Payee name shall occur maximum once, if the Payee |
+|                                                            |       |          |          |is different from the Seller;[UBL-SR-20]-Payee identifier...|
+|/Users/ashutosh/einvoice-mcp-bench/corpus/broken/01.02a-I...|   N   |    Y     |  REJECT  |IOException while reading resource /Users/ashutosh/einvoice-|
+|ICE_ubl__unclosed_tag.xml                                   |       |          |          |mcp-bench/corpus/broken/01.02a-INVOICE_ubl__unclosed_tag.xml|
+|                                                            |       |          |          |: SXXP0003   Error reported by XML parser: XML document s...|
+|/Users/ashutosh/einvoice-mcp-bench/corpus/broken/01.02a-I...|   Y   |    N     |  REJECT  |[BR-CO-15]-Invoice total amount with VAT (BT-112) = Invoice |
+|ICE_ubl__vat_total_mismatch.xml                             |       |          |          |total amount without VAT (BT-109) + Invoice total VAT amount|
+|                                                            |       |          |          | (BT-110).;[BR-CO-14]-Invoice total VAT amount (BT-110) =...|
+|/Users/ashutosh/einvoice-mcp-bench/corpus/broken/01.03a-I...|   Y   |    N     |  REJECT  |[BR-CO-15]-Invoice total amount with VAT (BT-112) = Invoice |
+|ICE_ubl__gross_mismatch.xml                                 |       |          |          |total amount without VAT (BT-109) + Invoice total VAT amount|
+|                                                            |       |          |          | (BT-110).;[BR-CO-16]-Amount due for payment (BT-115) = I...|
+|/Users/ashutosh/einvoice-mcp-bench/corpus/broken/01.03a-I...|   Y   |    N     |  REJECT  |[BR-CL-14]-Country codes in an invoice MUST be coded using I|
+|ICE_ubl__invalid_country.xml                                |       |          |          |SO code list 3166-1;
+        [BR-DE-TMP-32] Eine Rechnung so|
+|                                                            |       |          |          |llte zur Angabe des Liefer-/Leistungsdatums entweder BT-7...|
+|/Users/ashutosh/einvoice-mcp-bench/corpus/broken/01.03a-I...|   Y   |    N     |  REJECT  |[BR-CO-15]-Invoice total amount with VAT (BT-112) = Invoice |
+|ICE_ubl__invalid_currency.xml                               |       |          |          |total amount without VAT (BT-109) + Invoice total VAT amount|
+|                                                            |       |          |          | (BT-110).;[BR-CL-04]-Invoice currency code MUST be coded...|
+|/Users/ashutosh/einvoice-mcp-bench/corpus/broken/01.03a-I...|   N   |    Y     |  REJECT  |cvc-datatype-valid.1.2.1: '2016/06/24' is not a valid value |
+|ICE_ubl__invalid_date_format.xml                            |       |          |          |for 'date'.;cvc-complex-type.2.2: Element 'cbc:IssueDate' mu|
+|                                                            |       |          |          |st have no element [children], and the value must be valid. |
+|/Users/ashutosh/einvoice-mcp-bench/corpus/broken/01.03a-I...|   Y   |    N     |  REJECT  |[BR-CL-01]-The document type code MUST be coded by the invoi|
+|ICE_ubl__invalid_invoice_type.xml                           |       |          |          |ce and credit note related code lists of UNTDID 1001.;[BR-DE|
+|                                                            |       |          |          |-17] Mit dem Element "Invoice type code" (BT-3) sollen au...|
+|/Users/ashutosh/einvoice-mcp-bench/corpus/broken/01.03a-I...|   Y   |    N     |ACCEPTABLE|[BR-CL-23]-Unit code MUST be coded according to the UN/ECE R|
+|ICE_ubl__invalid_unit_code.xml                              |       |          |          |ecommendation 20 with
+      Rec 21 extension;
+        [BR-DE|
+|                                                            |       |          |          |-TMP-32] Eine Rechnung sollte zur Angabe des Liefer-/Leis...|
+|/Users/ashutosh/einvoice-mcp-bench/corpus/broken/01.03a-I...|   Y   |    N     |  REJECT  |[BR-S-08]-For each different value of VAT category rate (BT-|
+|ICE_ubl__invalid_vat_category.xml                           |       |          |          |119) where the VAT category code (BT-118) is "Standard rated|
+|                                                            |       |          |          |", the VAT category taxable amount (BT-116) in a VAT brea...|
+|/Users/ashutosh/einvoice-mcp-bench/corpus/broken/01.03a-I...|   Y   |    N     |  REJECT  |[BR-CO-10]-Sum of Invoice line net amount (BT-106) = Σ Invoi|
+|ICE_ubl__line_amount_mismatch.xml                           |       |          |          |ce line net amount (BT-131).;[PEPPOL-EN16931-R120]-Invoice l|
+|                                                            |       |          |          |ine net amount MUST equal (Invoiced quantity * (Item net ...|
+|/Users/ashutosh/einvoice-mcp-bench/corpus/broken/01.03a-I...|   Y   |    N     |  REJECT  |[BR-CO-10]-Sum of Invoice line net amount (BT-106) = Σ Invoi|
+|ICE_ubl__line_total_mismatch.xml                            |       |          |          |ce line net amount (BT-131).;[BR-CO-13]-Invoice total amount|
+|                                                            |       |          |          | without VAT (BT-109) = Σ Invoice line net amount (BT-131...|
+|/Users/ashutosh/einvoice-mcp-bench/corpus/broken/01.03a-I...|   Y   |    N     |  REJECT  |[BR-07]-An Invoice shall contain the Buyer name (BT-44).;[PE|
+|ICE_ubl__remove_buyer_name.xml                              |       |          |          |PPOL-EN16931-R008]-Document MUST not contain empty elements.|
+|                                                            |       |          |          |;
+        [BR-DE-TMP-32] Eine Rechnung sollte zur Angabe ...|
+|/Users/ashutosh/einvoice-mcp-bench/corpus/broken/01.03a-I...|   Y   |    N     |  REJECT  |[BR-DE-15] Das Element "Buyer reference" (BT-10) muss übermi|
+|ICE_ubl__remove_buyer_reference.xml                         |       |          |          |ttelt werden.;
+        [BR-DE-TMP-32] Eine Rechnung sollte z|
+|                                                            |       |          |          |ur Angabe des Liefer-/Leistungsdatums entweder BT-72 "Act...|
+|/Users/ashutosh/einvoice-mcp-bench/corpus/broken/01.03a-I...|   Y   |    N     |  REJECT  |[BR-05]-An Invoice shall have an Invoice currency code (BT-5|
+|ICE_ubl__remove_currency_code.xml                           |       |          |          |).;
+        [BR-DE-TMP-32] Eine Rechnung sollte zur Angabe d|
+|                                                            |       |          |          |es Liefer-/Leistungsdatums entweder BT-72 "Actual deliver...|
+|/Users/ashutosh/einvoice-mcp-bench/corpus/broken/01.03a-I...|   N   |    Y     |  REJECT  |cvc-complex-type.2.4.a: Invalid content was found starting w|
+|ICE_ubl__remove_invoice_number.xml                          |       |          |          |ith element '{"urn:oasis:names:specification:ubl:schema:xsd:|
+|                                                            |       |          |          |CommonBasicComponents-2":IssueDate}'. One of '{"urn:oasis...|
+|/Users/ashutosh/einvoice-mcp-bench/corpus/broken/01.03a-I...|   N   |    Y     |  REJECT  |cvc-complex-type.2.4.a: Invalid content was found starting w|
+|ICE_ubl__remove_issue_date.xml                              |       |          |          |ith element '{"urn:oasis:names:specification:ubl:schema:xsd:|
+|                                                            |       |          |          |CommonBasicComponents-2":InvoiceTypeCode}'. One of '{"urn...|
+|/Users/ashutosh/einvoice-mcp-bench/corpus/broken/01.03a-I...|   Y   |    N     |  REJECT  |[BR-DE-1] Eine Rechnung (INVOICE) muss Angaben zu "PAYMENT I|
+|ICE_ubl__remove_payment_means.xml                           |       |          |          |NSTRUCTIONS" (BG-16) enthalten.;
+        [BR-DE-TMP-32] Eine|
+|                                                            |       |          |          | Rechnung sollte zur Angabe des Liefer-/Leistungsdatums e...|
+|/Users/ashutosh/einvoice-mcp-bench/corpus/broken/01.03a-I...|   Y   |    N     |  REJECT  |
+        [BR-DE-TMP-32] Eine Rechnung sollte zur Angabe des |
+|ICE_ubl__remove_seller_contact.xml                          |       |          |          |Liefer-/Leistungsdatums entweder BT-72 "Actual delivery date|
+|                                                            |       |          |          |", BG-14 "Invoicing period" oder in jeder Rechnungspositi...|
+|/Users/ashutosh/einvoice-mcp-bench/corpus/broken/01.03a-I...|   Y   |    N     |  REJECT  |[BR-06]-An Invoice shall contain the Seller name (BT-27).;
+ |
+|ICE_ubl__remove_seller_name.xml                             |       |          |          |       [BR-DE-TMP-32] Eine Rechnung sollte zur Angabe des Li|
+|                                                            |       |          |          |efer-/Leistungsdatums entweder BT-72 "Actual delivery dat...|
+|/Users/ashutosh/einvoice-mcp-bench/corpus/broken/01.03a-I...|   N   |    Y     |  REJECT  |IOException while reading resource /Users/ashutosh/einvoice-|
+|ICE_ubl__unclosed_tag.xml                                   |       |          |          |mcp-bench/corpus/broken/01.03a-INVOICE_ubl__unclosed_tag.xml|
+|                                                            |       |          |          |: SXXP0003   Error reported by XML parser: XML document s...|
+|/Users/ashutosh/einvoice-mcp-bench/corpus/broken/01.03a-I...|   Y   |    N     |  REJECT  |[BR-CO-15]-Invoice total amount with VAT (BT-112) = Invoice |
+|ICE_ubl__vat_total_mismatch.xml                             |       |          |          |total amount without VAT (BT-109) + Invoice total VAT amount|
+|                                                            |       |          |          | (BT-110).;[BR-CO-14]-Invoice total VAT amount (BT-110) =...|
+|/Users/ashutosh/einvoice-mcp-bench/corpus/broken/01.04a-I...|   Y   |    N     |  REJECT  |[BR-CO-15]-Invoice total amount with VAT (BT-112) = Invoice |
+|ICE_ubl__gross_mismatch.xml                                 |       |          |          |total amount without VAT (BT-109) + Invoice total VAT amount|
+|                                                            |       |          |          | (BT-110).;[BR-CO-16]-Amount due for payment (BT-115) = I...|
+|/Users/ashutosh/einvoice-mcp-bench/corpus/broken/01.04a-I...|   Y   |    N     |  REJECT  |[BR-CL-14]-Country codes in an invoice MUST be coded using I|
+|ICE_ubl__invalid_country.xml                                |       |          |          |SO code list 3166-1;
+        [BR-DE-TMP-32] Eine Rechnung so|
+|                                                            |       |          |          |llte zur Angabe des Liefer-/Leistungsdatums entweder BT-7...|
+|/Users/ashutosh/einvoice-mcp-bench/corpus/broken/01.04a-I...|   Y   |    N     |  REJECT  |[BR-CO-15]-Invoice total amount with VAT (BT-112) = Invoice |
+|ICE_ubl__invalid_currency.xml                               |       |          |          |total amount without VAT (BT-109) + Invoice total VAT amount|
+|                                                            |       |          |          | (BT-110).;[BR-CL-04]-Invoice currency code MUST be coded...|
+|/Users/ashutosh/einvoice-mcp-bench/corpus/broken/01.04a-I...|   N   |    Y     |  REJECT  |cvc-datatype-valid.1.2.1: '2016/06/16' is not a valid value |
+|ICE_ubl__invalid_date_format.xml                            |       |          |          |for 'date'.;cvc-complex-type.2.2: Element 'cbc:IssueDate' mu|
+|                                                            |       |          |          |st have no element [children], and the value must be valid. |
+|/Users/ashutosh/einvoice-mcp-bench/corpus/broken/01.04a-I...|   Y   |    N     |  REJECT  |[BR-CL-01]-The document type code MUST be coded by the invoi|
+|ICE_ubl__invalid_invoice_type.xml                           |       |          |          |ce and credit note related code lists of UNTDID 1001.;[BR-DE|
+|                                                            |       |          |          |-17] Mit dem Element "Invoice type code" (BT-3) sollen au...|
+|/Users/ashutosh/einvoice-mcp-bench/corpus/broken/01.04a-I...|   Y   |    N     |ACCEPTABLE|[BR-CL-23]-Unit code MUST be coded according to the UN/ECE R|
+|ICE_ubl__invalid_unit_code.xml                              |       |          |          |ecommendation 20 with
+      Rec 21 extension;
+        [BR-DE|
+|                                                            |       |          |          |-TMP-32] Eine Rechnung sollte zur Angabe des Liefer-/Leis...|
+|/Users/ashutosh/einvoice-mcp-bench/corpus/broken/01.04a-I...|   Y   |    N     |  REJECT  |[BR-O-12]-An Invoice that contains a VAT breakdown group (BG|
+|ICE_ubl__invalid_vat_category.xml                           |       |          |          |-23) with a VAT category code (BT-118) "Not subject to VAT" |
+|                                                            |       |          |          |shall not contain an Invoice line (BG-25) where the Invoi...|
+|/Users/ashutosh/einvoice-mcp-bench/corpus/broken/01.04a-I...|   Y   |    N     |  REJECT  |[BR-O-08]-In a VAT breakdown (BG-23) where the VAT category |
+|ICE_ubl__line_amount_mismatch.xml                           |       |          |          |code (BT-118) is " Not subject to VAT" the VAT category taxa|
+|                                                            |       |          |          |ble amount (BT-116) shall equal the sum of Invoice line n...|
+|/Users/ashutosh/einvoice-mcp-bench/corpus/broken/01.04a-I...|   Y   |    N     |  REJECT  |[BR-CO-10]-Sum of Invoice line net amount (BT-106) = Σ Invoi|
+|ICE_ubl__line_total_mismatch.xml                            |       |          |          |ce line net amount (BT-131).;[BR-CO-13]-Invoice total amount|
+|                                                            |       |          |          | without VAT (BT-109) = Σ Invoice line net amount (BT-131...|
+|/Users/ashutosh/einvoice-mcp-bench/corpus/broken/01.04a-I...|   Y   |    N     |  REJECT  |[BR-07]-An Invoice shall contain the Buyer name (BT-44).;[PE|
+|ICE_ubl__remove_buyer_name.xml                              |       |          |          |PPOL-EN16931-R008]-Document MUST not contain empty elements.|
+|                                                            |       |          |          |;
+        [BR-DE-TMP-32] Eine Rechnung sollte zur Angabe ...|
+|/Users/ashutosh/einvoice-mcp-bench/corpus/broken/01.04a-I...|   Y   |    N     |  REJECT  |[BR-DE-15] Das Element "Buyer reference" (BT-10) muss übermi|
+|ICE_ubl__remove_buyer_reference.xml                         |       |          |          |ttelt werden.;
+        [BR-DE-TMP-32] Eine Rechnung sollte z|
+|                                                            |       |          |          |ur Angabe des Liefer-/Leistungsdatums entweder BT-72 "Act...|
+|/Users/ashutosh/einvoice-mcp-bench/corpus/broken/01.04a-I...|   Y   |    N     |  REJECT  |[BR-05]-An Invoice shall have an Invoice currency code (BT-5|
+|ICE_ubl__remove_currency_code.xml                           |       |          |          |).;
+        [BR-DE-TMP-32] Eine Rechnung sollte zur Angabe d|
+|                                                            |       |          |          |es Liefer-/Leistungsdatums entweder BT-72 "Actual deliver...|
+|/Users/ashutosh/einvoice-mcp-bench/corpus/broken/01.04a-I...|   N   |    Y     |  REJECT  |cvc-complex-type.2.4.a: Invalid content was found starting w|
+|ICE_ubl__remove_invoice_number.xml                          |       |          |          |ith element '{"urn:oasis:names:specification:ubl:schema:xsd:|
+|                                                            |       |          |          |CommonBasicComponents-2":IssueDate}'. One of '{"urn:oasis...|
+|/Users/ashutosh/einvoice-mcp-bench/corpus/broken/01.04a-I...|   N   |    Y     |  REJECT  |cvc-complex-type.2.4.a: Invalid content was found starting w|
+|ICE_ubl__remove_issue_date.xml                              |       |          |          |ith element '{"urn:oasis:names:specification:ubl:schema:xsd:|
+|                                                            |       |          |          |CommonBasicComponents-2":InvoiceTypeCode}'. One of '{"urn...|
+|/Users/ashutosh/einvoice-mcp-bench/corpus/broken/01.04a-I...|   Y   |    N     |  REJECT  |[BR-DE-1] Eine Rechnung (INVOICE) muss Angaben zu "PAYMENT I|
+|ICE_ubl__remove_payment_means.xml                           |       |          |          |NSTRUCTIONS" (BG-16) enthalten.;
+        [BR-DE-TMP-32] Eine|
+|                                                            |       |          |          | Rechnung sollte zur Angabe des Liefer-/Leistungsdatums e...|
+|/Users/ashutosh/einvoice-mcp-bench/corpus/broken/01.04a-I...|   Y   |    N     |  REJECT  |
+        [BR-DE-TMP-32] Eine Rechnung sollte zur Angabe des |
+|ICE_ubl__remove_seller_contact.xml                          |       |          |          |Liefer-/Leistungsdatums entweder BT-72 "Actual delivery date|
+|                                                            |       |          |          |", BG-14 "Invoicing period" oder in jeder Rechnungspositi...|
+|/Users/ashutosh/einvoice-mcp-bench/corpus/broken/01.04a-I...|   Y   |    N     |  REJECT  |[BR-06]-An Invoice shall contain the Seller name (BT-27).;
+ |
+|ICE_ubl__remove_seller_name.xml                             |       |          |          |       [BR-DE-TMP-32] Eine Rechnung sollte zur Angabe des Li|
+|                                                            |       |          |          |efer-/Leistungsdatums entweder BT-72 "Actual delivery dat...|
+|/Users/ashutosh/einvoice-mcp-bench/corpus/broken/01.04a-I...|   N   |    Y     |  REJECT  |IOException while reading resource /Users/ashutosh/einvoice-|
+|ICE_ubl__unclosed_tag.xml                                   |       |          |          |mcp-bench/corpus/broken/01.04a-INVOICE_ubl__unclosed_tag.xml|
+|                                                            |       |          |          |: SXXP0003   Error reported by XML parser: XML document s...|
+|/Users/ashutosh/einvoice-mcp-bench/corpus/broken/01.04a-I...|   Y   |    N     |  REJECT  |[BR-CO-15]-Invoice total amount with VAT (BT-112) = Invoice |
+|ICE_ubl__vat_total_mismatch.xml                             |       |          |          |total amount without VAT (BT-109) + Invoice total VAT amount|
+|                                                            |       |          |          | (BT-110).;[BR-CO-14]-Invoice total VAT amount (BT-110) =...|
+|/Users/ashutosh/einvoice-mcp-bench/corpus/broken/01.05a-I...|   Y   |    N     |  REJECT  |[BR-CO-15]-Invoice total amount with VAT (BT-112) = Invoice |
+|ICE_ubl__gross_mismatch.xml                                 |       |          |          |total amount without VAT (BT-109) + Invoice total VAT amount|
+|                                                            |       |          |          | (BT-110).;[BR-CO-16]-Amount due for payment (BT-115) = I...|
+|/Users/ashutosh/einvoice-mcp-bench/corpus/broken/01.05a-I...|   Y   |    N     |  REJECT  |[BR-CL-14]-Country codes in an invoice MUST be coded using I|
+|ICE_ubl__invalid_country.xml                                |       |          |          |SO code list 3166-1                                         |
+|/Users/ashutosh/einvoice-mcp-bench/corpus/broken/01.05a-I...|   Y   |    N     |  REJECT  |[BR-CO-15]-Invoice total amount with VAT (BT-112) = Invoice |
+|ICE_ubl__invalid_currency.xml                               |       |          |          |total amount without VAT (BT-109) + Invoice total VAT amount|
+|                                                            |       |          |          | (BT-110).;[BR-CL-04]-Invoice currency code MUST be coded...|
+|/Users/ashutosh/einvoice-mcp-bench/corpus/broken/01.05a-I...|   N   |    Y     |  REJECT  |cvc-datatype-valid.1.2.1: '2015/04/24' is not a valid value |
+|ICE_ubl__invalid_date_format.xml                            |       |          |          |for 'date'.;cvc-complex-type.2.2: Element 'cbc:IssueDate' mu|
+|                                                            |       |          |          |st have no element [children], and the value must be valid. |
+|/Users/ashutosh/einvoice-mcp-bench/corpus/broken/01.05a-I...|   Y   |    N     |  REJECT  |[BR-CL-01]-The document type code MUST be coded by the invoi|
+|ICE_ubl__invalid_invoice_type.xml                           |       |          |          |ce and credit note related code lists of UNTDID 1001.;[BR-DE|
+|                                                            |       |          |          |-17] Mit dem Element "Invoice type code" (BT-3) sollen au...|
+|/Users/ashutosh/einvoice-mcp-bench/corpus/broken/01.05a-I...|   Y   |    N     |ACCEPTABLE|[BR-CL-23]-Unit code MUST be coded according to the UN/ECE R|
+|ICE_ubl__invalid_unit_code.xml                              |       |          |          |ecommendation 20 with
+      Rec 21 extension                |
+|/Users/ashutosh/einvoice-mcp-bench/corpus/broken/01.05a-I...|   Y   |    N     |  REJECT  |[BR-S-08]-For each different value of VAT category rate (BT-|
+|ICE_ubl__invalid_vat_category.xml                           |       |          |          |119) where the VAT category code (BT-118) is "Standard rated|
+|                                                            |       |          |          |", the VAT category taxable amount (BT-116) in a VAT brea...|
+|/Users/ashutosh/einvoice-mcp-bench/corpus/broken/01.05a-I...|   Y   |    N     |  REJECT  |[BR-S-08]-For each different value of VAT category rate (BT-|
+|ICE_ubl__line_amount_mismatch.xml                           |       |          |          |119) where the VAT category code (BT-118) is "Standard rated|
+|                                                            |       |          |          |", the VAT category taxable amount (BT-116) in a VAT brea...|
+|/Users/ashutosh/einvoice-mcp-bench/corpus/broken/01.05a-I...|   Y   |    N     |  REJECT  |[BR-CO-10]-Sum of Invoice line net amount (BT-106) = Σ Invoi|
+|ICE_ubl__line_total_mismatch.xml                            |       |          |          |ce line net amount (BT-131).;[BR-CO-13]-Invoice total amount|
+|                                                            |       |          |          | without VAT (BT-109) = Σ Invoice line net amount (BT-131...|
+|/Users/ashutosh/einvoice-mcp-bench/corpus/broken/01.05a-I...|   Y   |    N     |  REJECT  |[BR-07]-An Invoice shall contain the Buyer name (BT-44).;[PE|
+|ICE_ubl__remove_buyer_name.xml                              |       |          |          |PPOL-EN16931-R008]-Document MUST not contain empty elements.|
+|/Users/ashutosh/einvoice-mcp-bench/corpus/broken/01.05a-I...|   Y   |    N     |  REJECT  |[BR-DE-15] Das Element "Buyer reference" (BT-10) muss übermi|
+|ICE_ubl__remove_buyer_reference.xml                         |       |          |          |ttelt werden.                                               |
+|/Users/ashutosh/einvoice-mcp-bench/corpus/broken/01.05a-I...|   Y   |    N     |  REJECT  |[BR-05]-An Invoice shall have an Invoice currency code (BT-5|
+|ICE_ubl__remove_currency_code.xml                           |       |          |          |).                                                          |
+|/Users/ashutosh/einvoice-mcp-bench/corpus/broken/01.05a-I...|   N   |    Y     |  REJECT  |cvc-complex-type.2.4.a: Invalid content was found starting w|
+|ICE_ubl__remove_invoice_number.xml                          |       |          |          |ith element '{"urn:oasis:names:specification:ubl:schema:xsd:|
+|                                                            |       |          |          |CommonBasicComponents-2":IssueDate}'. One of '{"urn:oasis...|
+|/Users/ashutosh/einvoice-mcp-bench/corpus/broken/01.05a-I...|   N   |    Y     |  REJECT  |cvc-complex-type.2.4.a: Invalid content was found starting w|
+|ICE_ubl__remove_issue_date.xml                              |       |          |          |ith element '{"urn:oasis:names:specification:ubl:schema:xsd:|
+|                                                            |       |          |          |CommonBasicComponents-2":InvoiceTypeCode}'. One of '{"urn...|
+|/Users/ashutosh/einvoice-mcp-bench/corpus/broken/01.05a-I...|   Y   |    Y     |ACCEPTABLE|                                                            |
+|ICE_ubl__remove_payment_means.xml                           |       |          |          |                                                            |
+|/Users/ashutosh/einvoice-mcp-bench/corpus/broken/01.05a-I...|   Y   |    N     |  REJECT  |[BR-DE-2] Die Gruppe "SELLER CONTACT" (BG-6) muss übermittel|
+|ICE_ubl__remove_seller_contact.xml                          |       |          |          |t werden.                                                   |
+|/Users/ashutosh/einvoice-mcp-bench/corpus/broken/01.05a-I...|   Y   |    N     |  REJECT  |[BR-06]-An Invoice shall contain the Seller name (BT-27).   |
+|ICE_ubl__remove_seller_name.xml                             |       |          |          |                                                            |
+|/Users/ashutosh/einvoice-mcp-bench/corpus/broken/01.05a-I...|   N   |    Y     |  REJECT  |IOException while reading resource /Users/ashutosh/einvoice-|
+|ICE_ubl__unclosed_tag.xml                                   |       |          |          |mcp-bench/corpus/broken/01.05a-INVOICE_ubl__unclosed_tag.xml|
+|                                                            |       |          |          |: SXXP0003   Error reported by XML parser: XML document s...|
+|/Users/ashutosh/einvoice-mcp-bench/corpus/broken/01.05a-I...|   Y   |    N     |  REJECT  |[BR-CO-15]-Invoice total amount with VAT (BT-112) = Invoice |
+|ICE_ubl__vat_total_mismatch.xml                             |       |          |          |total amount without VAT (BT-109) + Invoice total VAT amount|
+|                                                            |       |          |          | (BT-110).;[BR-CO-14]-Invoice total VAT amount (BT-110) =...|
+|/Users/ashutosh/einvoice-mcp-bench/corpus/broken/04.01a-I...|   Y   |    N     |  REJECT  |[BR-CO-15]-Invoice total amount with VAT (BT-112) = Invoice |
+|ICE_ubl__gross_mismatch.xml                                 |       |          |          |total amount without VAT (BT-109) + Invoice total VAT amount|
+|                                                            |       |          |          | (BT-110).;[BR-CO-16]-Amount due for payment (BT-115) = I...|
+|/Users/ashutosh/einvoice-mcp-bench/corpus/broken/04.01a-I...|   Y   |    N     |  REJECT  |[UBL-CR-646]-A UBL invoice should not include the InvoiceLin|
+|ICE_ubl__invalid_country.xml                                |       |          |          |e SubInvoiceLine;[BR-CL-14]-Country codes in an invoice MUST|
+|                                                            |       |          |          | be coded using ISO code list 3166-1                        |
+|/Users/ashutosh/einvoice-mcp-bench/corpus/broken/04.01a-I...|   Y   |    N     |  REJECT  |[BR-CO-15]-Invoice total amount with VAT (BT-112) = Invoice |
+|ICE_ubl__invalid_currency.xml                               |       |          |          |total amount without VAT (BT-109) + Invoice total VAT amount|
+|                                                            |       |          |          | (BT-110).;[UBL-CR-646]-A UBL invoice should not include ...|
+|/Users/ashutosh/einvoice-mcp-bench/corpus/broken/04.01a-I...|   N   |    Y     |  REJECT  |cvc-datatype-valid.1.2.1: '2019/05/15' is not a valid value |
+|ICE_ubl__invalid_date_format.xml                            |       |          |          |for 'date'.;cvc-complex-type.2.2: Element 'cbc:IssueDate' mu|
+|                                                            |       |          |          |st have no element [children], and the value must be valid. |
+|/Users/ashutosh/einvoice-mcp-bench/corpus/broken/04.01a-I...|   Y   |    N     |  REJECT  |[UBL-CR-646]-A UBL invoice should not include the InvoiceLin|
+|ICE_ubl__invalid_invoice_type.xml                           |       |          |          |e SubInvoiceLine;[BR-CL-01]-The document type code MUST be c|
+|                                                            |       |          |          |oded by the invoice and credit note related code lists of...|
+|/Users/ashutosh/einvoice-mcp-bench/corpus/broken/04.01a-I...|   Y   |    N     |  REJECT  |[UBL-CR-646]-A UBL invoice should not include the InvoiceLin|
+|ICE_ubl__invalid_unit_code.xml                              |       |          |          |e SubInvoiceLine;[BR-CL-23]-Unit code MUST be coded accordin|
+|                                                            |       |          |          |g to the UN/ECE Recommendation 20 with
+      Rec 21 exten...|
+|/Users/ashutosh/einvoice-mcp-bench/corpus/broken/04.01a-I...|   Y   |    N     |  REJECT  |[BR-S-08]-For each different value of VAT category rate (BT-|
+|ICE_ubl__invalid_vat_category.xml                           |       |          |          |119) where the VAT category code (BT-118) is "Standard rated|
+|                                                            |       |          |          |", the VAT category taxable amount (BT-116) in a VAT brea...|
+|/Users/ashutosh/einvoice-mcp-bench/corpus/broken/04.01a-I...|   Y   |    N     |  REJECT  |[BR-CO-10]-Sum of Invoice line net amount (BT-106) = Σ Invoi|
+|ICE_ubl__line_amount_mismatch.xml                           |       |          |          |ce line net amount (BT-131).;[UBL-CR-646]-A UBL invoice shou|
+|                                                            |       |          |          |ld not include the InvoiceLine SubInvoiceLine;[PEPPOL-EN1...|
+|/Users/ashutosh/einvoice-mcp-bench/corpus/broken/04.01a-I...|   Y   |    N     |  REJECT  |[BR-CO-10]-Sum of Invoice line net amount (BT-106) = Σ Invoi|
+|ICE_ubl__line_total_mismatch.xml                            |       |          |          |ce line net amount (BT-131).;[BR-CO-13]-Invoice total amount|
+|                                                            |       |          |          | without VAT (BT-109) = Σ Invoice line net amount (BT-131...|
+|/Users/ashutosh/einvoice-mcp-bench/corpus/broken/04.01a-I...|   Y   |    N     |  REJECT  |[BR-07]-An Invoice shall contain the Buyer name (BT-44).;[UB|
+|ICE_ubl__remove_buyer_name.xml                              |       |          |          |L-CR-646]-A UBL invoice should not include the InvoiceLine S|
+|                                                            |       |          |          |ubInvoiceLine;[PEPPOL-EN16931-R008]-Document MUST not con...|
+|/Users/ashutosh/einvoice-mcp-bench/corpus/broken/04.01a-I...|   Y   |    N     |  REJECT  |[UBL-CR-646]-A UBL invoice should not include the InvoiceLin|
+|ICE_ubl__remove_buyer_reference.xml                         |       |          |          |e SubInvoiceLine;[BR-DE-15] Das Element "Buyer reference" (B|
+|                                                            |       |          |          |T-10) muss übermittelt werden.                              |
+|/Users/ashutosh/einvoice-mcp-bench/corpus/broken/04.01a-I...|   Y   |    N     |  REJECT  |[BR-05]-An Invoice shall have an Invoice currency code (BT-5|
+|ICE_ubl__remove_currency_code.xml                           |       |          |          |).;[UBL-CR-646]-A UBL invoice should not include the Invoice|
+|                                                            |       |          |          |Line SubInvoiceLine                                         |
+|/Users/ashutosh/einvoice-mcp-bench/corpus/broken/04.01a-I...|   N   |    Y     |  REJECT  |cvc-complex-type.2.4.a: Invalid content was found starting w|
+|ICE_ubl__remove_invoice_number.xml                          |       |          |          |ith element '{"urn:oasis:names:specification:ubl:schema:xsd:|
+|                                                            |       |          |          |CommonBasicComponents-2":IssueDate}'. One of '{"urn:oasis...|
+|/Users/ashutosh/einvoice-mcp-bench/corpus/broken/04.01a-I...|   N   |    Y     |  REJECT  |cvc-complex-type.2.4.a: Invalid content was found starting w|
+|ICE_ubl__remove_issue_date.xml                              |       |          |          |ith element '{"urn:oasis:names:specification:ubl:schema:xsd:|
+|                                                            |       |          |          |CommonBasicComponents-2":InvoiceTypeCode}'. One of '{"urn...|
+|/Users/ashutosh/einvoice-mcp-bench/corpus/broken/04.01a-I...|   Y   |    N     |  REJECT  |[UBL-CR-646]-A UBL invoice should not include the InvoiceLin|
+|ICE_ubl__remove_payment_means.xml                           |       |          |          |e SubInvoiceLine;[BR-DE-1] Eine Rechnung (INVOICE) muss Anga|
+|                                                            |       |          |          |ben zu "PAYMENT INSTRUCTIONS" (BG-16) enthalten.            |
+|/Users/ashutosh/einvoice-mcp-bench/corpus/broken/04.01a-I...|   Y   |    N     |  REJECT  |[UBL-CR-646]-A UBL invoice should not include the InvoiceLin|
+|ICE_ubl__remove_seller_contact.xml                          |       |          |          |e SubInvoiceLine;[BR-DE-2] Die Gruppe "SELLER CONTACT" (BG-6|
+|                                                            |       |          |          |) muss übermittelt werden.                                  |
+|/Users/ashutosh/einvoice-mcp-bench/corpus/broken/04.01a-I...|   Y   |    N     |  REJECT  |[BR-06]-An Invoice shall contain the Seller name (BT-27).;[U|
+|ICE_ubl__remove_seller_name.xml                             |       |          |          |BL-CR-646]-A UBL invoice should not include the InvoiceLine |
+|                                                            |       |          |          |SubInvoiceLine                                              |
+|/Users/ashutosh/einvoice-mcp-bench/corpus/broken/04.01a-I...|   N   |    Y     |  REJECT  |IOException while reading resource /Users/ashutosh/einvoice-|
+|ICE_ubl__unclosed_tag.xml                                   |       |          |          |mcp-bench/corpus/broken/04.01a-INVOICE_ubl__unclosed_tag.xml|
+|                                                            |       |          |          |: SXXP0003   Error reported by XML parser: XML document s...|
+|/Users/ashutosh/einvoice-mcp-bench/corpus/broken/04.01a-I...|   Y   |    N     |  REJECT  |[BR-CO-15]-Invoice total amount with VAT (BT-112) = Invoice |
+|ICE_ubl__vat_total_mismatch.xml                             |       |          |          |total amount without VAT (BT-109) + Invoice total VAT amount|
+|                                                            |       |          |          | (BT-110).;[BR-CO-14]-Invoice total VAT amount (BT-110) =...|
+|/Users/ashutosh/einvoice-mcp-bench/corpus/broken/04.02a-I...|   Y   |    N     |  REJECT  |[BR-CO-15]-Invoice total amount with VAT (BT-112) = Invoice |
+|ICE_ubl__gross_mismatch.xml                                 |       |          |          |total amount without VAT (BT-109) + Invoice total VAT amount|
+|                                                            |       |          |          | (BT-110).;[BR-CO-16]-Amount due for payment (BT-115) = I...|
+|/Users/ashutosh/einvoice-mcp-bench/corpus/broken/04.02a-I...|   Y   |    N     |  REJECT  |[UBL-CR-646]-A UBL invoice should not include the InvoiceLin|
+|ICE_ubl__invalid_country.xml                                |       |          |          |e SubInvoiceLine;[BR-CL-14]-Country codes in an invoice MUST|
+|                                                            |       |          |          | be coded using ISO code list 3166-1                        |
+|/Users/ashutosh/einvoice-mcp-bench/corpus/broken/04.02a-I...|   Y   |    N     |  REJECT  |[BR-CO-15]-Invoice total amount with VAT (BT-112) = Invoice |
+|ICE_ubl__invalid_currency.xml                               |       |          |          |total amount without VAT (BT-109) + Invoice total VAT amount|
+|                                                            |       |          |          | (BT-110).;[UBL-CR-646]-A UBL invoice should not include ...|
+|/Users/ashutosh/einvoice-mcp-bench/corpus/broken/04.02a-I...|   N   |    Y     |  REJECT  |cvc-datatype-valid.1.2.1: '2019/05/15' is not a valid value |
+|ICE_ubl__invalid_date_format.xml                            |       |          |          |for 'date'.;cvc-complex-type.2.2: Element 'cbc:IssueDate' mu|
+|                                                            |       |          |          |st have no element [children], and the value must be valid. |
+|/Users/ashutosh/einvoice-mcp-bench/corpus/broken/04.02a-I...|   Y   |    N     |  REJECT  |[UBL-CR-646]-A UBL invoice should not include the InvoiceLin|
+|ICE_ubl__invalid_invoice_type.xml                           |       |          |          |e SubInvoiceLine;[BR-CL-01]-The document type code MUST be c|
+|                                                            |       |          |          |oded by the invoice and credit note related code lists of...|
+|/Users/ashutosh/einvoice-mcp-bench/corpus/broken/04.02a-I...|   Y   |    N     |ACCEPTABLE|[UBL-CR-646]-A UBL invoice should not include the InvoiceLin|
+|ICE_ubl__invalid_unit_code.xml                              |       |          |          |e SubInvoiceLine;[BR-CL-23]-Unit code MUST be coded accordin|
+|                                                            |       |          |          |g to the UN/ECE Recommendation 20 with
+      Rec 21 exten...|
+|/Users/ashutosh/einvoice-mcp-bench/corpus/broken/04.02a-I...|   Y   |    N     |  REJECT  |[BR-S-08]-For each different value of VAT category rate (BT-|
+|ICE_ubl__invalid_vat_category.xml                           |       |          |          |119) where the VAT category code (BT-118) is "Standard rated|
+|                                                            |       |          |          |", the VAT category taxable amount (BT-116) in a VAT brea...|
+|/Users/ashutosh/einvoice-mcp-bench/corpus/broken/04.02a-I...|   Y   |    N     |  REJECT  |[BR-S-08]-For each different value of VAT category rate (BT-|
+|ICE_ubl__line_amount_mismatch.xml                           |       |          |          |119) where the VAT category code (BT-118) is "Standard rated|
+|                                                            |       |          |          |", the VAT category taxable amount (BT-116) in a VAT brea...|
+|/Users/ashutosh/einvoice-mcp-bench/corpus/broken/04.02a-I...|   Y   |    N     |  REJECT  |[BR-CO-10]-Sum of Invoice line net amount (BT-106) = Σ Invoi|
+|ICE_ubl__line_total_mismatch.xml                            |       |          |          |ce line net amount (BT-131).;[BR-CO-13]-Invoice total amount|
+|                                                            |       |          |          | without VAT (BT-109) = Σ Invoice line net amount (BT-131...|
+|/Users/ashutosh/einvoice-mcp-bench/corpus/broken/04.02a-I...|   Y   |    N     |  REJECT  |[BR-07]-An Invoice shall contain the Buyer name (BT-44).;[UB|
+|ICE_ubl__remove_buyer_name.xml                              |       |          |          |L-CR-646]-A UBL invoice should not include the InvoiceLine S|
+|                                                            |       |          |          |ubInvoiceLine;[PEPPOL-EN16931-R008]-Document MUST not con...|
+|/Users/ashutosh/einvoice-mcp-bench/corpus/broken/04.02a-I...|   Y   |    N     |  REJECT  |[UBL-CR-646]-A UBL invoice should not include the InvoiceLin|
+|ICE_ubl__remove_buyer_reference.xml                         |       |          |          |e SubInvoiceLine;[BR-DE-15] Das Element "Buyer reference" (B|
+|                                                            |       |          |          |T-10) muss übermittelt werden.                              |
+|/Users/ashutosh/einvoice-mcp-bench/corpus/broken/04.02a-I...|   Y   |    N     |  REJECT  |[BR-05]-An Invoice shall have an Invoice currency code (BT-5|
+|ICE_ubl__remove_currency_code.xml                           |       |          |          |).;[UBL-CR-646]-A UBL invoice should not include the Invoice|
+|                                                            |       |          |          |Line SubInvoiceLine                                         |
+|/Users/ashutosh/einvoice-mcp-bench/corpus/broken/04.02a-I...|   N   |    Y     |  REJECT  |cvc-complex-type.2.4.a: Invalid content was found starting w|
+|ICE_ubl__remove_invoice_number.xml                          |       |          |          |ith element '{"urn:oasis:names:specification:ubl:schema:xsd:|
+|                                                            |       |          |          |CommonBasicComponents-2":IssueDate}'. One of '{"urn:oasis...|
+|/Users/ashutosh/einvoice-mcp-bench/corpus/broken/04.02a-I...|   N   |    Y     |  REJECT  |cvc-complex-type.2.4.a: Invalid content was found starting w|
+|ICE_ubl__remove_issue_date.xml                              |       |          |          |ith element '{"urn:oasis:names:specification:ubl:schema:xsd:|
+|                                                            |       |          |          |CommonBasicComponents-2":InvoiceTypeCode}'. One of '{"urn...|
+|/Users/ashutosh/einvoice-mcp-bench/corpus/broken/04.02a-I...|   Y   |    N     |  REJECT  |[UBL-CR-646]-A UBL invoice should not include the InvoiceLin|
+|ICE_ubl__remove_payment_means.xml                           |       |          |          |e SubInvoiceLine;[BR-DE-1] Eine Rechnung (INVOICE) muss Anga|
+|                                                            |       |          |          |ben zu "PAYMENT INSTRUCTIONS" (BG-16) enthalten.            |
+|/Users/ashutosh/einvoice-mcp-bench/corpus/broken/04.02a-I...|   Y   |    N     |  REJECT  |[UBL-CR-646]-A UBL invoice should not include the InvoiceLin|
+|ICE_ubl__remove_seller_contact.xml                          |       |          |          |e SubInvoiceLine;[BR-DE-2] Die Gruppe "SELLER CONTACT" (BG-6|
+|                                                            |       |          |          |) muss übermittelt werden.                                  |
+|/Users/ashutosh/einvoice-mcp-bench/corpus/broken/04.02a-I...|   Y   |    N     |  REJECT  |[BR-06]-An Invoice shall contain the Seller name (BT-27).;[U|
+|ICE_ubl__remove_seller_name.xml                             |       |          |          |BL-CR-646]-A UBL invoice should not include the InvoiceLine |
+|                                                            |       |          |          |SubInvoiceLine                                              |
+|/Users/ashutosh/einvoice-mcp-bench/corpus/broken/04.02a-I...|   N   |    Y     |  REJECT  |IOException while reading resource /Users/ashutosh/einvoice-|
+|ICE_ubl__unclosed_tag.xml                                   |       |          |          |mcp-bench/corpus/broken/04.02a-INVOICE_ubl__unclosed_tag.xml|
+|                                                            |       |          |          |: SXXP0003   Error reported by XML parser: XML document s...|
+|/Users/ashutosh/einvoice-mcp-bench/corpus/broken/04.02a-I...|   Y   |    N     |  REJECT  |[BR-CO-15]-Invoice total amount with VAT (BT-112) = Invoice |
+|ICE_ubl__vat_total_mismatch.xml                             |       |          |          |total amount without VAT (BT-109) + Invoice total VAT amount|
+|                                                            |       |          |          | (BT-110).;[BR-CO-14]-Invoice total VAT amount (BT-110) =...|
+|/Users/ashutosh/einvoice-mcp-bench/corpus/broken/04.03a-I...|   Y   |    N     |  REJECT  |[BR-CO-15]-Invoice total amount with VAT (BT-112) = Invoice |
+|ICE_ubl__gross_mismatch.xml                                 |       |          |          |total amount without VAT (BT-109) + Invoice total VAT amount|
+|                                                            |       |          |          | (BT-110).;[BR-CO-16]-Amount due for payment (BT-115) = I...|
+|/Users/ashutosh/einvoice-mcp-bench/corpus/broken/04.03a-I...|   Y   |    N     |  REJECT  |[UBL-CR-646]-A UBL invoice should not include the InvoiceLin|
+|ICE_ubl__invalid_country.xml                                |       |          |          |e SubInvoiceLine;[BR-CL-14]-Country codes in an invoice MUST|
+|                                                            |       |          |          | be coded using ISO code list 3166-1                        |
+|/Users/ashutosh/einvoice-mcp-bench/corpus/broken/04.03a-I...|   Y   |    N     |  REJECT  |[BR-CO-15]-Invoice total amount with VAT (BT-112) = Invoice |
+|ICE_ubl__invalid_currency.xml                               |       |          |          |total amount without VAT (BT-109) + Invoice total VAT amount|
+|                                                            |       |          |          | (BT-110).;[UBL-CR-646]-A UBL invoice should not include ...|
+|/Users/ashutosh/einvoice-mcp-bench/corpus/broken/04.03a-I...|   N   |    Y     |  REJECT  |cvc-datatype-valid.1.2.1: '2019/05/15' is not a valid value |
+|ICE_ubl__invalid_date_format.xml                            |       |          |          |for 'date'.;cvc-complex-type.2.2: Element 'cbc:IssueDate' mu|
+|                                                            |       |          |          |st have no element [children], and the value must be valid. |
+|/Users/ashutosh/einvoice-mcp-bench/corpus/broken/04.03a-I...|   Y   |    N     |  REJECT  |[UBL-CR-646]-A UBL invoice should not include the InvoiceLin|
+|ICE_ubl__invalid_invoice_type.xml                           |       |          |          |e SubInvoiceLine;[BR-CL-01]-The document type code MUST be c|
+|                                                            |       |          |          |oded by the invoice and credit note related code lists of...|
+|/Users/ashutosh/einvoice-mcp-bench/corpus/broken/04.03a-I...|   Y   |    N     |ACCEPTABLE|[UBL-CR-646]-A UBL invoice should not include the InvoiceLin|
+|ICE_ubl__invalid_unit_code.xml                              |       |          |          |e SubInvoiceLine;[BR-CL-23]-Unit code MUST be coded accordin|
+|                                                            |       |          |          |g to the UN/ECE Recommendation 20 with
+      Rec 21 exten...|
+|/Users/ashutosh/einvoice-mcp-bench/corpus/broken/04.03a-I...|   Y   |    N     |  REJECT  |[BR-S-08]-For each different value of VAT category rate (BT-|
+|ICE_ubl__invalid_vat_category.xml                           |       |          |          |119) where the VAT category code (BT-118) is "Standard rated|
+|                                                            |       |          |          |", the VAT category taxable amount (BT-116) in a VAT brea...|
+|/Users/ashutosh/einvoice-mcp-bench/corpus/broken/04.03a-I...|   Y   |    N     |  REJECT  |[BR-S-08]-For each different value of VAT category rate (BT-|
+|ICE_ubl__line_amount_mismatch.xml                           |       |          |          |119) where the VAT category code (BT-118) is "Standard rated|
+|                                                            |       |          |          |", the VAT category taxable amount (BT-116) in a VAT brea...|
+|/Users/ashutosh/einvoice-mcp-bench/corpus/broken/04.03a-I...|   Y   |    N     |  REJECT  |[BR-CO-10]-Sum of Invoice line net amount (BT-106) = Σ Invoi|
+|ICE_ubl__line_total_mismatch.xml                            |       |          |          |ce line net amount (BT-131).;[BR-CO-13]-Invoice total amount|
+|                                                            |       |          |          | without VAT (BT-109) = Σ Invoice line net amount (BT-131...|
+|/Users/ashutosh/einvoice-mcp-bench/corpus/broken/04.03a-I...|   Y   |    N     |  REJECT  |[BR-07]-An Invoice shall contain the Buyer name (BT-44).;[UB|
+|ICE_ubl__remove_buyer_name.xml                              |       |          |          |L-CR-646]-A UBL invoice should not include the InvoiceLine S|
+|                                                            |       |          |          |ubInvoiceLine;[PEPPOL-EN16931-R008]-Document MUST not con...|
+|/Users/ashutosh/einvoice-mcp-bench/corpus/broken/04.03a-I...|   Y   |    N     |  REJECT  |[UBL-CR-646]-A UBL invoice should not include the InvoiceLin|
+|ICE_ubl__remove_buyer_reference.xml                         |       |          |          |e SubInvoiceLine;[BR-DE-15] Das Element "Buyer reference" (B|
+|                                                            |       |          |          |T-10) muss übermittelt werden.                              |
+|/Users/ashutosh/einvoice-mcp-bench/corpus/broken/04.03a-I...|   Y   |    N     |  REJECT  |[BR-05]-An Invoice shall have an Invoice currency code (BT-5|
+|ICE_ubl__remove_currency_code.xml                           |       |          |          |).;[UBL-CR-646]-A UBL invoice should not include the Invoice|
+|                                                            |       |          |          |Line SubInvoiceLine                                         |
+|/Users/ashutosh/einvoice-mcp-bench/corpus/broken/04.03a-I...|   N   |    Y     |  REJECT  |cvc-complex-type.2.4.a: Invalid content was found starting w|
+|ICE_ubl__remove_invoice_number.xml                          |       |          |          |ith element '{"urn:oasis:names:specification:ubl:schema:xsd:|
+|                                                            |       |          |          |CommonBasicComponents-2":IssueDate}'. One of '{"urn:oasis...|
+|/Users/ashutosh/einvoice-mcp-bench/corpus/broken/04.03a-I...|   N   |    Y     |  REJECT  |cvc-complex-type.2.4.a: Invalid content was found starting w|
+|ICE_ubl__remove_issue_date.xml                              |       |          |          |ith element '{"urn:oasis:names:specification:ubl:schema:xsd:|
+|                                                            |       |          |          |CommonBasicComponents-2":InvoiceTypeCode}'. One of '{"urn...|
+|/Users/ashutosh/einvoice-mcp-bench/corpus/broken/04.03a-I...|   Y   |    N     |  REJECT  |[UBL-CR-646]-A UBL invoice should not include the InvoiceLin|
+|ICE_ubl__remove_payment_means.xml                           |       |          |          |e SubInvoiceLine;[BR-DE-1] Eine Rechnung (INVOICE) muss Anga|
+|                                                            |       |          |          |ben zu "PAYMENT INSTRUCTIONS" (BG-16) enthalten.            |
+|/Users/ashutosh/einvoice-mcp-bench/corpus/broken/04.03a-I...|   Y   |    N     |  REJECT  |[UBL-CR-646]-A UBL invoice should not include the InvoiceLin|
+|ICE_ubl__remove_seller_contact.xml                          |       |          |          |e SubInvoiceLine;[BR-DE-2] Die Gruppe "SELLER CONTACT" (BG-6|
+|                                                            |       |          |          |) muss übermittelt werden.                                  |
+|/Users/ashutosh/einvoice-mcp-bench/corpus/broken/04.03a-I...|   Y   |    N     |  REJECT  |[BR-06]-An Invoice shall contain the Seller name (BT-27).;[U|
+|ICE_ubl__remove_seller_name.xml                             |       |          |          |BL-CR-646]-A UBL invoice should not include the InvoiceLine |
+|                                                            |       |          |          |SubInvoiceLine                                              |
+|/Users/ashutosh/einvoice-mcp-bench/corpus/broken/04.03a-I...|   N   |    Y     |  REJECT  |IOException while reading resource /Users/ashutosh/einvoice-|
+|ICE_ubl__unclosed_tag.xml                                   |       |          |          |mcp-bench/corpus/broken/04.03a-INVOICE_ubl__unclosed_tag.xml|
+|                                                            |       |          |          |: SXXP0003   Error reported by XML parser: XML document s...|
+|/Users/ashutosh/einvoice-mcp-bench/corpus/broken/04.03a-I...|   Y   |    N     |  REJECT  |[BR-CO-15]-Invoice total amount with VAT (BT-112) = Invoice |
+|ICE_ubl__vat_total_mismatch.xml                             |       |          |          |total amount without VAT (BT-109) + Invoice total VAT amount|
+|                                                            |       |          |          | (BT-110).;[BR-CO-14]-Invoice total VAT amount (BT-110) =...|
+|/Users/ashutosh/einvoice-mcp-bench/corpus/broken/04.04a-I...|   Y   |    N     |  REJECT  |[BR-CO-15]-Invoice total amount with VAT (BT-112) = Invoice |
+|ICE_ubl__gross_mismatch.xml                                 |       |          |          |total amount without VAT (BT-109) + Invoice total VAT amount|
+|                                                            |       |          |          | (BT-110).;[BR-CO-16]-Amount due for payment (BT-115) = I...|
+|/Users/ashutosh/einvoice-mcp-bench/corpus/broken/04.04a-I...|   Y   |    N     |  REJECT  |[UBL-CR-646]-A UBL invoice should not include the InvoiceLin|
+|ICE_ubl__invalid_country.xml                                |       |          |          |e SubInvoiceLine;[BR-CL-14]-Country codes in an invoice MUST|
+|                                                            |       |          |          | be coded using ISO code list 3166-1;
+        [BR-DE-TMP-...|
+|/Users/ashutosh/einvoice-mcp-bench/corpus/broken/04.04a-I...|   Y   |    N     |  REJECT  |[BR-CO-15]-Invoice total amount with VAT (BT-112) = Invoice |
+|ICE_ubl__invalid_currency.xml                               |       |          |          |total amount without VAT (BT-109) + Invoice total VAT amount|
+|                                                            |       |          |          | (BT-110).;[UBL-CR-646]-A UBL invoice should not include ...|
+|/Users/ashutosh/einvoice-mcp-bench/corpus/broken/04.04a-I...|   N   |    Y     |  REJECT  |cvc-datatype-valid.1.2.1: '2021/07/14' is not a valid value |
+|ICE_ubl__invalid_date_format.xml                            |       |          |          |for 'date'.;cvc-complex-type.2.2: Element 'cbc:IssueDate' mu|
+|                                                            |       |          |          |st have no element [children], and the value must be valid. |
+|/Users/ashutosh/einvoice-mcp-bench/corpus/broken/04.04a-I...|   Y   |    N     |  REJECT  |[UBL-CR-646]-A UBL invoice should not include the InvoiceLin|
+|ICE_ubl__invalid_invoice_type.xml                           |       |          |          |e SubInvoiceLine;[BR-CL-01]-The document type code MUST be c|
+|                                                            |       |          |          |oded by the invoice and credit note related code lists of...|
+|/Users/ashutosh/einvoice-mcp-bench/corpus/broken/04.04a-I...|   Y   |    N     |ACCEPTABLE|[UBL-CR-646]-A UBL invoice should not include the InvoiceLin|
+|ICE_ubl__invalid_unit_code.xml                              |       |          |          |e SubInvoiceLine;[BR-CL-23]-Unit code MUST be coded accordin|
+|                                                            |       |          |          |g to the UN/ECE Recommendation 20 with
+      Rec 21 exten...|
+|/Users/ashutosh/einvoice-mcp-bench/corpus/broken/04.04a-I...|   Y   |    N     |  REJECT  |[BR-S-08]-For each different value of VAT category rate (BT-|
+|ICE_ubl__invalid_vat_category.xml                           |       |          |          |119) where the VAT category code (BT-118) is "Standard rated|
+|                                                            |       |          |          |", the VAT category taxable amount (BT-116) in a VAT brea...|
+|/Users/ashutosh/einvoice-mcp-bench/corpus/broken/04.04a-I...|   Y   |    N     |  REJECT  |[BR-S-08]-For each different value of VAT category rate (BT-|
+|ICE_ubl__line_amount_mismatch.xml                           |       |          |          |119) where the VAT category code (BT-118) is "Standard rated|
+|                                                            |       |          |          |", the VAT category taxable amount (BT-116) in a VAT brea...|
+|/Users/ashutosh/einvoice-mcp-bench/corpus/broken/04.04a-I...|   Y   |    N     |  REJECT  |[BR-CO-10]-Sum of Invoice line net amount (BT-106) = Σ Invoi|
+|ICE_ubl__line_total_mismatch.xml                            |       |          |          |ce line net amount (BT-131).;[BR-CO-13]-Invoice total amount|
+|                                                            |       |          |          | without VAT (BT-109) = Σ Invoice line net amount (BT-131...|
+|/Users/ashutosh/einvoice-mcp-bench/corpus/broken/04.04a-I...|   Y   |    N     |  REJECT  |[BR-07]-An Invoice shall contain the Buyer name (BT-44).;[UB|
+|ICE_ubl__remove_buyer_name.xml                              |       |          |          |L-CR-646]-A UBL invoice should not include the InvoiceLine S|
+|                                                            |       |          |          |ubInvoiceLine;[PEPPOL-EN16931-R008]-Document MUST not con...|
+|/Users/ashutosh/einvoice-mcp-bench/corpus/broken/04.04a-I...|   Y   |    N     |  REJECT  |[UBL-CR-646]-A UBL invoice should not include the InvoiceLin|
+|ICE_ubl__remove_buyer_reference.xml                         |       |          |          |e SubInvoiceLine;[BR-DE-15] Das Element "Buyer reference" (B|
+|                                                            |       |          |          |T-10) muss übermittelt werden.;
+        [BR-DE-TMP-32] Ei...|
+|/Users/ashutosh/einvoice-mcp-bench/corpus/broken/04.04a-I...|   Y   |    N     |  REJECT  |[BR-05]-An Invoice shall have an Invoice currency code (BT-5|
+|ICE_ubl__remove_currency_code.xml                           |       |          |          |).;[UBL-CR-646]-A UBL invoice should not include the Invoice|
+|                                                            |       |          |          |Line SubInvoiceLine;
+        [BR-DE-TMP-32] Eine Rechnung...|
+|/Users/ashutosh/einvoice-mcp-bench/corpus/broken/04.04a-I...|   N   |    Y     |  REJECT  |cvc-complex-type.2.4.a: Invalid content was found starting w|
+|ICE_ubl__remove_invoice_number.xml                          |       |          |          |ith element '{"urn:oasis:names:specification:ubl:schema:xsd:|
+|                                                            |       |          |          |CommonBasicComponents-2":IssueDate}'. One of '{"urn:oasis...|
+|/Users/ashutosh/einvoice-mcp-bench/corpus/broken/04.04a-I...|   N   |    Y     |  REJECT  |cvc-complex-type.2.4.a: Invalid content was found starting w|
+|ICE_ubl__remove_issue_date.xml                              |       |          |          |ith element '{"urn:oasis:names:specification:ubl:schema:xsd:|
+|                                                            |       |          |          |CommonBasicComponents-2":InvoiceTypeCode}'. One of '{"urn...|
+|/Users/ashutosh/einvoice-mcp-bench/corpus/broken/04.04a-I...|   Y   |    N     |  REJECT  |[UBL-CR-646]-A UBL invoice should not include the InvoiceLin|
+|ICE_ubl__remove_payment_means.xml                           |       |          |          |e SubInvoiceLine;[BR-DE-1] Eine Rechnung (INVOICE) muss Anga|
+|                                                            |       |          |          |ben zu "PAYMENT INSTRUCTIONS" (BG-16) enthalten.;
+       ...|
+|/Users/ashutosh/einvoice-mcp-bench/corpus/broken/04.04a-I...|   Y   |    N     |  REJECT  |[UBL-CR-646]-A UBL invoice should not include the InvoiceLin|
+|ICE_ubl__remove_seller_contact.xml                          |       |          |          |e SubInvoiceLine;
+        [BR-DE-TMP-32] Eine Rechnung sollt|
+|                                                            |       |          |          |e zur Angabe des Liefer-/Leistungsdatums entweder BT-72 "...|
+|/Users/ashutosh/einvoice-mcp-bench/corpus/broken/04.04a-I...|   Y   |    N     |  REJECT  |[BR-06]-An Invoice shall contain the Seller name (BT-27).;[U|
+|ICE_ubl__remove_seller_name.xml                             |       |          |          |BL-CR-646]-A UBL invoice should not include the InvoiceLine |
+|                                                            |       |          |          |SubInvoiceLine;
+        [BR-DE-TMP-32] Eine Rechnung soll...|
+|/Users/ashutosh/einvoice-mcp-bench/corpus/broken/04.04a-I...|   N   |    Y     |  REJECT  |IOException while reading resource /Users/ashutosh/einvoice-|
+|ICE_ubl__unclosed_tag.xml                                   |       |          |          |mcp-bench/corpus/broken/04.04a-INVOICE_ubl__unclosed_tag.xml|
+|                                                            |       |          |          |: SXXP0003   Error reported by XML parser: XML document s...|
+|/Users/ashutosh/einvoice-mcp-bench/corpus/broken/04.04a-I...|   Y   |    N     |  REJECT  |[BR-CO-15]-Invoice total amount with VAT (BT-112) = Invoice |
+|ICE_ubl__vat_total_mismatch.xml                             |       |          |          |total amount without VAT (BT-109) + Invoice total VAT amount|
+|                                                            |       |          |          | (BT-110).;[BR-CO-14]-Invoice total VAT amount (BT-110) =...|
+|/Users/ashutosh/einvoice-mcp-bench/corpus/broken/05.01a-I...|   Y   |    N     |  REJECT  |[BR-CO-15]-Invoice total amount with VAT (BT-112) = Invoice |
+|ICE_ubl__gross_mismatch.xml                                 |       |          |          |total amount without VAT (BT-109) + Invoice total VAT amount|
+|                                                            |       |          |          | (BT-110).;[BR-CO-16]-Amount due for payment (BT-115) = I...|
+|/Users/ashutosh/einvoice-mcp-bench/corpus/broken/05.01a-I...|   Y   |    N     |  REJECT  |[BR-CO-16]-Amount due for payment (BT-115) = Invoice total a|
+|ICE_ubl__invalid_country.xml                                |       |          |          |mount with VAT (BT-112) -Paid amount (BT-113) +Rounding amou|
+|                                                            |       |          |          |nt (BT-114).;[UBL-CR-470]-A UBL invoice should not includ...|
+|/Users/ashutosh/einvoice-mcp-bench/corpus/broken/05.01a-I...|   Y   |    N     |  REJECT  |[BR-CO-15]-Invoice total amount with VAT (BT-112) = Invoice |
+|ICE_ubl__invalid_currency.xml                               |       |          |          |total amount without VAT (BT-109) + Invoice total VAT amount|
+|                                                            |       |          |          | (BT-110).;[BR-CO-16]-Amount due for payment (BT-115) = I...|
+|/Users/ashutosh/einvoice-mcp-bench/corpus/broken/05.01a-I...|   N   |    Y     |  REJECT  |cvc-datatype-valid.1.2.1: '2016/04/04' is not a valid value |
+|ICE_ubl__invalid_date_format.xml                            |       |          |          |for 'date'.;cvc-complex-type.2.2: Element 'cbc:IssueDate' mu|
+|                                                            |       |          |          |st have no element [children], and the value must be valid. |
+|/Users/ashutosh/einvoice-mcp-bench/corpus/broken/05.01a-I...|   Y   |    N     |  REJECT  |[BR-CO-16]-Amount due for payment (BT-115) = Invoice total a|
+|ICE_ubl__invalid_invoice_type.xml                           |       |          |          |mount with VAT (BT-112) -Paid amount (BT-113) +Rounding amou|
+|                                                            |       |          |          |nt (BT-114).;[UBL-CR-470]-A UBL invoice should not includ...|
+|/Users/ashutosh/einvoice-mcp-bench/corpus/broken/05.01a-I...|   Y   |    N     |ACCEPTABLE|[BR-CO-16]-Amount due for payment (BT-115) = Invoice total a|
+|ICE_ubl__invalid_unit_code.xml                              |       |          |          |mount with VAT (BT-112) -Paid amount (BT-113) +Rounding amou|
+|                                                            |       |          |          |nt (BT-114).;[UBL-CR-470]-A UBL invoice should not includ...|
+|/Users/ashutosh/einvoice-mcp-bench/corpus/broken/05.01a-I...|   Y   |    N     |  REJECT  |[BR-S-08]-For each different value of VAT category rate (BT-|
+|ICE_ubl__invalid_vat_category.xml                           |       |          |          |119) where the VAT category code (BT-118) is "Standard rated|
+|                                                            |       |          |          |", the VAT category taxable amount (BT-116) in a VAT brea...|
+|/Users/ashutosh/einvoice-mcp-bench/corpus/broken/05.01a-I...|   Y   |    N     |  REJECT  |[BR-CO-10]-Sum of Invoice line net amount (BT-106) = Σ Invoi|
+|ICE_ubl__line_amount_mismatch.xml                           |       |          |          |ce line net amount (BT-131).;[BR-CO-16]-Amount due for payme|
+|                                                            |       |          |          |nt (BT-115) = Invoice total amount with VAT (BT-112) -Pai...|
+|/Users/ashutosh/einvoice-mcp-bench/corpus/broken/05.01a-I...|   Y   |    N     |  REJECT  |[BR-CO-10]-Sum of Invoice line net amount (BT-106) = Σ Invoi|
+|ICE_ubl__line_total_mismatch.xml                            |       |          |          |ce line net amount (BT-131).;[BR-CO-13]-Invoice total amount|
+|                                                            |       |          |          | without VAT (BT-109) = Σ Invoice line net amount (BT-131...|
+|/Users/ashutosh/einvoice-mcp-bench/corpus/broken/05.01a-I...|   Y   |    N     |  REJECT  |[BR-07]-An Invoice shall contain the Buyer name (BT-44).;[BR|
+|ICE_ubl__remove_buyer_name.xml                              |       |          |          |-CO-16]-Amount due for payment (BT-115) = Invoice total amou|
+|                                                            |       |          |          |nt with VAT (BT-112) -Paid amount (BT-113) +Rounding amou...|
+|/Users/ashutosh/einvoice-mcp-bench/corpus/broken/05.01a-I...|   Y   |    N     |  REJECT  |[BR-CO-16]-Amount due for payment (BT-115) = Invoice total a|
+|ICE_ubl__remove_buyer_reference.xml                         |       |          |          |mount with VAT (BT-112) -Paid amount (BT-113) +Rounding amou|
+|                                                            |       |          |          |nt (BT-114).;[UBL-CR-470]-A UBL invoice should not includ...|
+|/Users/ashutosh/einvoice-mcp-bench/corpus/broken/05.01a-I...|   Y   |    N     |  REJECT  |[BR-05]-An Invoice shall have an Invoice currency code (BT-5|
+|ICE_ubl__remove_currency_code.xml                           |       |          |          |).;[BR-CO-16]-Amount due for payment (BT-115) = Invoice tota|
+|                                                            |       |          |          |l amount with VAT (BT-112) -Paid amount (BT-113) +Roundin...|
+|/Users/ashutosh/einvoice-mcp-bench/corpus/broken/05.01a-I...|   N   |    Y     |  REJECT  |cvc-complex-type.2.4.a: Invalid content was found starting w|
+|ICE_ubl__remove_invoice_number.xml                          |       |          |          |ith element '{"urn:oasis:names:specification:ubl:schema:xsd:|
+|                                                            |       |          |          |CommonBasicComponents-2":IssueDate}'. One of '{"urn:oasis...|
+|/Users/ashutosh/einvoice-mcp-bench/corpus/broken/05.01a-I...|   N   |    Y     |  REJECT  |cvc-complex-type.2.4.a: Invalid content was found starting w|
+|ICE_ubl__remove_issue_date.xml                              |       |          |          |ith element '{"urn:oasis:names:specification:ubl:schema:xsd:|
+|                                                            |       |          |          |CommonBasicComponents-2":InvoiceTypeCode}'. One of '{"urn...|
+|/Users/ashutosh/einvoice-mcp-bench/corpus/broken/05.01a-I...|   Y   |    N     |  REJECT  |[BR-CO-16]-Amount due for payment (BT-115) = Invoice total a|
+|ICE_ubl__remove_payment_means.xml                           |       |          |          |mount with VAT (BT-112) -Paid amount (BT-113) +Rounding amou|
+|                                                            |       |          |          |nt (BT-114).;[UBL-CR-470]-A UBL invoice should not includ...|
+|/Users/ashutosh/einvoice-mcp-bench/corpus/broken/05.01a-I...|   Y   |    N     |  REJECT  |[BR-CO-16]-Amount due for payment (BT-115) = Invoice total a|
+|ICE_ubl__remove_seller_contact.xml                          |       |          |          |mount with VAT (BT-112) -Paid amount (BT-113) +Rounding amou|
+|                                                            |       |          |          |nt (BT-114).;[UBL-CR-470]-A UBL invoice should not includ...|
+|/Users/ashutosh/einvoice-mcp-bench/corpus/broken/05.01a-I...|   Y   |    N     |  REJECT  |[BR-06]-An Invoice shall contain the Seller name (BT-27).;[B|
+|ICE_ubl__remove_seller_name.xml                             |       |          |          |R-CO-16]-Amount due for payment (BT-115) = Invoice total amo|
+|                                                            |       |          |          |unt with VAT (BT-112) -Paid amount (BT-113) +Rounding amo...|
+|/Users/ashutosh/einvoice-mcp-bench/corpus/broken/05.01a-I...|   N   |    Y     |  REJECT  |IOException while reading resource /Users/ashutosh/einvoice-|
+|ICE_ubl__unclosed_tag.xml                                   |       |          |          |mcp-bench/corpus/broken/05.01a-INVOICE_ubl__unclosed_tag.xml|
+|                                                            |       |          |          |: SXXP0003   Error reported by XML parser: XML document s...|
+|/Users/ashutosh/einvoice-mcp-bench/corpus/broken/05.01a-I...|   Y   |    N     |  REJECT  |[BR-CO-15]-Invoice total amount with VAT (BT-112) = Invoice |
+|ICE_ubl__vat_total_mismatch.xml                             |       |          |          |total amount without VAT (BT-109) + Invoice total VAT amount|
+|                                                            |       |          |          | (BT-110).;[BR-CO-14]-Invoice total VAT amount (BT-110) =...|
+--------------------------------------------------------------------------------------------------------------------------------------------------------
+Acceptable:  10  Rejected:  180  Processing errors:  10
+
+
+##############################
+#     Validation failed!     #
+##############################
+Error on line 145 column 1 of 01.01a-INVOICE_ubl__unclosed_tag.xml:
+  SXXP0003   Error reported by XML parser: XML document structures must start and end within
+  the same entity.
+Error on line 134 column 1 of 01.02a-INVOICE_ubl__unclosed_tag.xml:
+  SXXP0003   Error reported by XML parser: XML document structures must start and end within
+  the same entity.
+Error on line 153 column 1 of 01.03a-INVOICE_ubl__unclosed_tag.xml:
+  SXXP0003   Error reported by XML parser: XML document structures must start and end within
+  the same entity.
+Error on line 115 column 1 of 01.04a-INVOICE_ubl__unclosed_tag.xml:
+  SXXP0003   Error reported by XML parser: XML document structures must start and end within
+  the same entity.
+Error on line 192 column 1 of 01.05a-INVOICE_ubl__unclosed_tag.xml:
+  SXXP0003   Error reported by XML parser: XML document structures must start and end within
+  the same entity.
+Error on line 391 column 1 of 04.01a-INVOICE_ubl__unclosed_tag.xml:
+  SXXP0003   Error reported by XML parser: XML document structures must start and end within
+  the same entity.
+Error on line 161 column 1 of 04.02a-INVOICE_ubl__unclosed_tag.xml:
+  SXXP0003   Error reported by XML parser: XML document structures must start and end within
+  the same entity.
+Error on line 1234 column 1 of 04.03a-INVOICE_ubl__unclosed_tag.xml:
+  SXXP0003   Error reported by XML parser: XML document structures must start and end within
+  the same entity.
+Error on line 266 column 1 of 04.04a-INVOICE_ubl__unclosed_tag.xml:
+  SXXP0003   Error reported by XML parser: XML document structures must start and end within
+  the same entity.
+Error on line 167 column 1 of 05.01a-INVOICE_ubl__unclosed_tag.xml:
+  SXXP0003   Error reported by XML parser: XML document structures must start and end within
+  the same entity.

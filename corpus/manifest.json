@@ -1,0 +1,2302 @@
+{
+  "created": "2026-12-04T05:03:06+00:00",
+  "reference": {
+    "validator": "validator-1.6.3-standalone.jar",
+    "configuration": "xrechnung-3.0.2-validator-configuration-2026-08-31"
+  },
+  "cases": [
+    {
+      "file": "valid/01.01a-INVOICE_ubl.xml",
+      "seed": "01.01a-INVOICE_ubl.xml",
+      "group": "valid",
+      "mutator": null,
+      "intended_rule": null,
+      "reference_valid": true,
+      "reference_rules": []
+    },
+    {
+      "file": "valid/01.02a-INVOICE_ubl.xml",
+      "seed": "01.02a-INVOICE_ubl.xml",
+      "group": "valid",
+      "mutator": null,
+      "intended_rule": null,
+      "reference_valid": true,
+      "reference_rules": []
+    },
+    {
+      "file": "valid/01.03a-INVOICE_ubl.xml",
+      "seed": "01.03a-INVOICE_ubl.xml",
+      "group": "valid",
+      "mutator": null,
+      "intended_rule": null,
+      "reference_valid": true,
+      "reference_rules": []
+    },
+    {
+      "file": "valid/01.04a-INVOICE_ubl.xml",
+      "seed": "01.04a-INVOICE_ubl.xml",
+      "group": "valid",
+      "mutator": null,
+      "intended_rule": null,
+      "reference_valid": true,
+      "reference_rules": []
+    },
+    {
+      "file": "valid/01.05a-INVOICE_ubl.xml",
+      "seed": "01.05a-INVOICE_ubl.xml",
+      "group": "valid",
+      "mutator": null,
+      "intended_rule": null,
+      "reference_valid": true,
+      "reference_rules": []
+    },
+    {
+      "file": "valid/04.01a-INVOICE_ubl.xml",
+      "seed": "04.01a-INVOICE_ubl.xml",
+      "group": "valid",
+      "mutator": null,
+      "intended_rule": null,
+      "reference_valid": true,
+      "reference_rules": []
+    },
+    {
+      "file": "valid/04.02a-INVOICE_ubl.xml",
+      "seed": "04.02a-INVOICE_ubl.xml",
+      "group": "valid",
+      "mutator": null,
+      "intended_rule": null,
+      "reference_valid": true,
+      "reference_rules": []
+    },
+    {
+      "file": "valid/04.03a-INVOICE_ubl.xml",
+      "seed": "04.03a-INVOICE_ubl.xml",
+      "group": "valid",
+      "mutator": null,
+      "intended_rule": null,
+      "reference_valid": true,
+      "reference_rules": []
+    },
+    {
+      "file": "valid/04.04a-INVOICE_ubl.xml",
+      "seed": "04.04a-INVOICE_ubl.xml",
+      "group": "valid",
+      "mutator": null,
+      "intended_rule": null,
+      "reference_valid": true,
+      "reference_rules": []
+    },
+    {
+      "file": "valid/05.01a-INVOICE_ubl.xml",
+      "seed": "05.01a-INVOICE_ubl.xml",
+      "group": "valid",
+      "mutator": null,
+      "intended_rule": null,
+      "reference_valid": true,
+      "reference_rules": []
+    },
+    {
+      "file": "broken/01.01a-INVOICE_ubl__remove_invoice_number.xml",
+      "seed": "01.01a-INVOICE_ubl.xml",
+      "group": "missing-field",
+      "mutator": "remove_invoice_number",
+      "intended_rule": "BR-02",
+      "reference_valid": false,
+      "reference_rules": [
+        "cvc-complex-type.2.4.a"
+      ]
+    },
+    {
+      "file": "broken/01.01a-INVOICE_ubl__remove_issue_date.xml",
+      "seed": "01.01a-INVOICE_ubl.xml",
+      "group": "missing-field",
+      "mutator": "remove_issue_date",
+      "intended_rule": "BR-03",
+      "reference_valid": false,
+      "reference_rules": [
+        "cvc-complex-type.2.4.a"
+      ]
+    },
+    {
+      "file": "broken/01.01a-INVOICE_ubl__remove_currency_code.xml",
+      "seed": "01.01a-INVOICE_ubl.xml",
+      "group": "missing-field",
+      "mutator": "remove_currency_code",
+      "intended_rule": "BR-05",
+      "reference_valid": false,
+      "reference_rules": [
+        "BR-05"
+      ]
+    },
+    {
+      "file": "broken/01.01a-INVOICE_ubl__remove_buyer_reference.xml",
+      "seed": "01.01a-INVOICE_ubl.xml",
+      "group": "missing-field",
+      "mutator": "remove_buyer_reference",
+      "intended_rule": "BR-DE-15",
+      "reference_valid": false,
+      "reference_rules": [
+        "BR-DE-15"
+      ]
+    },
+    {
+      "file": "broken/01.01a-INVOICE_ubl__remove_seller_name.xml",
+      "seed": "01.01a-INVOICE_ubl.xml",
+      "group": "missing-field",
+      "mutator": "remove_seller_name",
+      "intended_rule": "BR-06",
+      "reference_valid": false,
+      "reference_rules": [
+        "BR-06"
+      ]
+    },
+    {
+      "file": "broken/01.01a-INVOICE_ubl__remove_buyer_name.xml",
+      "seed": "01.01a-INVOICE_ubl.xml",
+      "group": "missing-field",
+      "mutator": "remove_buyer_name",
+      "intended_rule": "BR-07",
+      "reference_valid": false,
+      "reference_rules": [
+        "BR-07",
+        "PEPPOL-EN16931-R008"
+      ]
+    },
+    {
+      "file": "broken/01.01a-INVOICE_ubl__remove_seller_contact.xml",
+      "seed": "01.01a-INVOICE_ubl.xml",
+      "group": "missing-field",
+      "mutator": "remove_seller_contact",
+      "intended_rule": "BR-DE-2",
+      "reference_valid": false,
+      "reference_rules": [
+        "BR-DE-2"
+      ]
+    },
+    {
+      "file": "broken/01.01a-INVOICE_ubl__remove_payment_means.xml",
+      "seed": "01.01a-INVOICE_ubl.xml",
+      "group": "missing-field",
+      "mutator": "remove_payment_means",
+      "intended_rule": "BR-DE-1",
+      "reference_valid": false,
+      "reference_rules": [
+        "BR-DE-1"
+      ]
+    },
+    {
+      "file": "broken/01.01a-INVOICE_ubl__line_total_mismatch.xml",
+      "seed": "01.01a-INVOICE_ubl.xml",
+      "group": "arithmetic",
+      "mutator": "line_total_mismatch",
+      "intended_rule": "BR-CO-10",
+      "reference_valid": false,
+      "reference_rules": [
+        "BR-CO-10",
+        "BR-CO-13"
+      ]
+    },
+    {
+      "file": "broken/01.01a-INVOICE_ubl__line_amount_mismatch.xml",
+      "seed": "01.01a-INVOICE_ubl.xml",
+      "group": "arithmetic",
+      "mutator": "line_amount_mismatch",
+      "intended_rule": "BR-CO-10",
+      "reference_valid": false,
+      "reference_rules": [
+        "BR-CO-10"
+      ]
+    },
+    {
+      "file": "broken/01.01a-INVOICE_ubl__vat_total_mismatch.xml",
+      "seed": "01.01a-INVOICE_ubl.xml",
+      "group": "arithmetic",
+      "mutator": "vat_total_mismatch",
+      "intended_rule": "BR-CO-14",
+      "reference_valid": false,
+      "reference_rules": [
+        "BR-CO-14",
+        "BR-CO-15"
+      ]
+    },
+    {
+      "file": "broken/01.01a-INVOICE_ubl__gross_mismatch.xml",
+      "seed": "01.01a-INVOICE_ubl.xml",
+      "group": "arithmetic",
+      "mutator": "gross_mismatch",
+      "intended_rule": "BR-CO-15",
+      "reference_valid": false,
+      "reference_rules": [
+        "BR-CO-15",
+        "BR-CO-16"
+      ]
+    },
+    {
+      "file": "broken/01.01a-INVOICE_ubl__invalid_currency.xml",
+      "seed": "01.01a-INVOICE_ubl.xml",
+      "group": "code-list",
+      "mutator": "invalid_currency",
+      "intended_rule": "BR-CL-04",
+      "reference_valid": false,
+      "reference_rules": [
+        "BR-CL-04",
+        "BR-CO-15"
+      ]
+    },
+    {
+      "file": "broken/01.01a-INVOICE_ubl__invalid_invoice_type.xml",
+      "seed": "01.01a-INVOICE_ubl.xml",
+      "group": "code-list",
+      "mutator": "invalid_invoice_type",
+      "intended_rule": "BR-CL-01",
+      "reference_valid": false,
+      "reference_rules": [
+        "BR-CL-01"
+      ]
+    },
+    {
+      "file": "broken/01.01a-INVOICE_ubl__invalid_country.xml",
+      "seed": "01.01a-INVOICE_ubl.xml",
+      "group": "code-list",
+      "mutator": "invalid_country",
+      "intended_rule": "BR-CL-14",
+      "reference_valid": false,
+      "reference_rules": [
+        "BR-CL-14"
+      ]
+    },
+    {
+      "file": "broken/01.01a-INVOICE_ubl__invalid_vat_category.xml",
+      "seed": "01.01a-INVOICE_ubl.xml",
+      "group": "code-list",
+      "mutator": "invalid_vat_category",
+      "intended_rule": "BR-CL-18",
+      "reference_valid": false,
+      "reference_rules": [
+        "BR-CL-18",
+        "BR-S-08"
+      ]
+    },
+    {
+      "file": "broken/01.01a-INVOICE_ubl__invalid_date_format.xml",
+      "seed": "01.01a-INVOICE_ubl.xml",
+      "group": "structure",
+      "mutator": "invalid_date_format",
+      "intended_rule": "XSD",
+      "reference_valid": false,
+      "reference_rules": [
+        "cvc-complex-type.2.2",
+        "cvc-datatype-valid.1.2.1"
+      ]
+    },
+    {
+      "file": "broken/01.01a-INVOICE_ubl__unclosed_tag.xml",
+      "seed": "01.01a-INVOICE_ubl.xml",
+      "group": "structure",
+      "mutator": "unclosed_tag",
+      "intended_rule": "WELLFORMEDNESS",
+      "reference_valid": false,
+      "reference_rules": [
+        "generic-error"
+      ]
+    },
+    {
+      "file": "broken/01.02a-INVOICE_ubl__remove_invoice_number.xml",
+      "seed": "01.02a-INVOICE_ubl.xml",
+      "group": "missing-field",
+      "mutator": "remove_invoice_number",
+      "intended_rule": "BR-02",
+      "reference_valid": false,
+      "reference_rules": [
+        "cvc-complex-type.2.4.a"
+      ]
+    },
+    {
+      "file": "broken/01.02a-INVOICE_ubl__remove_issue_date.xml",
+      "seed": "01.02a-INVOICE_ubl.xml",
+      "group": "missing-field",
+      "mutator": "remove_issue_date",
+      "intended_rule": "BR-03",
+      "reference_valid": false,
+      "reference_rules": [
+        "cvc-complex-type.2.4.a"
+      ]
+    },
+    {
+      "file": "broken/01.02a-INVOICE_ubl__remove_currency_code.xml",
+      "seed": "01.02a-INVOICE_ubl.xml",
+      "group": "missing-field",
+      "mutator": "remove_currency_code",
+      "intended_rule": "BR-05",
+      "reference_valid": false,
+      "reference_rules": [
+        "BR-05"
+      ]
+    },
+    {
+      "file": "broken/01.02a-INVOICE_ubl__remove_buyer_reference.xml",
+      "seed": "01.02a-INVOICE_ubl.xml",
+      "group": "missing-field",
+      "mutator": "remove_buyer_reference",
+      "intended_rule": "BR-DE-15",
+      "reference_valid": false,
+      "reference_rules": [
+        "BR-DE-15"
+      ]
+    },
+    {
+      "file": "broken/01.02a-INVOICE_ubl__remove_seller_name.xml",
+      "seed": "01.02a-INVOICE_ubl.xml",
+      "group": "missing-field",
+      "mutator": "remove_seller_name",
+      "intended_rule": "BR-06",
+      "reference_valid": false,
+      "reference_rules": [
+        "BR-06",
+        "UBL-SR-19",
+        "UBL-SR-20",
+        "UBL-SR-21"
+      ]
+    },
+    {
+      "file": "broken/01.02a-INVOICE_ubl__remove_buyer_name.xml",
+      "seed": "01.02a-INVOICE_ubl.xml",
+      "group": "missing-field",
+      "mutator": "remove_buyer_name",
+      "intended_rule": "BR-07",
+      "reference_valid": false,
+      "reference_rules": [
+        "BR-07",
+        "PEPPOL-EN16931-R008"
+      ]
+    },
+    {
+      "file": "broken/01.02a-INVOICE_ubl__remove_seller_contact.xml",
+      "seed": "01.02a-INVOICE_ubl.xml",
+      "group": "missing-field",
+      "mutator": "remove_seller_contact",
+      "intended_rule": "BR-DE-2",
+      "reference_valid": false,
+      "reference_rules": [
+        "BR-DE-2"
+      ]
+    },
+    {
+      "file": "broken/01.02a-INVOICE_ubl__remove_payment_means.xml",
+      "seed": "01.02a-INVOICE_ubl.xml",
+      "group": "missing-field",
+      "mutator": "remove_payment_means",
+      "intended_rule": "BR-DE-1",
+      "reference_valid": false,
+      "reference_rules": [
+        "BR-DE-1"
+      ]
+    },
+    {
+      "file": "broken/01.02a-INVOICE_ubl__line_total_mismatch.xml",
+      "seed": "01.02a-INVOICE_ubl.xml",
+      "group": "arithmetic",
+      "mutator": "line_total_mismatch",
+      "intended_rule": "BR-CO-10",
+      "reference_valid": false,
+      "reference_rules": [
+        "BR-CO-10",
+        "BR-CO-13"
+      ]
+    },
+    {
+      "file": "broken/01.02a-INVOICE_ubl__line_amount_mismatch.xml",
+      "seed": "01.02a-INVOICE_ubl.xml",
+      "group": "arithmetic",
+      "mutator": "line_amount_mismatch",
+      "intended_rule": "BR-CO-10",
+      "reference_valid": false,
+      "reference_rules": [
+        "BR-CO-10",
+        "BR-S-08"
+      ]
+    },
+    {
+      "file": "broken/01.02a-INVOICE_ubl__vat_total_mismatch.xml",
+      "seed": "01.02a-INVOICE_ubl.xml",
+      "group": "arithmetic",
+      "mutator": "vat_total_mismatch",
+      "intended_rule": "BR-CO-14",
+      "reference_valid": false,
+      "reference_rules": [
+        "BR-CO-14",
+        "BR-CO-15"
+      ]
+    },
+    {
+      "file": "broken/01.02a-INVOICE_ubl__gross_mismatch.xml",
+      "seed": "01.02a-INVOICE_ubl.xml",
+      "group": "arithmetic",
+      "mutator": "gross_mismatch",
+      "intended_rule": "BR-CO-15",
+      "reference_valid": false,
+      "reference_rules": [
+        "BR-CO-15",
+        "BR-CO-16"
+      ]
+    },
+    {
+      "file": "broken/01.02a-INVOICE_ubl__invalid_currency.xml",
+      "seed": "01.02a-INVOICE_ubl.xml",
+      "group": "code-list",
+      "mutator": "invalid_currency",
+      "intended_rule": "BR-CL-04",
+      "reference_valid": false,
+      "reference_rules": [
+        "BR-CL-04",
+        "BR-CO-15"
+      ]
+    },
+    {
+      "file": "broken/01.02a-INVOICE_ubl__invalid_invoice_type.xml",
+      "seed": "01.02a-INVOICE_ubl.xml",
+      "group": "code-list",
+      "mutator": "invalid_invoice_type",
+      "intended_rule": "BR-CL-01",
+      "reference_valid": false,
+      "reference_rules": [
+        "BR-CL-01"
+      ]
+    },
+    {
+      "file": "broken/01.02a-INVOICE_ubl__invalid_country.xml",
+      "seed": "01.02a-INVOICE_ubl.xml",
+      "group": "code-list",
+      "mutator": "invalid_country",
+      "intended_rule": "BR-CL-14",
+      "reference_valid": false,
+      "reference_rules": [
+        "BR-CL-14"
+      ]
+    },
+    {
+      "file": "broken/01.02a-INVOICE_ubl__invalid_vat_category.xml",
+      "seed": "01.02a-INVOICE_ubl.xml",
+      "group": "code-list",
+      "mutator": "invalid_vat_category",
+      "intended_rule": "BR-CL-18",
+      "reference_valid": false,
+      "reference_rules": [
+        "BR-CL-18",
+        "BR-S-01",
+        "BR-S-08"
+      ]
+    },
+    {
+      "file": "broken/01.02a-INVOICE_ubl__invalid_date_format.xml",
+      "seed": "01.02a-INVOICE_ubl.xml",
+      "group": "structure",
+      "mutator": "invalid_date_format",
+      "intended_rule": "XSD",
+      "reference_valid": false,
+      "reference_rules": [
+        "cvc-complex-type.2.2",
+        "cvc-datatype-valid.1.2.1"
+      ]
+    },
+    {
+      "file": "broken/01.02a-INVOICE_ubl__unclosed_tag.xml",
+      "seed": "01.02a-INVOICE_ubl.xml",
+      "group": "structure",
+      "mutator": "unclosed_tag",
+      "intended_rule": "WELLFORMEDNESS",
+      "reference_valid": false,
+      "reference_rules": [
+        "generic-error"
+      ]
+    },
+    {
+      "file": "broken/01.03a-INVOICE_ubl__remove_invoice_number.xml",
+      "seed": "01.03a-INVOICE_ubl.xml",
+      "group": "missing-field",
+      "mutator": "remove_invoice_number",
+      "intended_rule": "BR-02",
+      "reference_valid": false,
+      "reference_rules": [
+        "cvc-complex-type.2.4.a"
+      ]
+    },
+    {
+      "file": "broken/01.03a-INVOICE_ubl__remove_issue_date.xml",
+      "seed": "01.03a-INVOICE_ubl.xml",
+      "group": "missing-field",
+      "mutator": "remove_issue_date",
+      "intended_rule": "BR-03",
+      "reference_valid": false,
+      "reference_rules": [
+        "cvc-complex-type.2.4.a"
+      ]
+    },
+    {
+      "file": "broken/01.03a-INVOICE_ubl__remove_currency_code.xml",
+      "seed": "01.03a-INVOICE_ubl.xml",
+      "group": "missing-field",
+      "mutator": "remove_currency_code",
+      "intended_rule": "BR-05",
+      "reference_valid": false,
+      "reference_rules": [
+        "BR-05"
+      ]
+    },
+    {
+      "file": "broken/01.03a-INVOICE_ubl__remove_buyer_reference.xml",
+      "seed": "01.03a-INVOICE_ubl.xml",
+      "group": "missing-field",
+      "mutator": "remove_buyer_reference",
+      "intended_rule": "BR-DE-15",
+      "reference_valid": false,
+      "reference_rules": [
+        "BR-DE-15"
+      ]
+    },
+    {
+      "file": "broken/01.03a-INVOICE_ubl__remove_seller_name.xml",
+      "seed": "01.03a-INVOICE_ubl.xml",
+      "group": "missing-field",
+      "mutator": "remove_seller_name",
+      "intended_rule": "BR-06",
+      "reference_valid": false,
+      "reference_rules": [
+        "BR-06"
+      ]
+    },
+    {
+      "file": "broken/01.03a-INVOICE_ubl__remove_buyer_name.xml",
+      "seed": "01.03a-INVOICE_ubl.xml",
+      "group": "missing-field",
+      "mutator": "remove_buyer_name",
+      "intended_rule": "BR-07",
+      "reference_valid": false,
+      "reference_rules": [
+        "BR-07",
+        "PEPPOL-EN16931-R008"
+      ]
+    },
+    {
+      "file": "broken/01.03a-INVOICE_ubl__remove_seller_contact.xml",
+      "seed": "01.03a-INVOICE_ubl.xml",
+      "group": "missing-field",
+      "mutator": "remove_seller_contact",
+      "intended_rule": "BR-DE-2",
+      "reference_valid": false,
+      "reference_rules": [
+        "BR-DE-2"
+      ]
+    },
+    {
+      "file": "broken/01.03a-INVOICE_ubl__remove_payment_means.xml",
+      "seed": "01.03a-INVOICE_ubl.xml",
+      "group": "missing-field",
+      "mutator": "remove_payment_means",
+      "intended_rule": "BR-DE-1",
+      "reference_valid": false,
+      "reference_rules": [
+        "BR-DE-1"
+      ]
+    },
+    {
+      "file": "broken/01.03a-INVOICE_ubl__line_total_mismatch.xml",
+      "seed": "01.03a-INVOICE_ubl.xml",
+      "group": "arithmetic",
+      "mutator": "line_total_mismatch",
+      "intended_rule": "BR-CO-10",
+      "reference_valid": false,
+      "reference_rules": [
+        "BR-CO-10",
+        "BR-CO-13"
+      ]
+    },
+    {
+      "file": "broken/01.03a-INVOICE_ubl__line_amount_mismatch.xml",
+      "seed": "01.03a-INVOICE_ubl.xml",
+      "group": "arithmetic",
+      "mutator": "line_amount_mismatch",
+      "intended_rule": "BR-CO-10",
+      "reference_valid": false,
+      "reference_rules": [
+        "BR-CO-10"
+      ]
+    },
+    {
+      "file": "broken/01.03a-INVOICE_ubl__vat_total_mismatch.xml",
+      "seed": "01.03a-INVOICE_ubl.xml",
+      "group": "arithmetic",
+      "mutator": "vat_total_mismatch",
+      "intended_rule": "BR-CO-14",
+      "reference_valid": false,
+      "reference_rules": [
+        "BR-CO-14",
+        "BR-CO-15"
+      ]
+    },
+    {
+      "file": "broken/01.03a-INVOICE_ubl__gross_mismatch.xml",
+      "seed": "01.03a-INVOICE_ubl.xml",
+      "group": "arithmetic",
+      "mutator": "gross_mismatch",
+      "intended_rule": "BR-CO-15",
+      "reference_valid": false,
+      "reference_rules": [
+        "BR-CO-15",
+        "BR-CO-16"
+      ]
+    },
+    {
+      "file": "broken/01.03a-INVOICE_ubl__invalid_currency.xml",
+      "seed": "01.03a-INVOICE_ubl.xml",
+      "group": "code-list",
+      "mutator": "invalid_currency",
+      "intended_rule": "BR-CL-04",
+      "reference_valid": false,
+      "reference_rules": [
+        "BR-CL-04",
+        "BR-CO-15"
+      ]
+    },
+    {
+      "file": "broken/01.03a-INVOICE_ubl__invalid_invoice_type.xml",
+      "seed": "01.03a-INVOICE_ubl.xml",
+      "group": "code-list",
+      "mutator": "invalid_invoice_type",
+      "intended_rule": "BR-CL-01",
+      "reference_valid": false,
+      "reference_rules": [
+        "BR-CL-01"
+      ]
+    },
+    {
+      "file": "broken/01.03a-INVOICE_ubl__invalid_country.xml",
+      "seed": "01.03a-INVOICE_ubl.xml",
+      "group": "code-list",
+      "mutator": "invalid_country",
+      "intended_rule": "BR-CL-14",
+      "reference_valid": false,
+      "reference_rules": [
+        "BR-CL-14"
+      ]
+    },
+    {
+      "file": "broken/01.03a-INVOICE_ubl__invalid_vat_category.xml",
+      "seed": "01.03a-INVOICE_ubl.xml",
+      "group": "code-list",
+      "mutator": "invalid_vat_category",
+      "intended_rule": "BR-CL-18",
+      "reference_valid": false,
+      "reference_rules": [
+        "BR-CL-18",
+        "BR-S-08"
+      ]
+    },
+    {
+      "file": "broken/01.03a-INVOICE_ubl__invalid_date_format.xml",
+      "seed": "01.03a-INVOICE_ubl.xml",
+      "group": "structure",
+      "mutator": "invalid_date_format",
+      "intended_rule": "XSD",
+      "reference_valid": false,
+      "reference_rules": [
+        "cvc-complex-type.2.2",
+        "cvc-datatype-valid.1.2.1"
+      ]
+    },
+    {
+      "file": "broken/01.03a-INVOICE_ubl__unclosed_tag.xml",
+      "seed": "01.03a-INVOICE_ubl.xml",
+      "group": "structure",
+      "mutator": "unclosed_tag",
+      "intended_rule": "WELLFORMEDNESS",
+      "reference_valid": false,
+      "reference_rules": [
+        "generic-error"
+      ]
+    },
+    {
+      "file": "broken/01.04a-INVOICE_ubl__remove_invoice_number.xml",
+      "seed": "01.04a-INVOICE_ubl.xml",
+      "group": "missing-field",
+      "mutator": "remove_invoice_number",
+      "intended_rule": "BR-02",
+      "reference_valid": false,
+      "reference_rules": [
+        "cvc-complex-type.2.4.a"
+      ]
+    },
+    {
+      "file": "broken/01.04a-INVOICE_ubl__remove_issue_date.xml",
+      "seed": "01.04a-INVOICE_ubl.xml",
+      "group": "missing-field",
+      "mutator": "remove_issue_date",
+      "intended_rule": "BR-03",
+      "reference_valid": false,
+      "reference_rules": [
+        "cvc-complex-type.2.4.a"
+      ]
+    },
+    {
+      "file": "broken/01.04a-INVOICE_ubl__remove_currency_code.xml",
+      "seed": "01.04a-INVOICE_ubl.xml",
+      "group": "missing-field",
+      "mutator": "remove_currency_code",
+      "intended_rule": "BR-05",
+      "reference_valid": false,
+      "reference_rules": [
+        "BR-05"
+      ]
+    },
+    {
+      "file": "broken/01.04a-INVOICE_ubl__remove_buyer_reference.xml",
+      "seed": "01.04a-INVOICE_ubl.xml",
+      "group": "missing-field",
+      "mutator": "remove_buyer_reference",
+      "intended_rule": "BR-DE-15",
+      "reference_valid": false,
+      "reference_rules": [
+        "BR-DE-15"
+      ]
+    },
+    {
+      "file": "broken/01.04a-INVOICE_ubl__remove_seller_name.xml",
+      "seed": "01.04a-INVOICE_ubl.xml",
+      "group": "missing-field",
+      "mutator": "remove_seller_name",
+      "intended_rule": "BR-06",
+      "reference_valid": false,
+      "reference_rules": [
+        "BR-06"
+      ]
+    },
+    {
+      "file": "broken/01.04a-INVOICE_ubl__remove_buyer_name.xml",
+      "seed": "01.04a-INVOICE_ubl.xml",
+      "group": "missing-field",
+      "mutator": "remove_buyer_name",
+      "intended_rule": "BR-07",
+      "reference_valid": false,
+      "reference_rules": [
+        "BR-07",
+        "PEPPOL-EN16931-R008"
+      ]
+    },
+    {
+      "file": "broken/01.04a-INVOICE_ubl__remove_seller_contact.xml",
+      "seed": "01.04a-INVOICE_ubl.xml",
+      "group": "missing-field",
+      "mutator": "remove_seller_contact",
+      "intended_rule": "BR-DE-2",
+      "reference_valid": false,
+      "reference_rules": [
+        "BR-DE-2"
+      ]
+    },
+    {
+      "file": "broken/01.04a-INVOICE_ubl__remove_payment_means.xml",
+      "seed": "01.04a-INVOICE_ubl.xml",
+      "group": "missing-field",
+      "mutator": "remove_payment_means",
+      "intended_rule": "BR-DE-1",
+      "reference_valid": false,
+      "reference_rules": [
+        "BR-DE-1"
+      ]
+    },
+    {
+      "file": "broken/01.04a-INVOICE_ubl__line_total_mismatch.xml",
+      "seed": "01.04a-INVOICE_ubl.xml",
+      "group": "arithmetic",
+      "mutator": "line_total_mismatch",
+      "intended_rule": "BR-CO-10",
+      "reference_valid": false,
+      "reference_rules": [
+        "BR-CO-10",
+        "BR-CO-13"
+      ]
+    },
+    {
+      "file": "broken/01.04a-INVOICE_ubl__line_amount_mismatch.xml",
+      "seed": "01.04a-INVOICE_ubl.xml",
+      "group": "arithmetic",
+      "mutator": "line_amount_mismatch",
+      "intended_rule": "BR-CO-10",
+      "reference_valid": false,
+      "reference_rules": [
+        "BR-CO-10",
+        "BR-O-08"
+      ]
+    },
+    {
+      "file": "broken/01.04a-INVOICE_ubl__vat_total_mismatch.xml",
+      "seed": "01.04a-INVOICE_ubl.xml",
+      "group": "arithmetic",
+      "mutator": "vat_total_mismatch",
+      "intended_rule": "BR-CO-14",
+      "reference_valid": false,
+      "reference_rules": [
+        "BR-CO-14",
+        "BR-CO-15"
+      ]
+    },
+    {
+      "file": "broken/01.04a-INVOICE_ubl__gross_mismatch.xml",
+      "seed": "01.04a-INVOICE_ubl.xml",
+      "group": "arithmetic",
+      "mutator": "gross_mismatch",
+      "intended_rule": "BR-CO-15",
+      "reference_valid": false,
+      "reference_rules": [
+        "BR-CO-15",
+        "BR-CO-16"
+      ]
+    },
+    {
+      "file": "broken/01.04a-INVOICE_ubl__invalid_currency.xml",
+      "seed": "01.04a-INVOICE_ubl.xml",
+      "group": "code-list",
+      "mutator": "invalid_currency",
+      "intended_rule": "BR-CL-04",
+      "reference_valid": false,
+      "reference_rules": [
+        "BR-CL-04",
+        "BR-CO-15"
+      ]
+    },
+    {
+      "file": "broken/01.04a-INVOICE_ubl__invalid_invoice_type.xml",
+      "seed": "01.04a-INVOICE_ubl.xml",
+      "group": "code-list",
+      "mutator": "invalid_invoice_type",
+      "intended_rule": "BR-CL-01",
+      "reference_valid": false,
+      "reference_rules": [
+        "BR-CL-01"
+      ]
+    },
+    {
+      "file": "broken/01.04a-INVOICE_ubl__invalid_country.xml",
+      "seed": "01.04a-INVOICE_ubl.xml",
+      "group": "code-list",
+      "mutator": "invalid_country",
+      "intended_rule": "BR-CL-14",
+      "reference_valid": false,
+      "reference_rules": [
+        "BR-CL-14"
+      ]
+    },
+    {
+      "file": "broken/01.04a-INVOICE_ubl__invalid_vat_category.xml",
+      "seed": "01.04a-INVOICE_ubl.xml",
+      "group": "code-list",
+      "mutator": "invalid_vat_category",
+      "intended_rule": "BR-CL-18",
+      "reference_valid": false,
+      "reference_rules": [
+        "BR-CL-18",
+        "BR-O-08",
+        "BR-O-12"
+      ]
+    },
+    {
+      "file": "broken/01.04a-INVOICE_ubl__invalid_date_format.xml",
+      "seed": "01.04a-INVOICE_ubl.xml",
+      "group": "structure",
+      "mutator": "invalid_date_format",
+      "intended_rule": "XSD",
+      "reference_valid": false,
+      "reference_rules": [
+        "cvc-complex-type.2.2",
+        "cvc-datatype-valid.1.2.1"
+      ]
+    },
+    {
+      "file": "broken/01.04a-INVOICE_ubl__unclosed_tag.xml",
+      "seed": "01.04a-INVOICE_ubl.xml",
+      "group": "structure",
+      "mutator": "unclosed_tag",
+      "intended_rule": "WELLFORMEDNESS",
+      "reference_valid": false,
+      "reference_rules": [
+        "generic-error"
+      ]
+    },
+    {
+      "file": "broken/01.05a-INVOICE_ubl__remove_invoice_number.xml",
+      "seed": "01.05a-INVOICE_ubl.xml",
+      "group": "missing-field",
+      "mutator": "remove_invoice_number",
+      "intended_rule": "BR-02",
+      "reference_valid": false,
+      "reference_rules": [
+        "cvc-complex-type.2.4.a"
+      ]
+    },
+    {
+      "file": "broken/01.05a-INVOICE_ubl__remove_issue_date.xml",
+      "seed": "01.05a-INVOICE_ubl.xml",
+      "group": "missing-field",
+      "mutator": "remove_issue_date",
+      "intended_rule": "BR-03",
+      "reference_valid": false,
+      "reference_rules": [
+        "cvc-complex-type.2.4.a"
+      ]
+    },
+    {
+      "file": "broken/01.05a-INVOICE_ubl__remove_currency_code.xml",
+      "seed": "01.05a-INVOICE_ubl.xml",
+      "group": "missing-field",
+      "mutator": "remove_currency_code",
+      "intended_rule": "BR-05",
+      "reference_valid": false,
+      "reference_rules": [
+        "BR-05"
+      ]
+    },
+    {
+      "file": "broken/01.05a-INVOICE_ubl__remove_buyer_reference.xml",
+      "seed": "01.05a-INVOICE_ubl.xml",
+      "group": "missing-field",
+      "mutator": "remove_buyer_reference",
+      "intended_rule": "BR-DE-15",
+      "reference_valid": false,
+      "reference_rules": [
+        "BR-DE-15"
+      ]
+    },
+    {
+      "file": "broken/01.05a-INVOICE_ubl__remove_seller_name.xml",
+      "seed": "01.05a-INVOICE_ubl.xml",
+      "group": "missing-field",
+      "mutator": "remove_seller_name",
+      "intended_rule": "BR-06",
+      "reference_valid": false,
+      "reference_rules": [
+        "BR-06"
+      ]
+    },
+    {
+      "file": "broken/01.05a-INVOICE_ubl__remove_buyer_name.xml",
+      "seed": "01.05a-INVOICE_ubl.xml",
+      "group": "missing-field",
+      "mutator": "remove_buyer_name",
+      "intended_rule": "BR-07",
+      "reference_valid": false,
+      "reference_rules": [
+        "BR-07",
+        "PEPPOL-EN16931-R008"
+      ]
+    },
+    {
+      "file": "broken/01.05a-INVOICE_ubl__remove_seller_contact.xml",
+      "seed": "01.05a-INVOICE_ubl.xml",
+      "group": "missing-field",
+      "mutator": "remove_seller_contact",
+      "intended_rule": "BR-DE-2",
+      "reference_valid": false,
+      "reference_rules": [
+        "BR-DE-2"
+      ]
+    },
+    {
+      "file": "broken/01.05a-INVOICE_ubl__line_total_mismatch.xml",
+      "seed": "01.05a-INVOICE_ubl.xml",
+      "group": "arithmetic",
+      "mutator": "line_total_mismatch",
+      "intended_rule": "BR-CO-10",
+      "reference_valid": false,
+      "reference_rules": [
+        "BR-CO-10",
+        "BR-CO-13"
+      ]
+    },
+    {
+      "file": "broken/01.05a-INVOICE_ubl__line_amount_mismatch.xml",
+      "seed": "01.05a-INVOICE_ubl.xml",
+      "group": "arithmetic",
+      "mutator": "line_amount_mismatch",
+      "intended_rule": "BR-CO-10",
+      "reference_valid": false,
+      "reference_rules": [
+        "BR-CO-10",
+        "BR-S-08"
+      ]
+    },
+    {
+      "file": "broken/01.05a-INVOICE_ubl__vat_total_mismatch.xml",
+      "seed": "01.05a-INVOICE_ubl.xml",
+      "group": "arithmetic",
+      "mutator": "vat_total_mismatch",
+      "intended_rule": "BR-CO-14",
+      "reference_valid": false,
+      "reference_rules": [
+        "BR-CO-14",
+        "BR-CO-15"
+      ]
+    },
+    {
+      "file": "broken/01.05a-INVOICE_ubl__gross_mismatch.xml",
+      "seed": "01.05a-INVOICE_ubl.xml",
+      "group": "arithmetic",
+      "mutator": "gross_mismatch",
+      "intended_rule": "BR-CO-15",
+      "reference_valid": false,
+      "reference_rules": [
+        "BR-CO-15",
+        "BR-CO-16"
+      ]
+    },
+    {
+      "file": "broken/01.05a-INVOICE_ubl__invalid_currency.xml",
+      "seed": "01.05a-INVOICE_ubl.xml",
+      "group": "code-list",
+      "mutator": "invalid_currency",
+      "intended_rule": "BR-CL-04",
+      "reference_valid": false,
+      "reference_rules": [
+        "BR-CL-04",
+        "BR-CO-15"
+      ]
+    },
+    {
+      "file": "broken/01.05a-INVOICE_ubl__invalid_invoice_type.xml",
+      "seed": "01.05a-INVOICE_ubl.xml",
+      "group": "code-list",
+      "mutator": "invalid_invoice_type",
+      "intended_rule": "BR-CL-01",
+      "reference_valid": false,
+      "reference_rules": [
+        "BR-CL-01"
+      ]
+    },
+    {
+      "file": "broken/01.05a-INVOICE_ubl__invalid_country.xml",
+      "seed": "01.05a-INVOICE_ubl.xml",
+      "group": "code-list",
+      "mutator": "invalid_country",
+      "intended_rule": "BR-CL-14",
+      "reference_valid": false,
+      "reference_rules": [
+        "BR-CL-14"
+      ]
+    },
+    {
+      "file": "broken/01.05a-INVOICE_ubl__invalid_vat_category.xml",
+      "seed": "01.05a-INVOICE_ubl.xml",
+      "group": "code-list",
+      "mutator": "invalid_vat_category",
+      "intended_rule": "BR-CL-18",
+      "reference_valid": false,
+      "reference_rules": [
+        "BR-CL-18",
+        "BR-S-08"
+      ]
+    },
+    {
+      "file": "broken/01.05a-INVOICE_ubl__invalid_date_format.xml",
+      "seed": "01.05a-INVOICE_ubl.xml",
+      "group": "structure",
+      "mutator": "invalid_date_format",
+      "intended_rule": "XSD",
+      "reference_valid": false,
+      "reference_rules": [
+        "cvc-complex-type.2.2",
+        "cvc-datatype-valid.1.2.1"
+      ]
+    },
+    {
+      "file": "broken/01.05a-INVOICE_ubl__unclosed_tag.xml",
+      "seed": "01.05a-INVOICE_ubl.xml",
+      "group": "structure",
+      "mutator": "unclosed_tag",
+      "intended_rule": "WELLFORMEDNESS",
+      "reference_valid": false,
+      "reference_rules": [
+        "generic-error"
+      ]
+    },
+    {
+      "file": "broken/04.01a-INVOICE_ubl__remove_invoice_number.xml",
+      "seed": "04.01a-INVOICE_ubl.xml",
+      "group": "missing-field",
+      "mutator": "remove_invoice_number",
+      "intended_rule": "BR-02",
+      "reference_valid": false,
+      "reference_rules": [
+        "cvc-complex-type.2.4.a"
+      ]
+    },
+    {
+      "file": "broken/04.01a-INVOICE_ubl__remove_issue_date.xml",
+      "seed": "04.01a-INVOICE_ubl.xml",
+      "group": "missing-field",
+      "mutator": "remove_issue_date",
+      "intended_rule": "BR-03",
+      "reference_valid": false,
+      "reference_rules": [
+        "cvc-complex-type.2.4.a"
+      ]
+    },
+    {
+      "file": "broken/04.01a-INVOICE_ubl__remove_currency_code.xml",
+      "seed": "04.01a-INVOICE_ubl.xml",
+      "group": "missing-field",
+      "mutator": "remove_currency_code",
+      "intended_rule": "BR-05",
+      "reference_valid": false,
+      "reference_rules": [
+        "BR-05"
+      ]
+    },
+    {
+      "file": "broken/04.01a-INVOICE_ubl__remove_buyer_reference.xml",
+      "seed": "04.01a-INVOICE_ubl.xml",
+      "group": "missing-field",
+      "mutator": "remove_buyer_reference",
+      "intended_rule": "BR-DE-15",
+      "reference_valid": false,
+      "reference_rules": [
+        "BR-DE-15"
+      ]
+    },
+    {
+      "file": "broken/04.01a-INVOICE_ubl__remove_seller_name.xml",
+      "seed": "04.01a-INVOICE_ubl.xml",
+      "group": "missing-field",
+      "mutator": "remove_seller_name",
+      "intended_rule": "BR-06",
+      "reference_valid": false,
+      "reference_rules": [
+        "BR-06"
+      ]
+    },
+    {
+      "file": "broken/04.01a-INVOICE_ubl__remove_buyer_name.xml",
+      "seed": "04.01a-INVOICE_ubl.xml",
+      "group": "missing-field",
+      "mutator": "remove_buyer_name",
+      "intended_rule": "BR-07",
+      "reference_valid": false,
+      "reference_rules": [
+        "BR-07",
+        "PEPPOL-EN16931-R008"
+      ]
+    },
+    {
+      "file": "broken/04.01a-INVOICE_ubl__remove_seller_contact.xml",
+      "seed": "04.01a-INVOICE_ubl.xml",
+      "group": "missing-field",
+      "mutator": "remove_seller_contact",
+      "intended_rule": "BR-DE-2",
+      "reference_valid": false,
+      "reference_rules": [
+        "BR-DE-2"
+      ]
+    },
+    {
+      "file": "broken/04.01a-INVOICE_ubl__remove_payment_means.xml",
+      "seed": "04.01a-INVOICE_ubl.xml",
+      "group": "missing-field",
+      "mutator": "remove_payment_means",
+      "intended_rule": "BR-DE-1",
+      "reference_valid": false,
+      "reference_rules": [
+        "BR-DE-1"
+      ]
+    },
+    {
+      "file": "broken/04.01a-INVOICE_ubl__line_total_mismatch.xml",
+      "seed": "04.01a-INVOICE_ubl.xml",
+      "group": "arithmetic",
+      "mutator": "line_total_mismatch",
+      "intended_rule": "BR-CO-10",
+      "reference_valid": false,
+      "reference_rules": [
+        "BR-CO-10",
+        "BR-CO-13"
+      ]
+    },
+    {
+      "file": "broken/04.01a-INVOICE_ubl__line_amount_mismatch.xml",
+      "seed": "04.01a-INVOICE_ubl.xml",
+      "group": "arithmetic",
+      "mutator": "line_amount_mismatch",
+      "intended_rule": "BR-CO-10",
+      "reference_valid": false,
+      "reference_rules": [
+        "BR-CO-10"
+      ]
+    },
+    {
+      "file": "broken/04.01a-INVOICE_ubl__vat_total_mismatch.xml",
+      "seed": "04.01a-INVOICE_ubl.xml",
+      "group": "arithmetic",
+      "mutator": "vat_total_mismatch",
+      "intended_rule": "BR-CO-14",
+      "reference_valid": false,
+      "reference_rules": [
+        "BR-CO-14",
+        "BR-CO-15"
+      ]
+    },
+    {
+      "file": "broken/04.01a-INVOICE_ubl__gross_mismatch.xml",
+      "seed": "04.01a-INVOICE_ubl.xml",
+      "group": "arithmetic",
+      "mutator": "gross_mismatch",
+      "intended_rule": "BR-CO-15",
+      "reference_valid": false,
+      "reference_rules": [
+        "BR-CO-15",
+        "BR-CO-16",
+        "BR-DEX-09"
+      ]
+    },
+    {
+      "file": "broken/04.01a-INVOICE_ubl__invalid_currency.xml",
+      "seed": "04.01a-INVOICE_ubl.xml",
+      "group": "code-list",
+      "mutator": "invalid_currency",
+      "intended_rule": "BR-CL-04",
+      "reference_valid": false,
+      "reference_rules": [
+        "BR-CL-04",
+        "BR-CO-15"
+      ]
+    },
+    {
+      "file": "broken/04.01a-INVOICE_ubl__invalid_invoice_type.xml",
+      "seed": "04.01a-INVOICE_ubl.xml",
+      "group": "code-list",
+      "mutator": "invalid_invoice_type",
+      "intended_rule": "BR-CL-01",
+      "reference_valid": false,
+      "reference_rules": [
+        "BR-CL-01"
+      ]
+    },
+    {
+      "file": "broken/04.01a-INVOICE_ubl__invalid_country.xml",
+      "seed": "04.01a-INVOICE_ubl.xml",
+      "group": "code-list",
+      "mutator": "invalid_country",
+      "intended_rule": "BR-CL-14",
+      "reference_valid": false,
+      "reference_rules": [
+        "BR-CL-14"
+      ]
+    },
+    {
+      "file": "broken/04.01a-INVOICE_ubl__invalid_unit_code.xml",
+      "seed": "04.01a-INVOICE_ubl.xml",
+      "group": "code-list",
+      "mutator": "invalid_unit_code",
+      "intended_rule": "BR-CL-23",
+      "reference_valid": false,
+      "reference_rules": [
+        "BR-CL-23",
+        "PEPPOL-EN16931-R130"
+      ]
+    },
+    {
+      "file": "broken/04.01a-INVOICE_ubl__invalid_vat_category.xml",
+      "seed": "04.01a-INVOICE_ubl.xml",
+      "group": "code-list",
+      "mutator": "invalid_vat_category",
+      "intended_rule": "BR-CL-18",
+      "reference_valid": false,
+      "reference_rules": [
+        "BR-CL-18",
+        "BR-S-08"
+      ]
+    },
+    {
+      "file": "broken/04.01a-INVOICE_ubl__invalid_date_format.xml",
+      "seed": "04.01a-INVOICE_ubl.xml",
+      "group": "structure",
+      "mutator": "invalid_date_format",
+      "intended_rule": "XSD",
+      "reference_valid": false,
+      "reference_rules": [
+        "cvc-complex-type.2.2",
+        "cvc-datatype-valid.1.2.1"
+      ]
+    },
+    {
+      "file": "broken/04.01a-INVOICE_ubl__unclosed_tag.xml",
+      "seed": "04.01a-INVOICE_ubl.xml",
+      "group": "structure",
+      "mutator": "unclosed_tag",
+      "intended_rule": "WELLFORMEDNESS",
+      "reference_valid": false,
+      "reference_rules": [
+        "generic-error"
+      ]
+    },
+    {
+      "file": "broken/04.02a-INVOICE_ubl__remove_invoice_number.xml",
+      "seed": "04.02a-INVOICE_ubl.xml",
+      "group": "missing-field",
+      "mutator": "remove_invoice_number",
+      "intended_rule": "BR-02",
+      "reference_valid": false,
+      "reference_rules": [
+        "cvc-complex-type.2.4.a"
+      ]
+    },
+    {
+      "file": "broken/04.02a-INVOICE_ubl__remove_issue_date.xml",
+      "seed": "04.02a-INVOICE_ubl.xml",
+      "group": "missing-field",
+      "mutator": "remove_issue_date",
+      "intended_rule": "BR-03",
+      "reference_valid": false,
+      "reference_rules": [
+        "cvc-complex-type.2.4.a"
+      ]
+    },
+    {
+      "file": "broken/04.02a-INVOICE_ubl__remove_currency_code.xml",
+      "seed": "04.02a-INVOICE_ubl.xml",
+      "group": "missing-field",
+      "mutator": "remove_currency_code",
+      "intended_rule": "BR-05",
+      "reference_valid": false,
+      "reference_rules": [
+        "BR-05"
+      ]
+    },
+    {
+      "file": "broken/04.02a-INVOICE_ubl__remove_buyer_reference.xml",
+      "seed": "04.02a-INVOICE_ubl.xml",
+      "group": "missing-field",
+      "mutator": "remove_buyer_reference",
+      "intended_rule": "BR-DE-15",
+      "reference_valid": false,
+      "reference_rules": [
+        "BR-DE-15"
+      ]
+    },
+    {
+      "file": "broken/04.02a-INVOICE_ubl__remove_seller_name.xml",
+      "seed": "04.02a-INVOICE_ubl.xml",
+      "group": "missing-field",
+      "mutator": "remove_seller_name",
+      "intended_rule": "BR-06",
+      "reference_valid": false,
+      "reference_rules": [
+        "BR-06"
+      ]
+    },
+    {
+      "file": "broken/04.02a-INVOICE_ubl__remove_buyer_name.xml",
+      "seed": "04.02a-INVOICE_ubl.xml",
+      "group": "missing-field",
+      "mutator": "remove_buyer_name",
+      "intended_rule": "BR-07",
+      "reference_valid": false,
+      "reference_rules": [
+        "BR-07",
+        "PEPPOL-EN16931-R008"
+      ]
+    },
+    {
+      "file": "broken/04.02a-INVOICE_ubl__remove_seller_contact.xml",
+      "seed": "04.02a-INVOICE_ubl.xml",
+      "group": "missing-field",
+      "mutator": "remove_seller_contact",
+      "intended_rule": "BR-DE-2",
+      "reference_valid": false,
+      "reference_rules": [
+        "BR-DE-2"
+      ]
+    },
+    {
+      "file": "broken/04.02a-INVOICE_ubl__remove_payment_means.xml",
+      "seed": "04.02a-INVOICE_ubl.xml",
+      "group": "missing-field",
+      "mutator": "remove_payment_means",
+      "intended_rule": "BR-DE-1",
+      "reference_valid": false,
+      "reference_rules": [
+        "BR-DE-1"
+      ]
+    },
+    {
+      "file": "broken/04.02a-INVOICE_ubl__line_total_mismatch.xml",
+      "seed": "04.02a-INVOICE_ubl.xml",
+      "group": "arithmetic",
+      "mutator": "line_total_mismatch",
+      "intended_rule": "BR-CO-10",
+      "reference_valid": false,
+      "reference_rules": [
+        "BR-CO-10",
+        "BR-CO-13"
+      ]
+    },
+    {
+      "file": "broken/04.02a-INVOICE_ubl__line_amount_mismatch.xml",
+      "seed": "04.02a-INVOICE_ubl.xml",
+      "group": "arithmetic",
+      "mutator": "line_amount_mismatch",
+      "intended_rule": "BR-CO-10",
+      "reference_valid": false,
+      "reference_rules": [
+        "BR-CO-10",
+        "BR-S-08"
+      ]
+    },
+    {
+      "file": "broken/04.02a-INVOICE_ubl__vat_total_mismatch.xml",
+      "seed": "04.02a-INVOICE_ubl.xml",
+      "group": "arithmetic",
+      "mutator": "vat_total_mismatch",
+      "intended_rule": "BR-CO-14",
+      "reference_valid": false,
+      "reference_rules": [
+        "BR-CO-14",
+        "BR-CO-15"
+      ]
+    },
+    {
+      "file": "broken/04.02a-INVOICE_ubl__gross_mismatch.xml",
+      "seed": "04.02a-INVOICE_ubl.xml",
+      "group": "arithmetic",
+      "mutator": "gross_mismatch",
+      "intended_rule": "BR-CO-15",
+      "reference_valid": false,
+      "reference_rules": [
+        "BR-CO-15",
+        "BR-CO-16",
+        "BR-DEX-09"
+      ]
+    },
+    {
+      "file": "broken/04.02a-INVOICE_ubl__invalid_currency.xml",
+      "seed": "04.02a-INVOICE_ubl.xml",
+      "group": "code-list",
+      "mutator": "invalid_currency",
+      "intended_rule": "BR-CL-04",
+      "reference_valid": false,
+      "reference_rules": [
+        "BR-CL-04",
+        "BR-CO-15"
+      ]
+    },
+    {
+      "file": "broken/04.02a-INVOICE_ubl__invalid_invoice_type.xml",
+      "seed": "04.02a-INVOICE_ubl.xml",
+      "group": "code-list",
+      "mutator": "invalid_invoice_type",
+      "intended_rule": "BR-CL-01",
+      "reference_valid": false,
+      "reference_rules": [
+        "BR-CL-01"
+      ]
+    },
+    {
+      "file": "broken/04.02a-INVOICE_ubl__invalid_country.xml",
+      "seed": "04.02a-INVOICE_ubl.xml",
+      "group": "code-list",
+      "mutator": "invalid_country",
+      "intended_rule": "BR-CL-14",
+      "reference_valid": false,
+      "reference_rules": [
+        "BR-CL-14"
+      ]
+    },
+    {
+      "file": "broken/04.02a-INVOICE_ubl__invalid_vat_category.xml",
+      "seed": "04.02a-INVOICE_ubl.xml",
+      "group": "code-list",
+      "mutator": "invalid_vat_category",
+      "intended_rule": "BR-CL-18",
+      "reference_valid": false,
+      "reference_rules": [
+        "BR-CL-18",
+        "BR-S-08"
+      ]
+    },
+    {
+      "file": "broken/04.02a-INVOICE_ubl__invalid_date_format.xml",
+      "seed": "04.02a-INVOICE_ubl.xml",
+      "group": "structure",
+      "mutator": "invalid_date_format",
+      "intended_rule": "XSD",
+      "reference_valid": false,
+      "reference_rules": [
+        "cvc-complex-type.2.2",
+        "cvc-datatype-valid.1.2.1"
+      ]
+    },
+    {
+      "file": "broken/04.02a-INVOICE_ubl__unclosed_tag.xml",
+      "seed": "04.02a-INVOICE_ubl.xml",
+      "group": "structure",
+      "mutator": "unclosed_tag",
+      "intended_rule": "WELLFORMEDNESS",
+      "reference_valid": false,
+      "reference_rules": [
+        "generic-error"
+      ]
+    },
+    {
+      "file": "broken/04.03a-INVOICE_ubl__remove_invoice_number.xml",
+      "seed": "04.03a-INVOICE_ubl.xml",
+      "group": "missing-field",
+      "mutator": "remove_invoice_number",
+      "intended_rule": "BR-02",
+      "reference_valid": false,
+      "reference_rules": [
+        "cvc-complex-type.2.4.a"
+      ]
+    },
+    {
+      "file": "broken/04.03a-INVOICE_ubl__remove_issue_date.xml",
+      "seed": "04.03a-INVOICE_ubl.xml",
+      "group": "missing-field",
+      "mutator": "remove_issue_date",
+      "intended_rule": "BR-03",
+      "reference_valid": false,
+      "reference_rules": [
+        "cvc-complex-type.2.4.a"
+      ]
+    },
+    {
+      "file": "broken/04.03a-INVOICE_ubl__remove_currency_code.xml",
+      "seed": "04.03a-INVOICE_ubl.xml",
+      "group": "missing-field",
+      "mutator": "remove_currency_code",
+      "intended_rule": "BR-05",
+      "reference_valid": false,
+      "reference_rules": [
+        "BR-05"
+      ]
+    },
+    {
+      "file": "broken/04.03a-INVOICE_ubl__remove_buyer_reference.xml",
+      "seed": "04.03a-INVOICE_ubl.xml",
+      "group": "missing-field",
+      "mutator": "remove_buyer_reference",
+      "intended_rule": "BR-DE-15",
+      "reference_valid": false,
+      "reference_rules": [
+        "BR-DE-15"
+      ]
+    },
+    {
+      "file": "broken/04.03a-INVOICE_ubl__remove_seller_name.xml",
+      "seed": "04.03a-INVOICE_ubl.xml",
+      "group": "missing-field",
+      "mutator": "remove_seller_name",
+      "intended_rule": "BR-06",
+      "reference_valid": false,
+      "reference_rules": [
+        "BR-06"
+      ]
+    },
+    {
+      "file": "broken/04.03a-INVOICE_ubl__remove_buyer_name.xml",
+      "seed": "04.03a-INVOICE_ubl.xml",
+      "group": "missing-field",
+      "mutator": "remove_buyer_name",
+      "intended_rule": "BR-07",
+      "reference_valid": false,
+      "reference_rules": [
+        "BR-07",
+        "PEPPOL-EN16931-R008"
+      ]
+    },
+    {
+      "file": "broken/04.03a-INVOICE_ubl__remove_seller_contact.xml",
+      "seed": "04.03a-INVOICE_ubl.xml",
+      "group": "missing-field",
+      "mutator": "remove_seller_contact",
+      "intended_rule": "BR-DE-2",
+      "reference_valid": false,
+      "reference_rules": [
+        "BR-DE-2"
+      ]
+    },
+    {
+      "file": "broken/04.03a-INVOICE_ubl__remove_payment_means.xml",
+      "seed": "04.03a-INVOICE_ubl.xml",
+      "group": "missing-field",
+      "mutator": "remove_payment_means",
+      "intended_rule": "BR-DE-1",
+      "reference_valid": false,
+      "reference_rules": [
+        "BR-DE-1"
+      ]
+    },
+    {
+      "file": "broken/04.03a-INVOICE_ubl__line_total_mismatch.xml",
+      "seed": "04.03a-INVOICE_ubl.xml",
+      "group": "arithmetic",
+      "mutator": "line_total_mismatch",
+      "intended_rule": "BR-CO-10",
+      "reference_valid": false,
+      "reference_rules": [
+        "BR-CO-10",
+        "BR-CO-13"
+      ]
+    },
+    {
+      "file": "broken/04.03a-INVOICE_ubl__line_amount_mismatch.xml",
+      "seed": "04.03a-INVOICE_ubl.xml",
+      "group": "arithmetic",
+      "mutator": "line_amount_mismatch",
+      "intended_rule": "BR-CO-10",
+      "reference_valid": false,
+      "reference_rules": [
+        "BR-CO-10",
+        "BR-S-08"
+      ]
+    },
+    {
+      "file": "broken/04.03a-INVOICE_ubl__vat_total_mismatch.xml",
+      "seed": "04.03a-INVOICE_ubl.xml",
+      "group": "arithmetic",
+      "mutator": "vat_total_mismatch",
+      "intended_rule": "BR-CO-14",
+      "reference_valid": false,
+      "reference_rules": [
+        "BR-CO-14",
+        "BR-CO-15"
+      ]
+    },
+    {
+      "file": "broken/04.03a-INVOICE_ubl__gross_mismatch.xml",
+      "seed": "04.03a-INVOICE_ubl.xml",
+      "group": "arithmetic",
+      "mutator": "gross_mismatch",
+      "intended_rule": "BR-CO-15",
+      "reference_valid": false,
+      "reference_rules": [
+        "BR-CO-15",
+        "BR-CO-16",
+        "BR-DEX-09"
+      ]
+    },
+    {
+      "file": "broken/04.03a-INVOICE_ubl__invalid_currency.xml",
+      "seed": "04.03a-INVOICE_ubl.xml",
+      "group": "code-list",
+      "mutator": "invalid_currency",
+      "intended_rule": "BR-CL-04",
+      "reference_valid": false,
+      "reference_rules": [
+        "BR-CL-04",
+        "BR-CO-15"
+      ]
+    },
+    {
+      "file": "broken/04.03a-INVOICE_ubl__invalid_invoice_type.xml",
+      "seed": "04.03a-INVOICE_ubl.xml",
+      "group": "code-list",
+      "mutator": "invalid_invoice_type",
+      "intended_rule": "BR-CL-01",
+      "reference_valid": false,
+      "reference_rules": [
+        "BR-CL-01"
+      ]
+    },
+    {
+      "file": "broken/04.03a-INVOICE_ubl__invalid_country.xml",
+      "seed": "04.03a-INVOICE_ubl.xml",
+      "group": "code-list",
+      "mutator": "invalid_country",
+      "intended_rule": "BR-CL-14",
+      "reference_valid": false,
+      "reference_rules": [
+        "BR-CL-14"
+      ]
+    },
+    {
+      "file": "broken/04.03a-INVOICE_ubl__invalid_vat_category.xml",
+      "seed": "04.03a-INVOICE_ubl.xml",
+      "group": "code-list",
+      "mutator": "invalid_vat_category",
+      "intended_rule": "BR-CL-18",
+      "reference_valid": false,
+      "reference_rules": [
+        "BR-CL-18",
+        "BR-S-08"
+      ]
+    },
+    {
+      "file": "broken/04.03a-INVOICE_ubl__invalid_date_format.xml",
+      "seed": "04.03a-INVOICE_ubl.xml",
+      "group": "structure",
+      "mutator": "invalid_date_format",
+      "intended_rule": "XSD",
+      "reference_valid": false,
+      "reference_rules": [
+        "cvc-complex-type.2.2",
+        "cvc-datatype-valid.1.2.1"
+      ]
+    },
+    {
+      "file": "broken/04.03a-INVOICE_ubl__unclosed_tag.xml",
+      "seed": "04.03a-INVOICE_ubl.xml",
+      "group": "structure",
+      "mutator": "unclosed_tag",
+      "intended_rule": "WELLFORMEDNESS",
+      "reference_valid": false,
+      "reference_rules": [
+        "generic-error"
+      ]
+    },
+    {
+      "file": "broken/04.04a-INVOICE_ubl__remove_invoice_number.xml",
+      "seed": "04.04a-INVOICE_ubl.xml",
+      "group": "missing-field",
+      "mutator": "remove_invoice_number",
+      "intended_rule": "BR-02",
+      "reference_valid": false,
+      "reference_rules": [
+        "cvc-complex-type.2.4.a"
+      ]
+    },
+    {
+      "file": "broken/04.04a-INVOICE_ubl__remove_issue_date.xml",
+      "seed": "04.04a-INVOICE_ubl.xml",
+      "group": "missing-field",
+      "mutator": "remove_issue_date",
+      "intended_rule": "BR-03",
+      "reference_valid": false,
+      "reference_rules": [
+        "cvc-complex-type.2.4.a"
+      ]
+    },
+    {
+      "file": "broken/04.04a-INVOICE_ubl__remove_currency_code.xml",
+      "seed": "04.04a-INVOICE_ubl.xml",
+      "group": "missing-field",
+      "mutator": "remove_currency_code",
+      "intended_rule": "BR-05",
+      "reference_valid": false,
+      "reference_rules": [
+        "BR-05"
+      ]
+    },
+    {
+      "file": "broken/04.04a-INVOICE_ubl__remove_buyer_reference.xml",
+      "seed": "04.04a-INVOICE_ubl.xml",
+      "group": "missing-field",
+      "mutator": "remove_buyer_reference",
+      "intended_rule": "BR-DE-15",
+      "reference_valid": false,
+      "reference_rules": [
+        "BR-DE-15"
+      ]
+    },
+    {
+      "file": "broken/04.04a-INVOICE_ubl__remove_seller_name.xml",
+      "seed": "04.04a-INVOICE_ubl.xml",
+      "group": "missing-field",
+      "mutator": "remove_seller_name",
+      "intended_rule": "BR-06",
+      "reference_valid": false,
+      "reference_rules": [
+        "BR-06"
+      ]
+    },
+    {
+      "file": "broken/04.04a-INVOICE_ubl__remove_buyer_name.xml",
+      "seed": "04.04a-INVOICE_ubl.xml",
+      "group": "missing-field",
+      "mutator": "remove_buyer_name",
+      "intended_rule": "BR-07",
+      "reference_valid": false,
+      "reference_rules": [
+        "BR-07",
+        "PEPPOL-EN16931-R008"
+      ]
+    },
+    {
+      "file": "broken/04.04a-INVOICE_ubl__remove_seller_contact.xml",
+      "seed": "04.04a-INVOICE_ubl.xml",
+      "group": "missing-field",
+      "mutator": "remove_seller_contact",
+      "intended_rule": "BR-DE-2",
+      "reference_valid": false,
+      "reference_rules": [
+        "BR-DE-2"
+      ]
+    },
+    {
+      "file": "broken/04.04a-INVOICE_ubl__remove_payment_means.xml",
+      "seed": "04.04a-INVOICE_ubl.xml",
+      "group": "missing-field",
+      "mutator": "remove_payment_means",
+      "intended_rule": "BR-DE-1",
+      "reference_valid": false,
+      "reference_rules": [
+        "BR-DE-1"
+      ]
+    },
+    {
+      "file": "broken/04.04a-INVOICE_ubl__line_total_mismatch.xml",
+      "seed": "04.04a-INVOICE_ubl.xml",
+      "group": "arithmetic",
+      "mutator": "line_total_mismatch",
+      "intended_rule": "BR-CO-10",
+      "reference_valid": false,
+      "reference_rules": [
+        "BR-CO-10",
+        "BR-CO-13"
+      ]
+    },
+    {
+      "file": "broken/04.04a-INVOICE_ubl__line_amount_mismatch.xml",
+      "seed": "04.04a-INVOICE_ubl.xml",
+      "group": "arithmetic",
+      "mutator": "line_amount_mismatch",
+      "intended_rule": "BR-CO-10",
+      "reference_valid": false,
+      "reference_rules": [
+        "BR-CO-10",
+        "BR-S-08"
+      ]
+    },
+    {
+      "file": "broken/04.04a-INVOICE_ubl__vat_total_mismatch.xml",
+      "seed": "04.04a-INVOICE_ubl.xml",
+      "group": "arithmetic",
+      "mutator": "vat_total_mismatch",
+      "intended_rule": "BR-CO-14",
+      "reference_valid": false,
+      "reference_rules": [
+        "BR-CO-14",
+        "BR-CO-15"
+      ]
+    },
+    {
+      "file": "broken/04.04a-INVOICE_ubl__gross_mismatch.xml",
+      "seed": "04.04a-INVOICE_ubl.xml",
+      "group": "arithmetic",
+      "mutator": "gross_mismatch",
+      "intended_rule": "BR-CO-15",
+      "reference_valid": false,
+      "reference_rules": [
+        "BR-CO-15",
+        "BR-CO-16",
+        "BR-DEX-09"
+      ]
+    },
+    {
+      "file": "broken/04.04a-INVOICE_ubl__invalid_currency.xml",
+      "seed": "04.04a-INVOICE_ubl.xml",
+      "group": "code-list",
+      "mutator": "invalid_currency",
+      "intended_rule": "BR-CL-04",
+      "reference_valid": false,
+      "reference_rules": [
+        "BR-CL-04",
+        "BR-CO-15"
+      ]
+    },
+    {
+      "file": "broken/04.04a-INVOICE_ubl__invalid_invoice_type.xml",
+      "seed": "04.04a-INVOICE_ubl.xml",
+      "group": "code-list",
+      "mutator": "invalid_invoice_type",
+      "intended_rule": "BR-CL-01",
+      "reference_valid": false,
+      "reference_rules": [
+        "BR-CL-01"
+      ]
+    },
+    {
+      "file": "broken/04.04a-INVOICE_ubl__invalid_country.xml",
+      "seed": "04.04a-INVOICE_ubl.xml",
+      "group": "code-list",
+      "mutator": "invalid_country",
+      "intended_rule": "BR-CL-14",
+      "reference_valid": false,
+      "reference_rules": [
+        "BR-CL-14"
+      ]
+    },
+    {
+      "file": "broken/04.04a-INVOICE_ubl__invalid_vat_category.xml",
+      "seed": "04.04a-INVOICE_ubl.xml",
+      "group": "code-list",
+      "mutator": "invalid_vat_category",
+      "intended_rule": "BR-CL-18",
+      "reference_valid": false,
+      "reference_rules": [
+        "BR-CL-18",
+        "BR-S-08"
+      ]
+    },
+    {
+      "file": "broken/04.04a-INVOICE_ubl__invalid_date_format.xml",
+      "seed": "04.04a-INVOICE_ubl.xml",
+      "group": "structure",
+      "mutator": "invalid_date_format",
+      "intended_rule": "XSD",
+      "reference_valid": false,
+      "reference_rules": [
+        "cvc-complex-type.2.2",
+        "cvc-datatype-valid.1.2.1"
+      ]
+    },
+    {
+      "file": "broken/04.04a-INVOICE_ubl__unclosed_tag.xml",
+      "seed": "04.04a-INVOICE_ubl.xml",
+      "group": "structure",
+      "mutator": "unclosed_tag",
+      "intended_rule": "WELLFORMEDNESS",
+      "reference_valid": false,
+      "reference_rules": [
+        "generic-error"
+      ]
+    },
+    {
+      "file": "broken/05.01a-INVOICE_ubl__remove_invoice_number.xml",
+      "seed": "05.01a-INVOICE_ubl.xml",
+      "group": "missing-field",
+      "mutator": "remove_invoice_number",
+      "intended_rule": "BR-02",
+      "reference_valid": false,
+      "reference_rules": [
+        "cvc-complex-type.2.4.a"
+      ]
+    },
+    {
+      "file": "broken/05.01a-INVOICE_ubl__remove_issue_date.xml",
+      "seed": "05.01a-INVOICE_ubl.xml",
+      "group": "missing-field",
+      "mutator": "remove_issue_date",
+      "intended_rule": "BR-03",
+      "reference_valid": false,
+      "reference_rules": [
+        "cvc-complex-type.2.4.a"
+      ]
+    },
+    {
+      "file": "broken/05.01a-INVOICE_ubl__remove_currency_code.xml",
+      "seed": "05.01a-INVOICE_ubl.xml",
+      "group": "missing-field",
+      "mutator": "remove_currency_code",
+      "intended_rule": "BR-05",
+      "reference_valid": false,
+      "reference_rules": [
+        "BR-05",
+        "BR-CO-16",
+        "BR-DEX-14"
+      ]
+    },
+    {
+      "file": "broken/05.01a-INVOICE_ubl__remove_buyer_reference.xml",
+      "seed": "05.01a-INVOICE_ubl.xml",
+      "group": "missing-field",
+      "mutator": "remove_buyer_reference",
+      "intended_rule": "BR-DE-15",
+      "reference_valid": false,
+      "reference_rules": [
+        "BR-CO-16",
+        "BR-DE-15"
+      ]
+    },
+    {
+      "file": "broken/05.01a-INVOICE_ubl__remove_seller_name.xml",
+      "seed": "05.01a-INVOICE_ubl.xml",
+      "group": "missing-field",
+      "mutator": "remove_seller_name",
+      "intended_rule": "BR-06",
+      "reference_valid": false,
+      "reference_rules": [
+        "BR-06",
+        "BR-CO-16"
+      ]
+    },
+    {
+      "file": "broken/05.01a-INVOICE_ubl__remove_buyer_name.xml",
+      "seed": "05.01a-INVOICE_ubl.xml",
+      "group": "missing-field",
+      "mutator": "remove_buyer_name",
+      "intended_rule": "BR-07",
+      "reference_valid": false,
+      "reference_rules": [
+        "BR-07",
+        "BR-CO-16",
+        "PEPPOL-EN16931-R008"
+      ]
+    },
+    {
+      "file": "broken/05.01a-INVOICE_ubl__remove_seller_contact.xml",
+      "seed": "05.01a-INVOICE_ubl.xml",
+      "group": "missing-field",
+      "mutator": "remove_seller_contact",
+      "intended_rule": "BR-DE-2",
+      "reference_valid": false,
+      "reference_rules": [
+        "BR-CO-16",
+        "BR-DE-2"
+      ]
+    },
+    {
+      "file": "broken/05.01a-INVOICE_ubl__remove_payment_means.xml",
+      "seed": "05.01a-INVOICE_ubl.xml",
+      "group": "missing-field",
+      "mutator": "remove_payment_means",
+      "intended_rule": "BR-DE-1",
+      "reference_valid": false,
+      "reference_rules": [
+        "BR-CO-16",
+        "BR-DE-1"
+      ]
+    },
+    {
+      "file": "broken/05.01a-INVOICE_ubl__line_total_mismatch.xml",
+      "seed": "05.01a-INVOICE_ubl.xml",
+      "group": "arithmetic",
+      "mutator": "line_total_mismatch",
+      "intended_rule": "BR-CO-10",
+      "reference_valid": false,
+      "reference_rules": [
+        "BR-CO-10",
+        "BR-CO-13",
+        "BR-CO-16"
+      ]
+    },
+    {
+      "file": "broken/05.01a-INVOICE_ubl__line_amount_mismatch.xml",
+      "seed": "05.01a-INVOICE_ubl.xml",
+      "group": "arithmetic",
+      "mutator": "line_amount_mismatch",
+      "intended_rule": "BR-CO-10",
+      "reference_valid": false,
+      "reference_rules": [
+        "BR-CO-10",
+        "BR-CO-16"
+      ]
+    },
+    {
+      "file": "broken/05.01a-INVOICE_ubl__vat_total_mismatch.xml",
+      "seed": "05.01a-INVOICE_ubl.xml",
+      "group": "arithmetic",
+      "mutator": "vat_total_mismatch",
+      "intended_rule": "BR-CO-14",
+      "reference_valid": false,
+      "reference_rules": [
+        "BR-CO-14",
+        "BR-CO-15",
+        "BR-CO-16"
+      ]
+    },
+    {
+      "file": "broken/05.01a-INVOICE_ubl__gross_mismatch.xml",
+      "seed": "05.01a-INVOICE_ubl.xml",
+      "group": "arithmetic",
+      "mutator": "gross_mismatch",
+      "intended_rule": "BR-CO-15",
+      "reference_valid": false,
+      "reference_rules": [
+        "BR-CO-15",
+        "BR-CO-16",
+        "BR-DEX-09"
+      ]
+    },
+    {
+      "file": "broken/05.01a-INVOICE_ubl__invalid_currency.xml",
+      "seed": "05.01a-INVOICE_ubl.xml",
+      "group": "code-list",
+      "mutator": "invalid_currency",
+      "intended_rule": "BR-CL-04",
+      "reference_valid": false,
+      "reference_rules": [
+        "BR-CL-04",
+        "BR-CO-15",
+        "BR-CO-16",
+        "BR-DEX-14"
+      ]
+    },
+    {
+      "file": "broken/05.01a-INVOICE_ubl__invalid_invoice_type.xml",
+      "seed": "05.01a-INVOICE_ubl.xml",
+      "group": "code-list",
+      "mutator": "invalid_invoice_type",
+      "intended_rule": "BR-CL-01",
+      "reference_valid": false,
+      "reference_rules": [
+        "BR-CL-01",
+        "BR-CO-16"
+      ]
+    },
+    {
+      "file": "broken/05.01a-INVOICE_ubl__invalid_country.xml",
+      "seed": "05.01a-INVOICE_ubl.xml",
+      "group": "code-list",
+      "mutator": "invalid_country",
+      "intended_rule": "BR-CL-14",
+      "reference_valid": false,
+      "reference_rules": [
+        "BR-CL-14",
+        "BR-CO-16"
+      ]
+    },
+    {
+      "file": "broken/05.01a-INVOICE_ubl__invalid_vat_category.xml",
+      "seed": "05.01a-INVOICE_ubl.xml",
+      "group": "code-list",
+      "mutator": "invalid_vat_category",
+      "intended_rule": "BR-CL-18",
+      "reference_valid": false,
+      "reference_rules": [
+        "BR-CL-18",
+        "BR-CO-16",
+        "BR-S-08"
+      ]
+    },
+    {
+      "file": "broken/05.01a-INVOICE_ubl__invalid_date_format.xml",
+      "seed": "05.01a-INVOICE_ubl.xml",
+      "group": "structure",
+      "mutator": "invalid_date_format",
+      "intended_rule": "XSD",
+      "reference_valid": false,
+      "reference_rules": [
+        "cvc-complex-type.2.2",
+        "cvc-datatype-valid.1.2.1"
+      ]
+    },
+    {
+      "file": "broken/05.01a-INVOICE_ubl__unclosed_tag.xml",
+      "seed": "05.01a-INVOICE_ubl.xml",
+      "group": "structure",
+      "mutator": "unclosed_tag",
+      "intended_rule": "WELLFORMEDNESS",
+      "reference_valid": false,
+      "reference_rules": [
+        "generic-error"
+      ]
+    }
+  ],
+  "dropped": [
+    {
+      "file": "broken/01.01a-INVOICE_ubl__invalid_unit_code.xml",
+      "seed": "01.01a-INVOICE_ubl.xml",
+      "group": "code-list",
+      "mutator": "invalid_unit_code",
+      "intended_rule": "BR-CL-23",
+      "reference_valid": true,
+      "reference_rules": [
+        "BR-CL-23"
+      ],
+      "drop_reason": "KoSIT accepted it"
+    },
+    {
+      "file": "broken/01.02a-INVOICE_ubl__invalid_unit_code.xml",
+      "seed": "01.02a-INVOICE_ubl.xml",
+      "group": "code-list",
+      "mutator": "invalid_unit_code",
+      "intended_rule": "BR-CL-23",
+      "reference_valid": true,
+      "reference_rules": [
+        "BR-CL-23"
+      ],
+      "drop_reason": "KoSIT accepted it"
+    },
+    {
+      "file": "broken/01.03a-INVOICE_ubl__invalid_unit_code.xml",
+      "seed": "01.03a-INVOICE_ubl.xml",
+      "group": "code-list",
+      "mutator": "invalid_unit_code",
+      "intended_rule": "BR-CL-23",
+      "reference_valid": true,
+      "reference_rules": [
+        "BR-CL-23"
+      ],
+      "drop_reason": "KoSIT accepted it"
+    },
+    {
+      "file": "broken/01.04a-INVOICE_ubl__invalid_unit_code.xml",
+      "seed": "01.04a-INVOICE_ubl.xml",
+      "group": "code-list",
+      "mutator": "invalid_unit_code",
+      "intended_rule": "BR-CL-23",
+      "reference_valid": true,
+      "reference_rules": [
+        "BR-CL-23"
+      ],
+      "drop_reason": "KoSIT accepted it"
+    },
+    {
+      "file": "broken/01.05a-INVOICE_ubl__remove_payment_means.xml",
+      "seed": "01.05a-INVOICE_ubl.xml",
+      "group": "missing-field",
+      "mutator": "remove_payment_means",
+      "intended_rule": "BR-DE-1",
+      "reference_valid": true,
+      "reference_rules": [],
+      "drop_reason": "KoSIT accepted it"
+    },
+    {
+      "file": "broken/01.05a-INVOICE_ubl__invalid_unit_code.xml",
+      "seed": "01.05a-INVOICE_ubl.xml",
+      "group": "code-list",
+      "mutator": "invalid_unit_code",
+      "intended_rule": "BR-CL-23",
+      "reference_valid": true,
+      "reference_rules": [
+        "BR-CL-23"
+      ],
+      "drop_reason": "KoSIT accepted it"
+    },
+    {
+      "file": "broken/04.02a-INVOICE_ubl__invalid_unit_code.xml",
+      "seed": "04.02a-INVOICE_ubl.xml",
+      "group": "code-list",
+      "mutator": "invalid_unit_code",
+      "intended_rule": "BR-CL-23",
+      "reference_valid": true,
+      "reference_rules": [
+        "BR-CL-23"
+      ],
+      "drop_reason": "KoSIT accepted it"
+    },
+    {
+      "file": "broken/04.03a-INVOICE_ubl__invalid_unit_code.xml",
+      "seed": "04.03a-INVOICE_ubl.xml",
+      "group": "code-list",
+      "mutator": "invalid_unit_code",
+      "intended_rule": "BR-CL-23",
+      "reference_valid": true,
+      "reference_rules": [
+        "BR-CL-23"
+      ],
+      "drop_reason": "KoSIT accepted it"
+    },
+    {
+      "file": "broken/04.04a-INVOICE_ubl__invalid_unit_code.xml",
+      "seed": "04.04a-INVOICE_ubl.xml",
+      "group": "code-list",
+      "mutator": "invalid_unit_code",
+      "intended_rule": "BR-CL-23",
+      "reference_valid": true,
+      "reference_rules": [
+        "BR-CL-23"
+      ],
+      "drop_reason": "KoSIT accepted it"
+    },
+    {
+      "file": "broken/05.01a-INVOICE_ubl__invalid_unit_code.xml",
+      "seed": "05.01a-INVOICE_ubl.xml",
+      "group": "code-list",
+      "mutator": "invalid_unit_code",
+      "intended_rule": "BR-CL-23",
+      "reference_valid": true,
+      "reference_rules": [
+        "BR-CL-23",
+        "BR-CO-16"
+      ],
+      "drop_reason": "KoSIT accepted it"
+    }
+  ]
+}
