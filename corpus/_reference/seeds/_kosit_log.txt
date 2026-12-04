@@ -1,0 +1,162 @@
+java -jar /Users/ashutosh/einvoice-mcp-bench/tools/kosit/validator/validator-1.6.3-standalone.jar -s /Users/ashutosh/einvoice-mcp-bench/tools/kosit/xrechnung/xrechnung-3.0.2-validator-configuration-2026-08-31/scenarios.xml -r /Users/ashutosh/einvoice-mcp-bench/tools/kosit/xrechnung/xrechnung-3.0.2-validator-configuration-2026-08-31 -o /Users/ashutosh/einvoice-mcp-bench/corpus/_reference/seeds /Users/ashutosh/einvoice-mcp-bench/corpus/valid/04.01a-INVOICE_ubl.xml /Users/ashutosh/einvoice-mcp-bench/corpus/valid/04.02a-INVOICE_ubl.xml /Users/ashutosh/einvoice-mcp-bench/corpus/valid/04.03a-INVOICE_ubl.xml /Users/ashutosh/einvoice-mcp-bench/corpus/valid/04.04a-INVOICE_ubl.xml /Users/ashutosh/einvoice-mcp-bench/corpus/valid/05.01a-INVOICE_ubl.xml /Users/ashutosh/einvoice-mcp-bench/corpus/valid/01.01a-INVOICE_ubl.xml /Users/ashutosh/einvoice-mcp-bench/corpus/valid/01.02a-INVOICE_ubl.xml /Users/ashutosh/einvoice-mcp-bench/corpus/valid/01.03a-INVOICE_ubl.xml /Users/ashutosh/einvoice-mcp-bench/corpus/valid/01.04a-INVOICE_ubl.xml /Users/ashutosh/einvoice-mcp-bench/corpus/valid/01.05a-INVOICE_ubl.xml /Users/ashutosh/einvoice-mcp-bench/corpus/valid/01.06a-INVOICE_ubl.xml /Users/ashutosh/einvoice-mcp-bench/corpus/valid/01.07a-INVOICE_ubl.xml /Users/ashutosh/einvoice-mcp-bench/corpus/valid/01.08a-INVOICE_ubl.xml /Users/ashutosh/einvoice-mcp-bench/corpus/valid/01.09a-INVOICE_ubl.xml /Users/ashutosh/einvoice-mcp-bench/corpus/valid/01.10a-INVOICE_ubl.xml /Users/ashutosh/einvoice-mcp-bench/corpus/valid/01.11a-INVOICE_ubl.xml /Users/ashutosh/einvoice-mcp-bench/corpus/valid/01.12a-INVOICE_ubl.xml /Users/ashutosh/einvoice-mcp-bench/corpus/valid/01.13a-INVOICE_ubl.xml /Users/ashutosh/einvoice-mcp-bench/corpus/valid/01.14a-INVOICE_ubl.xml /Users/ashutosh/einvoice-mcp-bench/corpus/valid/01.15a-INVOICE_ubl.xml /Users/ashutosh/einvoice-mcp-bench/corpus/valid/01.17a-INVOICE_ubl.xml /Users/ashutosh/einvoice-mcp-bench/corpus/valid/01.18a-INVOICE_ubl.xml /Users/ashutosh/einvoice-mcp-bench/corpus/valid/01.19a-INVOICE_ubl.xml /Users/ashutosh/einvoice-mcp-bench/corpus/valid/01.20a-INVOICE_ubl.xml /Users/ashutosh/einvoice-mcp-bench/corpus/valid/01.21a-INVOICE_ubl.xml /Users/ashutosh/einvoice-mcp-bench/corpus/valid/02.01a-INVOICE_ubl.xml /Users/ashutosh/einvoice-mcp-bench/corpus/valid/02.02a-INVOICE_ubl.xml /Users/ashutosh/einvoice-mcp-bench/corpus/valid/02.03a-INVOICE_ubl.xml /Users/ashutosh/einvoice-mcp-bench/corpus/valid/02.04a-INVOICE_ubl.xml /Users/ashutosh/einvoice-mcp-bench/corpus/valid/02.05a-INVOICE_ubl.xml /Users/ashutosh/einvoice-mcp-bench/corpus/valid/02.06a-INVOICE_ubl.xml /Users/ashutosh/einvoice-mcp-bench/corpus/valid/03.01a-INVOICE_ubl.xml /Users/ashutosh/einvoice-mcp-bench/corpus/valid/03.02a-INVOICE_ubl.xml /Users/ashutosh/einvoice-mcp-bench/corpus/valid/03.03a-INVOICE_ubl.xml /Users/ashutosh/einvoice-mcp-bench/corpus/valid/03.04a-INVOICE_ubl.xml /Users/ashutosh/einvoice-mcp-bench/corpus/valid/03.05a-INVOICE_ubl.xml /Users/ashutosh/einvoice-mcp-bench/corpus/valid/03.06a-INVOICE_ubl.xml /Users/ashutosh/einvoice-mcp-bench/corpus/valid/03.07a-INVOICE_ubl.xml /Users/ashutosh/einvoice-mcp-bench/corpus/valid/01.01_comprehensive_test_ubl.xml /Users/ashutosh/einvoice-mcp-bench/corpus/valid/01.02_comprehensive_test_ubl.xml /Users/ashutosh/einvoice-mcp-bench/corpus/valid/01.03_comprehensive_test_ubl.xml /Users/ashutosh/einvoice-mcp-bench/corpus/valid/01.04_comprehensive_test_ubl.xml /Users/ashutosh/einvoice-mcp-bench/corpus/valid/01.05_minimal_test_ubl.xml /Users/ashutosh/einvoice-mcp-bench/corpus/valid/01.06_minimal_test_ubl.xml /Users/ashutosh/einvoice-mcp-bench/corpus/valid/02.01a-cvd_INVOICE_ubl.xml
+
+KoSIT Validator version 1.6.3
+Loading scenarios from  file:///Users/ashutosh/einvoice-mcp-bench/tools/kosit/xrechnung/xrechnung-3.0.2-validator-configuration-2026-08-31/scenarios.xml
+Using repository  file:///Users/ashutosh/einvoice-mcp-bench/tools/kosit/xrechnung/xrechnung-3.0.2-validator-configuration-2026-08-31/
+
+Loaded "Validator Configuration XRechnung 3.0.2" by Coordination Office for IT Standards (KoSIT) from 2026-09-02 
+The following scenarios are available:
+  * EN16931 XRechnung (UBL Invoice)
+  * EN16931 XRechnung Extension (UBL Invoice)
+  * EN16931 XRechnung CVD (UBL Invoice)
+  * EN16931 XRechnung (UBL CreditNote)
+  * EN16931 XRechnung CVD (UBL CreditNote)
+  * EN16931 XRechnung (CII)
+  * EN16931 XRechnung Extension (CII)
+  * EN16931 XRechnung CVD (CII)
+  * EN16931 (UBL Invoice)
+  * EN16931 (UBL CreditNote)
+  * EN16931 (CII)
+
+
+Processing of 45 objects started
+Processing of 45 objects completed in 1,682ms
+Results:
+--------------------------------------------------------------------------------------------------------------------------------------------------------
+|File                                                        |Schema |Schematron|Acceptance|Error/Description                                           |
+|/Users/ashutosh/einvoice-mcp-bench/corpus/valid/01.01_com...|   Y   |    Y     |ACCEPTABLE|                                                            |
+|hensive_test_ubl.xml                                        |       |          |          |                                                            |
+|/Users/ashutosh/einvoice-mcp-bench/corpus/valid/01.01a-IN...|   Y   |    N     |ACCEPTABLE|
+        [BR-DE-TMP-32] Eine Rechnung sollte zur Angabe des |
+|CE_ubl.xml                                                  |       |          |          |Liefer-/Leistungsdatums entweder BT-72 "Actual delivery date|
+|                                                            |       |          |          |", BG-14 "Invoicing period" oder in jeder Rechnungspositi...|
+|/Users/ashutosh/einvoice-mcp-bench/corpus/valid/01.02_com...|   Y   |    Y     |ACCEPTABLE|                                                            |
+|hensive_test_ubl.xml                                        |       |          |          |                                                            |
+|/Users/ashutosh/einvoice-mcp-bench/corpus/valid/01.02a-IN...|   Y   |    Y     |ACCEPTABLE|                                                            |
+|CE_ubl.xml                                                  |       |          |          |                                                            |
+|/Users/ashutosh/einvoice-mcp-bench/corpus/valid/01.03_com...|   Y   |    Y     |ACCEPTABLE|                                                            |
+|hensive_test_ubl.xml                                        |       |          |          |                                                            |
+|/Users/ashutosh/einvoice-mcp-bench/corpus/valid/01.03a-IN...|   Y   |    N     |ACCEPTABLE|
+        [BR-DE-TMP-32] Eine Rechnung sollte zur Angabe des |
+|CE_ubl.xml                                                  |       |          |          |Liefer-/Leistungsdatums entweder BT-72 "Actual delivery date|
+|                                                            |       |          |          |", BG-14 "Invoicing period" oder in jeder Rechnungspositi...|
+|/Users/ashutosh/einvoice-mcp-bench/corpus/valid/01.04_com...|   Y   |    Y     |ACCEPTABLE|                                                            |
+|hensive_test_ubl.xml                                        |       |          |          |                                                            |
+|/Users/ashutosh/einvoice-mcp-bench/corpus/valid/01.04a-IN...|   Y   |    N     |ACCEPTABLE|
+        [BR-DE-TMP-32] Eine Rechnung sollte zur Angabe des |
+|CE_ubl.xml                                                  |       |          |          |Liefer-/Leistungsdatums entweder BT-72 "Actual delivery date|
+|                                                            |       |          |          |", BG-14 "Invoicing period" oder in jeder Rechnungspositi...|
+|/Users/ashutosh/einvoice-mcp-bench/corpus/valid/01.05_min...|   Y   |    N     |ACCEPTABLE|
+        [BR-DE-TMP-32] Eine Rechnung sollte zur Angabe des |
+|l_test_ubl.xml                                              |       |          |          |Liefer-/Leistungsdatums entweder BT-72 "Actual delivery date|
+|                                                            |       |          |          |", BG-14 "Invoicing period" oder in jeder Rechnungspositi...|
+|/Users/ashutosh/einvoice-mcp-bench/corpus/valid/01.05a-IN...|   Y   |    Y     |ACCEPTABLE|                                                            |
+|CE_ubl.xml                                                  |       |          |          |                                                            |
+|/Users/ashutosh/einvoice-mcp-bench/corpus/valid/01.06_min...|   Y   |    N     |ACCEPTABLE|
+        [BR-DE-TMP-32] Eine Rechnung sollte zur Angabe des |
+|l_test_ubl.xml                                              |       |          |          |Liefer-/Leistungsdatums entweder BT-72 "Actual delivery date|
+|                                                            |       |          |          |", BG-14 "Invoicing period" oder in jeder Rechnungspositi...|
+|/Users/ashutosh/einvoice-mcp-bench/corpus/valid/01.06a-IN...|   Y   |    Y     |ACCEPTABLE|                                                            |
+|CE_ubl.xml                                                  |       |          |          |                                                            |
+|/Users/ashutosh/einvoice-mcp-bench/corpus/valid/01.07a-IN...|   Y   |    Y     |ACCEPTABLE|                                                            |
+|CE_ubl.xml                                                  |       |          |          |                                                            |
+|/Users/ashutosh/einvoice-mcp-bench/corpus/valid/01.08a-IN...|   Y   |    N     |ACCEPTABLE|
+        [BR-DE-TMP-32] Eine Rechnung sollte zur Angabe des |
+|CE_ubl.xml                                                  |       |          |          |Liefer-/Leistungsdatums entweder BT-72 "Actual delivery date|
+|                                                            |       |          |          |", BG-14 "Invoicing period" oder in jeder Rechnungspositi...|
+|/Users/ashutosh/einvoice-mcp-bench/corpus/valid/01.09a-IN...|   Y   |    N     |ACCEPTABLE|
+        [BR-DE-TMP-32] Eine Rechnung sollte zur Angabe des |
+|CE_ubl.xml                                                  |       |          |          |Liefer-/Leistungsdatums entweder BT-72 "Actual delivery date|
+|                                                            |       |          |          |", BG-14 "Invoicing period" oder in jeder Rechnungspositi...|
+|/Users/ashutosh/einvoice-mcp-bench/corpus/valid/01.10a-IN...|   Y   |    N     |ACCEPTABLE|
+        [BR-DE-TMP-32] Eine Rechnung sollte zur Angabe des |
+|CE_ubl.xml                                                  |       |          |          |Liefer-/Leistungsdatums entweder BT-72 "Actual delivery date|
+|                                                            |       |          |          |", BG-14 "Invoicing period" oder in jeder Rechnungspositi...|
+|/Users/ashutosh/einvoice-mcp-bench/corpus/valid/01.11a-IN...|   Y   |    N     |ACCEPTABLE|
+        [BR-DE-TMP-32] Eine Rechnung sollte zur Angabe des |
+|CE_ubl.xml                                                  |       |          |          |Liefer-/Leistungsdatums entweder BT-72 "Actual delivery date|
+|                                                            |       |          |          |", BG-14 "Invoicing period" oder in jeder Rechnungspositi...|
+|/Users/ashutosh/einvoice-mcp-bench/corpus/valid/01.12a-IN...|   Y   |    N     |ACCEPTABLE|
+        [BR-DE-TMP-32] Eine Rechnung sollte zur Angabe des |
+|CE_ubl.xml                                                  |       |          |          |Liefer-/Leistungsdatums entweder BT-72 "Actual delivery date|
+|                                                            |       |          |          |", BG-14 "Invoicing period" oder in jeder Rechnungspositi...|
+|/Users/ashutosh/einvoice-mcp-bench/corpus/valid/01.13a-IN...|   Y   |    N     |ACCEPTABLE|
+        [BR-DE-TMP-32] Eine Rechnung sollte zur Angabe des |
+|CE_ubl.xml                                                  |       |          |          |Liefer-/Leistungsdatums entweder BT-72 "Actual delivery date|
+|                                                            |       |          |          |", BG-14 "Invoicing period" oder in jeder Rechnungspositi...|
+|/Users/ashutosh/einvoice-mcp-bench/corpus/valid/01.14a-IN...|   Y   |    Y     |ACCEPTABLE|                                                            |
+|CE_ubl.xml                                                  |       |          |          |                                                            |
+|/Users/ashutosh/einvoice-mcp-bench/corpus/valid/01.15a-IN...|   Y   |    N     |ACCEPTABLE|
+        [BR-DE-TMP-32] Eine Rechnung sollte zur Angabe des |
+|CE_ubl.xml                                                  |       |          |          |Liefer-/Leistungsdatums entweder BT-72 "Actual delivery date|
+|                                                            |       |          |          |", BG-14 "Invoicing period" oder in jeder Rechnungspositi...|
+|/Users/ashutosh/einvoice-mcp-bench/corpus/valid/01.17a-IN...|   Y   |    N     |ACCEPTABLE|
+        [BR-DE-TMP-32] Eine Rechnung sollte zur Angabe des |
+|CE_ubl.xml                                                  |       |          |          |Liefer-/Leistungsdatums entweder BT-72 "Actual delivery date|
+|                                                            |       |          |          |", BG-14 "Invoicing period" oder in jeder Rechnungspositi...|
+|/Users/ashutosh/einvoice-mcp-bench/corpus/valid/01.18a-IN...|   Y   |    Y     |ACCEPTABLE|                                                            |
+|CE_ubl.xml                                                  |       |          |          |                                                            |
+|/Users/ashutosh/einvoice-mcp-bench/corpus/valid/01.19a-IN...|   Y   |    Y     |ACCEPTABLE|                                                            |
+|CE_ubl.xml                                                  |       |          |          |                                                            |
+|/Users/ashutosh/einvoice-mcp-bench/corpus/valid/01.20a-IN...|   Y   |    Y     |ACCEPTABLE|                                                            |
+|CE_ubl.xml                                                  |       |          |          |                                                            |
+|/Users/ashutosh/einvoice-mcp-bench/corpus/valid/01.21a-IN...|   Y   |    Y     |ACCEPTABLE|                                                            |
+|CE_ubl.xml                                                  |       |          |          |                                                            |
+|/Users/ashutosh/einvoice-mcp-bench/corpus/valid/02.01a-IN...|   Y   |    Y     |ACCEPTABLE|                                                            |
+|CE_ubl.xml                                                  |       |          |          |                                                            |
+|/Users/ashutosh/einvoice-mcp-bench/corpus/valid/02.01a-cv...|   Y   |    N     |ACCEPTABLE|[BR-CL-13]-Item classification identifier identification sch|
+|NVOICE_ubl.xml                                              |       |          |          |eme identifier MUST be
+      coded using one of the UNTDID 7|
+|                                                            |       |          |          |143 list.                                                   |
+|/Users/ashutosh/einvoice-mcp-bench/corpus/valid/02.02a-IN...|   Y   |    Y     |ACCEPTABLE|                                                            |
+|CE_ubl.xml                                                  |       |          |          |                                                            |
+|/Users/ashutosh/einvoice-mcp-bench/corpus/valid/02.03a-IN...|   Y   |    Y     |ACCEPTABLE|                                                            |
+|CE_ubl.xml                                                  |       |          |          |                                                            |
+|/Users/ashutosh/einvoice-mcp-bench/corpus/valid/02.04a-IN...|   Y   |    Y     |ACCEPTABLE|                                                            |
+|CE_ubl.xml                                                  |       |          |          |                                                            |
+|/Users/ashutosh/einvoice-mcp-bench/corpus/valid/02.05a-IN...|   Y   |    N     |ACCEPTABLE|
+        [BR-DE-TMP-32] Eine Rechnung sollte zur Angabe des |
+|CE_ubl.xml                                                  |       |          |          |Liefer-/Leistungsdatums entweder BT-72 "Actual delivery date|
+|                                                            |       |          |          |", BG-14 "Invoicing period" oder in jeder Rechnungspositi...|
+|/Users/ashutosh/einvoice-mcp-bench/corpus/valid/02.06a-IN...|   Y   |    N     |ACCEPTABLE|
+        [BR-DE-TMP-32] Eine Rechnung sollte zur Angabe des |
+|CE_ubl.xml                                                  |       |          |          |Liefer-/Leistungsdatums entweder BT-72 "Actual delivery date|
+|                                                            |       |          |          |", BG-14 "Invoicing period" oder in jeder Rechnungspositi...|
+|/Users/ashutosh/einvoice-mcp-bench/corpus/valid/03.01a-IN...|   Y   |    Y     |ACCEPTABLE|                                                            |
+|CE_ubl.xml                                                  |       |          |          |                                                            |
+|/Users/ashutosh/einvoice-mcp-bench/corpus/valid/03.02a-IN...|   Y   |    N     |ACCEPTABLE|
+        [BR-DE-TMP-32] Eine Rechnung sollte zur Angabe des |
+|CE_ubl.xml                                                  |       |          |          |Liefer-/Leistungsdatums entweder BT-72 "Actual delivery date|
+|                                                            |       |          |          |", BG-14 "Invoicing period" oder in jeder Rechnungspositi...|
+|/Users/ashutosh/einvoice-mcp-bench/corpus/valid/03.03a-IN...|   Y   |    N     |ACCEPTABLE|
+        [BR-DE-TMP-32] Eine Rechnung sollte zur Angabe des |
+|CE_ubl.xml                                                  |       |          |          |Liefer-/Leistungsdatums entweder BT-72 "Actual delivery date|
+|                                                            |       |          |          |", BG-14 "Invoicing period" oder in jeder Rechnungspositi...|
+|/Users/ashutosh/einvoice-mcp-bench/corpus/valid/03.04a-IN...|   Y   |    Y     |ACCEPTABLE|                                                            |
+|CE_ubl.xml                                                  |       |          |          |                                                            |
+|/Users/ashutosh/einvoice-mcp-bench/corpus/valid/03.05a-IN...|   Y   |    Y     |ACCEPTABLE|                                                            |
+|CE_ubl.xml                                                  |       |          |          |                                                            |
+|/Users/ashutosh/einvoice-mcp-bench/corpus/valid/03.06a-IN...|   Y   |    Y     |ACCEPTABLE|                                                            |
+|CE_ubl.xml                                                  |       |          |          |                                                            |
+|/Users/ashutosh/einvoice-mcp-bench/corpus/valid/03.07a-IN...|   Y   |    Y     |ACCEPTABLE|                                                            |
+|CE_ubl.xml                                                  |       |          |          |                                                            |
+|/Users/ashutosh/einvoice-mcp-bench/corpus/valid/04.01a-IN...|   Y   |    N     |ACCEPTABLE|[UBL-CR-646]-A UBL invoice should not include the InvoiceLin|
+|CE_ubl.xml                                                  |       |          |          |e SubInvoiceLine                                            |
+|/Users/ashutosh/einvoice-mcp-bench/corpus/valid/04.02a-IN...|   Y   |    N     |ACCEPTABLE|[UBL-CR-646]-A UBL invoice should not include the InvoiceLin|
+|CE_ubl.xml                                                  |       |          |          |e SubInvoiceLine                                            |
+|/Users/ashutosh/einvoice-mcp-bench/corpus/valid/04.03a-IN...|   Y   |    N     |ACCEPTABLE|[UBL-CR-646]-A UBL invoice should not include the InvoiceLin|
+|CE_ubl.xml                                                  |       |          |          |e SubInvoiceLine                                            |
+|/Users/ashutosh/einvoice-mcp-bench/corpus/valid/04.04a-IN...|   Y   |    N     |ACCEPTABLE|[UBL-CR-646]-A UBL invoice should not include the InvoiceLin|
+|CE_ubl.xml                                                  |       |          |          |e SubInvoiceLine;
+        [BR-DE-TMP-32] Eine Rechnung sollt|
+|                                                            |       |          |          |e zur Angabe des Liefer-/Leistungsdatums entweder BT-72 "...|
+|/Users/ashutosh/einvoice-mcp-bench/corpus/valid/05.01a-IN...|   Y   |    N     |ACCEPTABLE|[BR-CO-16]-Amount due for payment (BT-115) = Invoice total a|
+|CE_ubl.xml                                                  |       |          |          |mount with VAT (BT-112) -Paid amount (BT-113) +Rounding amou|
+|                                                            |       |          |          |nt (BT-114).;[UBL-CR-470]-A UBL invoice should not includ...|
+--------------------------------------------------------------------------------------------------------------------------------------------------------
+Acceptable:  45  Rejected:  0
+
+
+##############################
+#   Validation successful!   #
+##############################
