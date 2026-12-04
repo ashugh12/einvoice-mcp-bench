@@ -1,0 +1,36 @@
+{
+  "case": "broken/04.02a-INVOICE_ubl__remove_payment_means.xml",
+  "ok": true,
+  "ms": 1738.1,
+  "raw": {
+    "meta": null,
+    "content": [
+      {
+        "type": "text",
+        "text": "{\"is_valid\":true,\"profile\":\"EN_16931\",\"syntax\":\"UBL\",\"error_count\":0,\"warning_count\":1,\"errors\":[],\"warnings\":[{\"severity\":\"warning\",\"rule_id\":\"UBL-CR-646\",\"location\":\"/Q{urn:oasis:names:specification:ubl:schema:xsd:Invoice-2}Invoice[1]\",\"text\":\"[UBL-CR-646]-A UBL invoice should not include the InvoiceLine SubInvoiceLine\",\"source\":\"en16931_ubl\"}],\"validator_used\":\"local_schematron\"}",
+        "annotations": null,
+        "meta": null
+      }
+    ],
+    "structured_content": {
+      "is_valid": true,
+      "profile": "EN_16931",
+      "syntax": "UBL",
+      "error_count": 0,
+      "warning_count": 1,
+      "errors": [],
+      "warnings": [
+        {
+          "severity": "warning",
+          "rule_id": "UBL-CR-646",
+          "location": "/Q{urn:oasis:names:specification:ubl:schema:xsd:Invoice-2}Invoice[1]",
+          "text": "[UBL-CR-646]-A UBL invoice should not include the InvoiceLine SubInvoiceLine",
+          "source": "en16931_ubl"
+        }
+      ],
+      "validator_used": "local_schematron"
+    },
+    "is_error": false,
+    "result_type": "complete"
+  }
+}

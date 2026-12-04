@@ -1,0 +1,36 @@
+{
+  "case": "broken/01.03a-INVOICE_ubl__unclosed_tag.xml",
+  "ok": true,
+  "ms": 1890.4,
+  "raw": {
+    "meta": null,
+    "content": [
+      {
+        "type": "text",
+        "text": "{\"is_valid\":false,\"profile\":\"EN_16931\",\"syntax\":\"CII\",\"error_count\":1,\"warning_count\":0,\"errors\":[{\"severity\":\"error\",\"rule_id\":\"XML-PARSE\",\"location\":\"/\",\"text\":\" SXXP0003   Error reported by XML parser: XML document structures must start and end within the same entity.\",\"source\":\"en16931_cii\"}],\"warnings\":[],\"validator_used\":\"local_schematron\"}",
+        "annotations": null,
+        "meta": null
+      }
+    ],
+    "structured_content": {
+      "is_valid": false,
+      "profile": "EN_16931",
+      "syntax": "CII",
+      "error_count": 1,
+      "warning_count": 0,
+      "errors": [
+        {
+          "severity": "error",
+          "rule_id": "XML-PARSE",
+          "location": "/",
+          "text": " SXXP0003   Error reported by XML parser: XML document structures must start and end within the same entity.",
+          "source": "en16931_cii"
+        }
+      ],
+      "warnings": [],
+      "validator_used": "local_schematron"
+    },
+    "is_error": false,
+    "result_type": "complete"
+  }
+}

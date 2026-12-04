@@ -1,0 +1,51 @@
+{
+  "case": "broken/04.04a-INVOICE_ubl__gross_mismatch.xml",
+  "ok": true,
+  "ms": 1429.4,
+  "raw": {
+    "meta": null,
+    "content": [
+      {
+        "type": "text",
+        "text": "{\"is_valid\":false,\"profile\":\"EN_16931\",\"syntax\":\"UBL\",\"error_count\":2,\"warning_count\":1,\"errors\":[{\"severity\":\"fatal\",\"rule_id\":\"BR-CO-15\",\"location\":\"/Q{urn:oasis:names:specification:ubl:schema:xsd:Invoice-2}Invoice[1]\",\"text\":\"[BR-CO-15]-Invoice total amount with VAT (BT-112) = Invoice total amount without VAT (BT-109) + Invoice total VAT amount (BT-110).\",\"source\":\"en16931_ubl\"},{\"severity\":\"fatal\",\"rule_id\":\"BR-CO-16\",\"location\":\"/Q{urn:oasis:names:specification:ubl:schema:xsd:Invoice-2}Invoice[1]/Q{urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2}LegalMonetaryTotal[1]\",\"text\":\"[BR-CO-16]-Amount due for payment (BT-115) = Invoice total amount with VAT (BT-112) -Paid amount (BT-113) +Rounding amount (BT-114).\",\"source\":\"en16931_ubl\"}],\"warnings\":[{\"severity\":\"warning\",\"rule_id\":\"UBL-CR-646\",\"location\":\"/Q{urn:oasis:names:specification:ubl:schema:xsd:Invoice-2}Invoice[1]\",\"text\":\"[UBL-CR-646]-A UBL invoice should not include the InvoiceLine SubInvoiceLine\",\"source\":\"en16931_ubl\"}],\"validator_used\":\"local_schematron\"}",
+        "annotations": null,
+        "meta": null
+      }
+    ],
+    "structured_content": {
+      "is_valid": false,
+      "profile": "EN_16931",
+      "syntax": "UBL",
+      "error_count": 2,
+      "warning_count": 1,
+      "errors": [
+        {
+          "severity": "fatal",
+          "rule_id": "BR-CO-15",
+          "location": "/Q{urn:oasis:names:specification:ubl:schema:xsd:Invoice-2}Invoice[1]",
+          "text": "[BR-CO-15]-Invoice total amount with VAT (BT-112) = Invoice total amount without VAT (BT-109) + Invoice total VAT amount (BT-110).",
+          "source": "en16931_ubl"
+        },
+        {
+          "severity": "fatal",
+          "rule_id": "BR-CO-16",
+          "location": "/Q{urn:oasis:names:specification:ubl:schema:xsd:Invoice-2}Invoice[1]/Q{urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2}LegalMonetaryTotal[1]",
+          "text": "[BR-CO-16]-Amount due for payment (BT-115) = Invoice total amount with VAT (BT-112) -Paid amount (BT-113) +Rounding amount (BT-114).",
+          "source": "en16931_ubl"
+        }
+      ],
+      "warnings": [
+        {
+          "severity": "warning",
+          "rule_id": "UBL-CR-646",
+          "location": "/Q{urn:oasis:names:specification:ubl:schema:xsd:Invoice-2}Invoice[1]",
+          "text": "[UBL-CR-646]-A UBL invoice should not include the InvoiceLine SubInvoiceLine",
+          "source": "en16931_ubl"
+        }
+      ],
+      "validator_used": "local_schematron"
+    },
+    "is_error": false,
+    "result_type": "complete"
+  }
+}

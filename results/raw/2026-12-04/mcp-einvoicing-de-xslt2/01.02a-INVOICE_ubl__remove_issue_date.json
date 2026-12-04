@@ -1,0 +1,36 @@
+{
+  "case": "broken/01.02a-INVOICE_ubl__remove_issue_date.xml",
+  "ok": true,
+  "ms": 998.5,
+  "raw": {
+    "meta": null,
+    "content": [
+      {
+        "type": "text",
+        "text": "{\"is_valid\":false,\"profile\":\"XRECHNUNG\",\"syntax\":\"UBL\",\"error_count\":1,\"warning_count\":0,\"errors\":[{\"severity\":\"fatal\",\"rule_id\":\"BR-03\",\"location\":\"/Q{urn:oasis:names:specification:ubl:schema:xsd:Invoice-2}Invoice[1]\",\"text\":\"[BR-03]-An Invoice shall have an Invoice issue date (BT-2).\",\"source\":\"en16931_ubl\"}],\"warnings\":[],\"validator_used\":\"local_schematron\"}",
+        "annotations": null,
+        "meta": null
+      }
+    ],
+    "structured_content": {
+      "is_valid": false,
+      "profile": "XRECHNUNG",
+      "syntax": "UBL",
+      "error_count": 1,
+      "warning_count": 0,
+      "errors": [
+        {
+          "severity": "fatal",
+          "rule_id": "BR-03",
+          "location": "/Q{urn:oasis:names:specification:ubl:schema:xsd:Invoice-2}Invoice[1]",
+          "text": "[BR-03]-An Invoice shall have an Invoice issue date (BT-2).",
+          "source": "en16931_ubl"
+        }
+      ],
+      "warnings": [],
+      "validator_used": "local_schematron"
+    },
+    "is_error": false,
+    "result_type": "complete"
+  }
+}

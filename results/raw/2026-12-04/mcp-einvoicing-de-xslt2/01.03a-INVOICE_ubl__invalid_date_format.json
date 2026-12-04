@@ -1,0 +1,43 @@
+{
+  "case": "broken/01.03a-INVOICE_ubl__invalid_date_format.xml",
+  "ok": true,
+  "ms": 1632.2,
+  "raw": {
+    "meta": null,
+    "content": [
+      {
+        "type": "text",
+        "text": "{\"is_valid\":true,\"profile\":\"XRECHNUNG\",\"syntax\":\"UBL\",\"error_count\":0,\"warning_count\":2,\"errors\":[],\"warnings\":[{\"severity\":\"information\",\"rule_id\":\"BR-DE-TMP-32\",\"location\":\"/Q{urn:oasis:names:specification:ubl:schema:xsd:Invoice-2}Invoice[1]\",\"text\":\"[BR-DE-TMP-32] Eine Rechnung sollte zur Angabe des Liefer-/Leistungsdatums entweder BT-72 \\\"Actual delivery date\\\", BG-14 \\\"Invoicing period\\\" oder in jeder Rechnungsposition BG-26 \\\"Invoice line period\\\" enthalten.\",\"source\":\"xrechnung_ubl\"},{\"severity\":\"warning\",\"rule_id\":\"BR-TMP-6\",\"location\":\"/Q{urn:oasis:names:specification:ubl:schema:xsd:Invoice-2}Invoice[1]/Q{urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2}IssueDate[1]\",\"text\":\"[BR-TMP-6] Datumsangaben in UBL müssen im Format JJJJ-MM-TT (YYYY-MM-DD) übermittelt werden.\",\"source\":\"xrechnung_ubl\"}],\"validator_used\":\"local_schematron\"}",
+        "annotations": null,
+        "meta": null
+      }
+    ],
+    "structured_content": {
+      "is_valid": true,
+      "profile": "XRECHNUNG",
+      "syntax": "UBL",
+      "error_count": 0,
+      "warning_count": 2,
+      "errors": [],
+      "warnings": [
+        {
+          "severity": "information",
+          "rule_id": "BR-DE-TMP-32",
+          "location": "/Q{urn:oasis:names:specification:ubl:schema:xsd:Invoice-2}Invoice[1]",
+          "text": "[BR-DE-TMP-32] Eine Rechnung sollte zur Angabe des Liefer-/Leistungsdatums entweder BT-72 \"Actual delivery date\", BG-14 \"Invoicing period\" oder in jeder Rechnungsposition BG-26 \"Invoice line period\" enthalten.",
+          "source": "xrechnung_ubl"
+        },
+        {
+          "severity": "warning",
+          "rule_id": "BR-TMP-6",
+          "location": "/Q{urn:oasis:names:specification:ubl:schema:xsd:Invoice-2}Invoice[1]/Q{urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2}IssueDate[1]",
+          "text": "[BR-TMP-6] Datumsangaben in UBL müssen im Format JJJJ-MM-TT (YYYY-MM-DD) übermittelt werden.",
+          "source": "xrechnung_ubl"
+        }
+      ],
+      "validator_used": "local_schematron"
+    },
+    "is_error": false,
+    "result_type": "complete"
+  }
+}

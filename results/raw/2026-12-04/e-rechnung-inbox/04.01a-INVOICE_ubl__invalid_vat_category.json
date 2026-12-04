@@ -1,0 +1,19 @@
+{
+  "case": "broken/04.01a-INVOICE_ubl__invalid_vat_category.xml",
+  "ok": true,
+  "ms": 29.0,
+  "raw": {
+    "meta": null,
+    "content": [
+      {
+        "type": "text",
+        "text": "{\n  \"status\": \"invalid\",\n  \"score\": 55,\n  \"issueCount\": 3,\n  \"issues\": [\n    {\n      \"id\": \"d1adffa2-9f54-424b-820f-2169aba81625\",\n      \"severity\": \"warning\",\n      \"code\": \"prepaid_amount_present\",\n      \"field\": \"grossAmount\",\n      \"message\": \"Die Rechnung weist eine Anzahlung aus. Gebucht wird der Rechnungsbetrag brutto; die Anzahlung bitte manuell verrechnen.\"\n    },\n    {\n      \"id\": \"74158da0-e283-41f7-9ce2-b3a258be3e2c\",\n      \"severity\": \"warning\",\n      \"code\": \"line_total_mismatch\",\n      \"field\": \"netAmount\",\n      \"message\": \"Die Summe der Positionen weicht vom erkannten Nettobetrag ab. Bitte manuell prüfen.\"\n    },\n    {\n      \"id\": \"8a6260a6-fa94-42b5-a48f-d709f82cf50f\",\n      \"severity\": \"invalid\",\n      \"code\": \"unsupported_xrechnung_profile\",\n      \"field\": \"customizationId\",\n      \"message\": \"Die XRechnung verwendet keine von KoSIT unterstützte Standard-XRechnung-3.0/4.0-Profil-URN.\"\n    }\n  ],\n  \"parsed\": {\n    \"invoiceNumber\": \"12345\",\n    \"invoiceDate\": \"2019-05-15\",\n    \"senderName\": \"M. Meier Handwerk GbR\",\n    \"buyerName\": \"Beispielkunde\",\n    \"currency\": \"EUR\",\n    \"grossAmount\": 14918.84,\n    \"customizationId\": \"urn:cen.eu:en16931:2017#compliant#urn:xeinkauf.de:kosit:xrechnung_3.0#conformant#urn:xeinkauf.de:kosit:extension:xrechnung_3.0\",\n    \"specificationId\": \"urn:fdc:peppol.eu:2017:poacc:billing:01:1.0\"\n  }\n}",
+        "annotations": null,
+        "meta": null
+      }
+    ],
+    "structured_content": null,
+    "is_error": false,
+    "result_type": "complete"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "case": "broken/01.03a-INVOICE_ubl__vat_total_mismatch.xml",
+  "ok": true,
+  "ms": 8.0,
+  "raw": {
+    "meta": null,
+    "content": [
+      {
+        "type": "text",
+        "text": "{\n  \"status\": \"warning\",\n  \"score\": 90,\n  \"issueCount\": 1,\n  \"issues\": [\n    {\n      \"id\": \"2e7b8f7b-0859-4bce-b154-9bbd43f19157\",\n      \"severity\": \"warning\",\n      \"code\": \"gross_total_mismatch\",\n      \"field\": \"grossAmount\",\n      \"message\": \"Netto + Umsatzsteuer entspricht nicht dem Rechnungsbetrag brutto. Bitte manuell prüfen.\"\n    }\n  ],\n  \"parsed\": {\n    \"invoiceNumber\": \"RR123456\",\n    \"invoiceDate\": \"2016-06-24\",\n    \"senderName\": \"[Seller name]\",\n    \"buyerName\": \"[Buyer name]\",\n    \"currency\": \"EUR\",\n    \"grossAmount\": 182.2,\n    \"customizationId\": \"urn:cen.eu:en16931:2017#compliant#urn:xeinkauf.de:kosit:xrechnung_3.0\",\n    \"specificationId\": \"urn:fdc:peppol.eu:2017:poacc:billing:01:1.0\"\n  }\n}",
+        "annotations": null,
+        "meta": null
+      }
+    ],
+    "structured_content": null,
+    "is_error": false,
+    "result_type": "complete"
+  }
+}

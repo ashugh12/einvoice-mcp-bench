@@ -1,0 +1,19 @@
+{
+  "case": "broken/01.04a-INVOICE_ubl__invalid_country.xml",
+  "ok": true,
+  "ms": 7.1,
+  "raw": {
+    "meta": null,
+    "content": [
+      {
+        "type": "text",
+        "text": "{\n  \"status\": \"valid\",\n  \"score\": 100,\n  \"issueCount\": 0,\n  \"issues\": [],\n  \"parsed\": {\n    \"invoiceNumber\": \"1234/78/901\",\n    \"invoiceDate\": \"2016-06-16\",\n    \"senderName\": \"[Seller name]\",\n    \"buyerName\": \"[Buyer name]\",\n    \"currency\": \"EUR\",\n    \"grossAmount\": 120,\n    \"customizationId\": \"urn:cen.eu:en16931:2017#compliant#urn:xeinkauf.de:kosit:xrechnung_3.0\",\n    \"specificationId\": \"urn:fdc:peppol.eu:2017:poacc:billing:01:1.0\"\n  }\n}",
+        "annotations": null,
+        "meta": null
+      }
+    ],
+    "structured_content": null,
+    "is_error": false,
+    "result_type": "complete"
+  }
+}

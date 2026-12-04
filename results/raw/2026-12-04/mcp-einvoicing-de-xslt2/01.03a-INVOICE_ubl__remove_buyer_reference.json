@@ -1,0 +1,44 @@
+{
+  "case": "broken/01.03a-INVOICE_ubl__remove_buyer_reference.xml",
+  "ok": true,
+  "ms": 1202.1,
+  "raw": {
+    "meta": null,
+    "content": [
+      {
+        "type": "text",
+        "text": "{\"is_valid\":false,\"profile\":\"XRECHNUNG\",\"syntax\":\"UBL\",\"error_count\":1,\"warning_count\":1,\"errors\":[{\"severity\":\"fatal\",\"rule_id\":\"BR-DE-15\",\"location\":\"/Q{urn:oasis:names:specification:ubl:schema:xsd:Invoice-2}Invoice[1]\",\"text\":\"[BR-DE-15] Das Element \\\"Buyer reference\\\" (BT-10) muss übermittelt werden.\",\"source\":\"xrechnung_ubl\"}],\"warnings\":[{\"severity\":\"information\",\"rule_id\":\"BR-DE-TMP-32\",\"location\":\"/Q{urn:oasis:names:specification:ubl:schema:xsd:Invoice-2}Invoice[1]\",\"text\":\"[BR-DE-TMP-32] Eine Rechnung sollte zur Angabe des Liefer-/Leistungsdatums entweder BT-72 \\\"Actual delivery date\\\", BG-14 \\\"Invoicing period\\\" oder in jeder Rechnungsposition BG-26 \\\"Invoice line period\\\" enthalten.\",\"source\":\"xrechnung_ubl\"}],\"validator_used\":\"local_schematron\"}",
+        "annotations": null,
+        "meta": null
+      }
+    ],
+    "structured_content": {
+      "is_valid": false,
+      "profile": "XRECHNUNG",
+      "syntax": "UBL",
+      "error_count": 1,
+      "warning_count": 1,
+      "errors": [
+        {
+          "severity": "fatal",
+          "rule_id": "BR-DE-15",
+          "location": "/Q{urn:oasis:names:specification:ubl:schema:xsd:Invoice-2}Invoice[1]",
+          "text": "[BR-DE-15] Das Element \"Buyer reference\" (BT-10) muss übermittelt werden.",
+          "source": "xrechnung_ubl"
+        }
+      ],
+      "warnings": [
+        {
+          "severity": "information",
+          "rule_id": "BR-DE-TMP-32",
+          "location": "/Q{urn:oasis:names:specification:ubl:schema:xsd:Invoice-2}Invoice[1]",
+          "text": "[BR-DE-TMP-32] Eine Rechnung sollte zur Angabe des Liefer-/Leistungsdatums entweder BT-72 \"Actual delivery date\", BG-14 \"Invoicing period\" oder in jeder Rechnungsposition BG-26 \"Invoice line period\" enthalten.",
+          "source": "xrechnung_ubl"
+        }
+      ],
+      "validator_used": "local_schematron"
+    },
+    "is_error": false,
+    "result_type": "complete"
+  }
+}

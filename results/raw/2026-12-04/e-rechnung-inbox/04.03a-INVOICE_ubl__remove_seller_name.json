@@ -1,0 +1,19 @@
+{
+  "case": "broken/04.03a-INVOICE_ubl__remove_seller_name.xml",
+  "ok": true,
+  "ms": 70.6,
+  "raw": {
+    "meta": null,
+    "content": [
+      {
+        "type": "text",
+        "text": "{\n  \"status\": \"invalid\",\n  \"score\": 55,\n  \"issueCount\": 3,\n  \"issues\": [\n    {\n      \"id\": \"d190352b-98f4-40e1-b190-97ef84501dc6\",\n      \"severity\": \"warning\",\n      \"code\": \"prepaid_amount_present\",\n      \"field\": \"grossAmount\",\n      \"message\": \"Die Rechnung weist eine Anzahlung aus. Gebucht wird der Rechnungsbetrag brutto; die Anzahlung bitte manuell verrechnen.\"\n    },\n    {\n      \"id\": \"99d6f8c7-099b-4cb3-803a-2e927fb2e3cf\",\n      \"severity\": \"warning\",\n      \"code\": \"line_total_mismatch\",\n      \"field\": \"netAmount\",\n      \"message\": \"Die Summe der Positionen weicht vom erkannten Nettobetrag ab. Bitte manuell prüfen.\"\n    },\n    {\n      \"id\": \"3490fcc5-d44f-4d13-8d10-918bb570405d\",\n      \"severity\": \"invalid\",\n      \"code\": \"unsupported_xrechnung_profile\",\n      \"field\": \"customizationId\",\n      \"message\": \"Die XRechnung verwendet keine von KoSIT unterstützte Standard-XRechnung-3.0/4.0-Profil-URN.\"\n    }\n  ],\n  \"parsed\": {\n    \"invoiceNumber\": \"12345\",\n    \"invoiceDate\": \"2019-05-15\",\n    \"senderName\": \"M. Meier\",\n    \"buyerName\": \"Beispielkunde\",\n    \"currency\": \"EUR\",\n    \"grossAmount\": 24108422.99,\n    \"customizationId\": \"urn:cen.eu:en16931:2017#compliant#urn:xeinkauf.de:kosit:xrechnung_3.0#conformant#urn:xeinkauf.de:kosit:extension:xrechnung_3.0\",\n    \"specificationId\": \"urn:fdc:peppol.eu:2017:poacc:billing:01:1.0\"\n  }\n}",
+        "annotations": null,
+        "meta": null
+      }
+    ],
+    "structured_content": null,
+    "is_error": false,
+    "result_type": "complete"
+  }
+}

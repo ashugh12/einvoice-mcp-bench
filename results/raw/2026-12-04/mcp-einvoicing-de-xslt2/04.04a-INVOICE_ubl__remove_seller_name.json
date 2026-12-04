@@ -1,0 +1,44 @@
+{
+  "case": "broken/04.04a-INVOICE_ubl__remove_seller_name.xml",
+  "ok": true,
+  "ms": 1136.8,
+  "raw": {
+    "meta": null,
+    "content": [
+      {
+        "type": "text",
+        "text": "{\"is_valid\":false,\"profile\":\"EN_16931\",\"syntax\":\"UBL\",\"error_count\":1,\"warning_count\":1,\"errors\":[{\"severity\":\"fatal\",\"rule_id\":\"BR-06\",\"location\":\"/Q{urn:oasis:names:specification:ubl:schema:xsd:Invoice-2}Invoice[1]\",\"text\":\"[BR-06]-An Invoice shall contain the Seller name (BT-27).\",\"source\":\"en16931_ubl\"}],\"warnings\":[{\"severity\":\"warning\",\"rule_id\":\"UBL-CR-646\",\"location\":\"/Q{urn:oasis:names:specification:ubl:schema:xsd:Invoice-2}Invoice[1]\",\"text\":\"[UBL-CR-646]-A UBL invoice should not include the InvoiceLine SubInvoiceLine\",\"source\":\"en16931_ubl\"}],\"validator_used\":\"local_schematron\"}",
+        "annotations": null,
+        "meta": null
+      }
+    ],
+    "structured_content": {
+      "is_valid": false,
+      "profile": "EN_16931",
+      "syntax": "UBL",
+      "error_count": 1,
+      "warning_count": 1,
+      "errors": [
+        {
+          "severity": "fatal",
+          "rule_id": "BR-06",
+          "location": "/Q{urn:oasis:names:specification:ubl:schema:xsd:Invoice-2}Invoice[1]",
+          "text": "[BR-06]-An Invoice shall contain the Seller name (BT-27).",
+          "source": "en16931_ubl"
+        }
+      ],
+      "warnings": [
+        {
+          "severity": "warning",
+          "rule_id": "UBL-CR-646",
+          "location": "/Q{urn:oasis:names:specification:ubl:schema:xsd:Invoice-2}Invoice[1]",
+          "text": "[UBL-CR-646]-A UBL invoice should not include the InvoiceLine SubInvoiceLine",
+          "source": "en16931_ubl"
+        }
+      ],
+      "validator_used": "local_schematron"
+    },
+    "is_error": false,
+    "result_type": "complete"
+  }
+}

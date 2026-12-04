@@ -1,0 +1,43 @@
+{
+  "date": "2026-12-04",
+  "started": "2026-12-04T06:03:41+00:00",
+  "command": "einvoice-bench run --servers einvoice-mcp-makririch",
+  "commit": "cda2d07",
+  "python": "3.12.9",
+  "subset": "full",
+  "cases": 190,
+  "servers": {
+    "e-rechnung-inbox": {
+      "version": "0.1.2",
+      "command": [
+        "npx",
+        "-y",
+        "@e-rechnung-inbox/xrechnung-mcp@0.1.2"
+      ]
+    },
+    "einvoice-mcp-makririch": {
+      "version": "0.1.5",
+      "command": [
+        "npx",
+        "-y",
+        "einvoice-mcp@0.1.5"
+      ]
+    },
+    "mcp-einvoicing-de": {
+      "version": "0.11.5",
+      "command": [
+        "uvx",
+        "mcp-einvoicing-de==0.11.5"
+      ]
+    },
+    "mcp-einvoicing-de-xslt2": {
+      "version": "0.11.5",
+      "command": [
+        "uvx",
+        "--from",
+        "mcp-einvoicing-de[xslt2]==0.11.5",
+        "mcp-einvoicing-de"
+      ]
+    }
+  }
+}

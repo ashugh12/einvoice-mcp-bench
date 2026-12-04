@@ -1,0 +1,43 @@
+{
+  "case": "broken/01.05a-INVOICE_ubl__remove_buyer_name.xml",
+  "ok": true,
+  "ms": 1518.2,
+  "raw": {
+    "meta": null,
+    "content": [
+      {
+        "type": "text",
+        "text": "{\"is_valid\":false,\"profile\":\"XRECHNUNG\",\"syntax\":\"UBL\",\"error_count\":2,\"warning_count\":0,\"errors\":[{\"severity\":\"fatal\",\"rule_id\":\"BR-07\",\"location\":\"/Q{urn:oasis:names:specification:ubl:schema:xsd:Invoice-2}Invoice[1]\",\"text\":\"[BR-07]-An Invoice shall contain the Buyer name (BT-44).\",\"source\":\"en16931_ubl\"},{\"severity\":\"fatal\",\"rule_id\":\"PEPPOL-EN16931-R008\",\"location\":\"/Q{urn:oasis:names:specification:ubl:schema:xsd:Invoice-2}Invoice[1]/Q{urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2}AccountingCustomerParty[1]/Q{urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2}Party[1]/Q{urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2}PartyLegalEntity[1]\",\"text\":\"[PEPPOL-EN16931-R008]-Document MUST not contain empty elements.\",\"source\":\"xrechnung_ubl\"}],\"warnings\":[],\"validator_used\":\"local_schematron\"}",
+        "annotations": null,
+        "meta": null
+      }
+    ],
+    "structured_content": {
+      "is_valid": false,
+      "profile": "XRECHNUNG",
+      "syntax": "UBL",
+      "error_count": 2,
+      "warning_count": 0,
+      "errors": [
+        {
+          "severity": "fatal",
+          "rule_id": "BR-07",
+          "location": "/Q{urn:oasis:names:specification:ubl:schema:xsd:Invoice-2}Invoice[1]",
+          "text": "[BR-07]-An Invoice shall contain the Buyer name (BT-44).",
+          "source": "en16931_ubl"
+        },
+        {
+          "severity": "fatal",
+          "rule_id": "PEPPOL-EN16931-R008",
+          "location": "/Q{urn:oasis:names:specification:ubl:schema:xsd:Invoice-2}Invoice[1]/Q{urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2}AccountingCustomerParty[1]/Q{urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2}Party[1]/Q{urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2}PartyLegalEntity[1]",
+          "text": "[PEPPOL-EN16931-R008]-Document MUST not contain empty elements.",
+          "source": "xrechnung_ubl"
+        }
+      ],
+      "warnings": [],
+      "validator_used": "local_schematron"
+    },
+    "is_error": false,
+    "result_type": "complete"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "case": "broken/01.05a-INVOICE_ubl__remove_buyer_reference.xml",
+  "ok": true,
+  "ms": 13.2,
+  "raw": {
+    "meta": null,
+    "content": [
+      {
+        "type": "text",
+        "text": "{\n  \"status\": \"valid\",\n  \"score\": 100,\n  \"issueCount\": 0,\n  \"issues\": [],\n  \"parsed\": {\n    \"invoiceNumber\": \"PRG1502112\",\n    \"invoiceDate\": \"2015-04-24\",\n    \"senderName\": \"[Seller name]\",\n    \"buyerName\": \"[Buyer name]\",\n    \"currency\": \"EUR\",\n    \"grossAmount\": 10555.3,\n    \"customizationId\": \"urn:cen.eu:en16931:2017#compliant#urn:xeinkauf.de:kosit:xrechnung_3.0\",\n    \"specificationId\": \"urn:fdc:peppol.eu:2017:poacc:billing:01:1.0\"\n  }\n}",
+        "annotations": null,
+        "meta": null
+      }
+    ],
+    "structured_content": null,
+    "is_error": false,
+    "result_type": "complete"
+  }
+}

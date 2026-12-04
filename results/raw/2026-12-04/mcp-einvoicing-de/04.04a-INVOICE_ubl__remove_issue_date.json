@@ -1,0 +1,36 @@
+{
+  "case": "broken/04.04a-INVOICE_ubl__remove_issue_date.xml",
+  "ok": true,
+  "ms": 56.2,
+  "raw": {
+    "meta": null,
+    "content": [
+      {
+        "type": "text",
+        "text": "{\"is_valid\":false,\"profile\":\"EN_16931\",\"syntax\":\"UBL\",\"error_count\":1,\"warning_count\":0,\"errors\":[{\"severity\":\"error\",\"rule_id\":\"STYLESHEET-XSLT2-BACKEND-MISSING\",\"location\":\"/\",\"text\":\"Schematron stylesheet 'en16931_ubl' requires an XSLT 2.0 backend. Install the optional extra with `pip install mcp-einvoicing-de[xslt2]`, or set use_remote_kosit=True to use the KoSIT cloud validator. Detail: Stylesheet EN16931-UBL-validation.xsl requires XSLT 2.0/3.0 support (Saxon-HE). Install the optional extra with: pip install mcp-einvoicing-core[xslt2]\",\"source\":\"en16931_ubl\"}],\"warnings\":[],\"validator_used\":\"local_schematron\"}",
+        "annotations": null,
+        "meta": null
+      }
+    ],
+    "structured_content": {
+      "is_valid": false,
+      "profile": "EN_16931",
+      "syntax": "UBL",
+      "error_count": 1,
+      "warning_count": 0,
+      "errors": [
+        {
+          "severity": "error",
+          "rule_id": "STYLESHEET-XSLT2-BACKEND-MISSING",
+          "location": "/",
+          "text": "Schematron stylesheet 'en16931_ubl' requires an XSLT 2.0 backend. Install the optional extra with `pip install mcp-einvoicing-de[xslt2]`, or set use_remote_kosit=True to use the KoSIT cloud validator. Detail: Stylesheet EN16931-UBL-validation.xsl requires XSLT 2.0/3.0 support (Saxon-HE). Install the optional extra with: pip install mcp-einvoicing-core[xslt2]",
+          "source": "en16931_ubl"
+        }
+      ],
+      "warnings": [],
+      "validator_used": "local_schematron"
+    },
+    "is_error": false,
+    "result_type": "complete"
+  }
+}

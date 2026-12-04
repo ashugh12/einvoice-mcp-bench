@@ -1,0 +1,19 @@
+{
+  "case": "broken/05.01a-INVOICE_ubl__invalid_currency.xml",
+  "ok": true,
+  "ms": 3.6,
+  "raw": {
+    "meta": null,
+    "content": [
+      {
+        "type": "text",
+        "text": "{\n  \"valid\": false,\n  \"format\": \"xrechnung-3.0.2\",\n  \"syntax\": \"ubl\",\n  \"errors\": [\n    {\n      \"rule\": \"BR-DE-17\",\n      \"level\": \"error\",\n      \"location\": \"/Invoice/AccountingSupplierParty/Party/PartyTaxScheme/CompanyID\",\n      \"message\": \"USt-IdNr. \\\"DE 123456789\\\" hat nicht das korrekte Format (DE + 9 Ziffern)\"\n    }\n  ],\n  \"warnings\": []\n}",
+        "annotations": null,
+        "meta": null
+      }
+    ],
+    "structured_content": null,
+    "is_error": false,
+    "result_type": "complete"
+  }
+}

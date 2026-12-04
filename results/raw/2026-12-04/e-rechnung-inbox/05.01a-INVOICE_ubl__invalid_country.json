@@ -1,0 +1,19 @@
+{
+  "case": "broken/05.01a-INVOICE_ubl__invalid_country.xml",
+  "ok": true,
+  "ms": 8.5,
+  "raw": {
+    "meta": null,
+    "content": [
+      {
+        "type": "text",
+        "text": "{\n  \"status\": \"invalid\",\n  \"score\": 55,\n  \"issueCount\": 2,\n  \"issues\": [\n    {\n      \"id\": \"554bd35d-c40b-4fd1-96f4-b75c8e3ea4de\",\n      \"severity\": \"invalid\",\n      \"code\": \"unsupported_xrechnung_profile\",\n      \"field\": \"customizationId\",\n      \"message\": \"Die XRechnung verwendet keine von KoSIT unterstützte Standard-XRechnung-3.0/4.0-Profil-URN.\"\n    },\n    {\n      \"id\": \"cccf2401-86a4-4336-b9d7-41a1c9c10eed\",\n      \"severity\": \"invalid\",\n      \"code\": \"ubl_amount_due_mismatch\",\n      \"field\": \"grossAmount\",\n      \"message\": \"UBL PayableAmount entspricht nicht TaxInclusiveAmount minus PrepaidAmount plus Rundung.\"\n    }\n  ],\n  \"parsed\": {\n    \"invoiceNumber\": \"123456XX\",\n    \"invoiceDate\": \"2016-04-04\",\n    \"senderName\": \"[Seller name]\",\n    \"buyerName\": \"[Buyer name]\",\n    \"currency\": \"EUR\",\n    \"grossAmount\": 336.9,\n    \"customizationId\": \"urn:cen.eu:en16931:2017#compliant#urn:xeinkauf.de:kosit:xrechnung_3.0#conformant#urn:xeinkauf.de:kosit:extension:xrechnung_3.0\",\n    \"specificationId\": \"urn:fdc:peppol.eu:2017:poacc:billing:01:1.0\"\n  }\n}",
+        "annotations": null,
+        "meta": null
+      }
+    ],
+    "structured_content": null,
+    "is_error": false,
+    "result_type": "complete"
+  }
+}

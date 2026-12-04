@@ -1,0 +1,19 @@
+{
+  "case": "broken/04.01a-INVOICE_ubl__gross_mismatch.xml",
+  "ok": true,
+  "ms": 24.1,
+  "raw": {
+    "meta": null,
+    "content": [
+      {
+        "type": "text",
+        "text": "{\n  \"status\": \"invalid\",\n  \"score\": 55,\n  \"issueCount\": 5,\n  \"issues\": [\n    {\n      \"id\": \"50ff5867-8033-4293-82a7-5e132eb81285\",\n      \"severity\": \"warning\",\n      \"code\": \"prepaid_amount_present\",\n      \"field\": \"grossAmount\",\n      \"message\": \"Die Rechnung weist eine Anzahlung aus. Gebucht wird der Rechnungsbetrag brutto; die Anzahlung bitte manuell verrechnen.\"\n    },\n    {\n      \"id\": \"18fb6b70-ef23-4795-b4f2-3806195971ea\",\n      \"severity\": \"warning\",\n      \"code\": \"line_total_mismatch\",\n      \"field\": \"netAmount\",\n      \"message\": \"Die Summe der Positionen weicht vom erkannten Nettobetrag ab. Bitte manuell prüfen.\"\n    },\n    {\n      \"id\": \"9d61cf0e-cf40-4e58-8c62-ba9a6bba66b9\",\n      \"severity\": \"warning\",\n      \"code\": \"gross_total_mismatch\",\n      \"field\": \"grossAmount\",\n      \"message\": \"Netto + Umsatzsteuer entspricht nicht dem Rechnungsbetrag brutto. Bitte manuell prüfen.\"\n    },\n    {\n      \"id\": \"62f0d8f4-3dd3-41f9-93b8-3ef820546de1\",\n      \"severity\": \"invalid\",\n      \"code\": \"unsupported_xrechnung_profile\",\n      \"field\": \"customizationId\",\n      \"message\": \"Die XRechnung verwendet keine von KoSIT unterstützte Standard-XRechnung-3.0/4.0-Profil-URN.\"\n    },\n    {\n      \"id\": \"a36d5fb0-912c-4fdb-aa5a-404625fdccc1\",\n      \"severity\": \"invalid\",\n      \"code\": \"ubl_amount_due_mismatch\",\n      \"field\": \"grossAmount\",\n      \"message\": \"UBL PayableAmount entspricht nicht TaxInclusiveAmount minus PrepaidAmount plus Rundung.\"\n    }\n  ],\n  \"parsed\": {\n    \"invoiceNumber\": \"12345\",\n    \"invoiceDate\": \"2019-05-15\",\n    \"senderName\": \"M. Meier Handwerk GbR\",\n    \"buyerName\": \"Beispielkunde\",\n    \"currency\": \"EUR\",\n    \"grossAmount\": 14919.84,\n    \"customizationId\": \"urn:cen.eu:en16931:2017#compliant#urn:xeinkauf.de:kosit:xrechnung_3.0#conformant#urn:xeinkauf.de:kosit:extension:xrechnung_3.0\",\n    \"specificationId\": \"urn:fdc:peppol.eu:2017:poacc:billing:01:1.0\"\n  }\n}",
+        "annotations": null,
+        "meta": null
+      }
+    ],
+    "structured_content": null,
+    "is_error": false,
+    "result_type": "complete"
+  }
+}

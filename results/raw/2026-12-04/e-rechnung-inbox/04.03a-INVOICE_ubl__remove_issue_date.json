@@ -1,0 +1,19 @@
+{
+  "case": "broken/04.03a-INVOICE_ubl__remove_issue_date.xml",
+  "ok": true,
+  "ms": 107.0,
+  "raw": {
+    "meta": null,
+    "content": [
+      {
+        "type": "text",
+        "text": "{\n  \"status\": \"invalid\",\n  \"score\": 50,\n  \"issueCount\": 4,\n  \"issues\": [\n    {\n      \"id\": \"df911508-ffbf-450a-b51b-01564d617235\",\n      \"severity\": \"invalid\",\n      \"code\": \"invoice_date_invalid\",\n      \"field\": \"invoiceDate\",\n      \"message\": \"Das Rechnungsdatum (BT-2) fehlt oder ist kein gültiges Kalenderdatum.\"\n    },\n    {\n      \"id\": \"490af89c-b282-4987-a843-4cc0c5d1be81\",\n      \"severity\": \"warning\",\n      \"code\": \"prepaid_amount_present\",\n      \"field\": \"grossAmount\",\n      \"message\": \"Die Rechnung weist eine Anzahlung aus. Gebucht wird der Rechnungsbetrag brutto; die Anzahlung bitte manuell verrechnen.\"\n    },\n    {\n      \"id\": \"ec311f31-7dfb-472c-8773-ae66748dfae2\",\n      \"severity\": \"warning\",\n      \"code\": \"line_total_mismatch\",\n      \"field\": \"netAmount\",\n      \"message\": \"Die Summe der Positionen weicht vom erkannten Nettobetrag ab. Bitte manuell prüfen.\"\n    },\n    {\n      \"id\": \"18e1050d-f67a-4728-92f4-eb10d7ae80b0\",\n      \"severity\": \"invalid\",\n      \"code\": \"unsupported_xrechnung_profile\",\n      \"field\": \"customizationId\",\n      \"message\": \"Die XRechnung verwendet keine von KoSIT unterstützte Standard-XRechnung-3.0/4.0-Profil-URN.\"\n    }\n  ],\n  \"parsed\": {\n    \"invoiceNumber\": \"12345\",\n    \"invoiceDate\": \"\",\n    \"senderName\": \"M. Meier Handwerk GbR\",\n    \"buyerName\": \"Beispielkunde\",\n    \"currency\": \"EUR\",\n    \"grossAmount\": 24108422.99,\n    \"customizationId\": \"urn:cen.eu:en16931:2017#compliant#urn:xeinkauf.de:kosit:xrechnung_3.0#conformant#urn:xeinkauf.de:kosit:extension:xrechnung_3.0\",\n    \"specificationId\": \"urn:fdc:peppol.eu:2017:poacc:billing:01:1.0\"\n  }\n}",
+        "annotations": null,
+        "meta": null
+      }
+    ],
+    "structured_content": null,
+    "is_error": false,
+    "result_type": "complete"
+  }
+}

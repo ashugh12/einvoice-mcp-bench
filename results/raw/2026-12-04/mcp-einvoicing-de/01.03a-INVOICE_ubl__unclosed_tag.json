@@ -1,0 +1,36 @@
+{
+  "case": "broken/01.03a-INVOICE_ubl__unclosed_tag.xml",
+  "ok": true,
+  "ms": 55.5,
+  "raw": {
+    "meta": null,
+    "content": [
+      {
+        "type": "text",
+        "text": "{\"is_valid\":false,\"profile\":\"EN_16931\",\"syntax\":\"CII\",\"error_count\":1,\"warning_count\":0,\"errors\":[{\"severity\":\"error\",\"rule_id\":\"STYLESHEET-XSLT2-BACKEND-MISSING\",\"location\":\"/\",\"text\":\"Schematron stylesheet 'en16931_cii' requires an XSLT 2.0 backend. Install the optional extra with `pip install mcp-einvoicing-de[xslt2]`, or set use_remote_kosit=True to use the KoSIT cloud validator. Detail: Stylesheet FACTUR-X_EN16931.xslt requires XSLT 2.0/3.0 support (Saxon-HE). Install the optional extra with: pip install mcp-einvoicing-core[xslt2]\",\"source\":\"en16931_cii\"}],\"warnings\":[],\"validator_used\":\"local_schematron\"}",
+        "annotations": null,
+        "meta": null
+      }
+    ],
+    "structured_content": {
+      "is_valid": false,
+      "profile": "EN_16931",
+      "syntax": "CII",
+      "error_count": 1,
+      "warning_count": 0,
+      "errors": [
+        {
+          "severity": "error",
+          "rule_id": "STYLESHEET-XSLT2-BACKEND-MISSING",
+          "location": "/",
+          "text": "Schematron stylesheet 'en16931_cii' requires an XSLT 2.0 backend. Install the optional extra with `pip install mcp-einvoicing-de[xslt2]`, or set use_remote_kosit=True to use the KoSIT cloud validator. Detail: Stylesheet FACTUR-X_EN16931.xslt requires XSLT 2.0/3.0 support (Saxon-HE). Install the optional extra with: pip install mcp-einvoicing-core[xslt2]",
+          "source": "en16931_cii"
+        }
+      ],
+      "warnings": [],
+      "validator_used": "local_schematron"
+    },
+    "is_error": false,
+    "result_type": "complete"
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "case": "broken/01.05a-INVOICE_ubl__line_total_mismatch.xml",
+  "ok": true,
+  "ms": 1819.8,
+  "raw": {
+    "meta": null,
+    "content": [
+      {
+        "type": "text",
+        "text": "{\"is_valid\":false,\"profile\":\"XRECHNUNG\",\"syntax\":\"UBL\",\"error_count\":2,\"warning_count\":0,\"errors\":[{\"severity\":\"fatal\",\"rule_id\":\"BR-CO-10\",\"location\":\"/Q{urn:oasis:names:specification:ubl:schema:xsd:Invoice-2}Invoice[1]/Q{urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2}LegalMonetaryTotal[1]\",\"text\":\"[BR-CO-10]-Sum of Invoice line net amount (BT-106) = Σ Invoice line net amount (BT-131).\",\"source\":\"en16931_ubl\"},{\"severity\":\"fatal\",\"rule_id\":\"BR-CO-13\",\"location\":\"/Q{urn:oasis:names:specification:ubl:schema:xsd:Invoice-2}Invoice[1]/Q{urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2}LegalMonetaryTotal[1]\",\"text\":\"[BR-CO-13]-Invoice total amount without VAT (BT-109) = Σ Invoice line net amount (BT-131) - Sum of allowances on document level (BT-107) + Sum of charges on document level (BT-108).\",\"source\":\"en16931_ubl\"}],\"warnings\":[],\"validator_used\":\"local_schematron\"}",
+        "annotations": null,
+        "meta": null
+      }
+    ],
+    "structured_content": {
+      "is_valid": false,
+      "profile": "XRECHNUNG",
+      "syntax": "UBL",
+      "error_count": 2,
+      "warning_count": 0,
+      "errors": [
+        {
+          "severity": "fatal",
+          "rule_id": "BR-CO-10",
+          "location": "/Q{urn:oasis:names:specification:ubl:schema:xsd:Invoice-2}Invoice[1]/Q{urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2}LegalMonetaryTotal[1]",
+          "text": "[BR-CO-10]-Sum of Invoice line net amount (BT-106) = Σ Invoice line net amount (BT-131).",
+          "source": "en16931_ubl"
+        },
+        {
+          "severity": "fatal",
+          "rule_id": "BR-CO-13",
+          "location": "/Q{urn:oasis:names:specification:ubl:schema:xsd:Invoice-2}Invoice[1]/Q{urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2}LegalMonetaryTotal[1]",
+          "text": "[BR-CO-13]-Invoice total amount without VAT (BT-109) = Σ Invoice line net amount (BT-131) - Sum of allowances on document level (BT-107) + Sum of charges on document level (BT-108).",
+          "source": "en16931_ubl"
+        }
+      ],
+      "warnings": [],
+      "validator_used": "local_schematron"
+    },
+    "is_error": false,
+    "result_type": "complete"
+  }
+}

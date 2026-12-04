@@ -1,0 +1,622 @@
+npm error code ETARGET
+npm error notarget No matching version found for einvoice-mcp@1.2.0.
+npm error notarget In most cases you or one of your dependencies are requesting
+npm error notarget a package version that doesn't exist.
+npm error A complete log of this run can be found in: /Users/ashutosh/.npm/_logs/2026-12-04T05_54_28_774Z-debug-0.log
+INFO:mcp_einvoicing_core.base_server:Plugin registered: de
+INFO:mcp_einvoicing_core.base_server:Plugin registered: peppol
+INFO:mcp_einvoicing_core.base_server:Plugin registered: peppol-reporting
+INFO:mcp_einvoicing_core.base_server:Plugin registered: peppol-mls
+INFO:mcp_einvoicing_core.base_server:Plugin registered: en16931-codelists
+INFO:mcp_einvoicing_core.base_server:Starting EInvoicingMCPServer 'mcp-einvoicing-de' with plugins: de, peppol, peppol-reporting, peppol-mls, en16931-codelists
+
+
+╭──────────────────────────────────────────────────────────────────────────────╮
+│                                                                              │
+│                                                                              │
+│                         ▄▀▀ ▄▀█ █▀▀ ▀█▀ █▀▄▀█ █▀▀ █▀█                        │
+│                         █▀  █▀█ ▄▄█  █  █ ▀ █ █▄▄ █▀▀                        │
+│                                                                              │
+│                                                                              │
+│                                                                              │
+│                                FastMCP 4.2.6                                 │
+│                            https://gofastmcp.com                             │
+│                                                                              │
+│                  🖥  Server:      mcp-einvoicing-de, 4.2.6                    │
+│                  🚀 Deploy free: https://horizon.prefect.io                  │
+│                                                                              │
+╰──────────────────────────────────────────────────────────────────────────────╯
+
+
+[12/04/26 11:24:36] INFO     Starting MCP server                transport.py:241
+                             'mcp-einvoicing-de' with transport                 
+                             'stdio'                                            
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Schematron backend unavailable for key=en16931_ubl: Stylesheet EN16931-UBL-validation.xsl requires XSLT 2.0/3.0 support (Saxon-HE). Install the optional extra with: pip install mcp-einvoicing-core[xslt2]
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Schematron backend unavailable for key=xrechnung_ubl: Stylesheet XRechnung-UBL-validation.xsl requires XSLT 2.0/3.0 support (Saxon-HE). Install the optional extra with: pip install mcp-einvoicing-core[xslt2]
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Schematron backend unavailable for key=en16931_ubl: Stylesheet EN16931-UBL-validation.xsl requires XSLT 2.0/3.0 support (Saxon-HE). Install the optional extra with: pip install mcp-einvoicing-core[xslt2]
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Schematron backend unavailable for key=xrechnung_ubl: Stylesheet XRechnung-UBL-validation.xsl requires XSLT 2.0/3.0 support (Saxon-HE). Install the optional extra with: pip install mcp-einvoicing-core[xslt2]
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Schematron backend unavailable for key=en16931_ubl: Stylesheet EN16931-UBL-validation.xsl requires XSLT 2.0/3.0 support (Saxon-HE). Install the optional extra with: pip install mcp-einvoicing-core[xslt2]
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Schematron backend unavailable for key=xrechnung_ubl: Stylesheet XRechnung-UBL-validation.xsl requires XSLT 2.0/3.0 support (Saxon-HE). Install the optional extra with: pip install mcp-einvoicing-core[xslt2]
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Schematron backend unavailable for key=en16931_ubl: Stylesheet EN16931-UBL-validation.xsl requires XSLT 2.0/3.0 support (Saxon-HE). Install the optional extra with: pip install mcp-einvoicing-core[xslt2]
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Schematron backend unavailable for key=xrechnung_ubl: Stylesheet XRechnung-UBL-validation.xsl requires XSLT 2.0/3.0 support (Saxon-HE). Install the optional extra with: pip install mcp-einvoicing-core[xslt2]
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Schematron backend unavailable for key=en16931_ubl: Stylesheet EN16931-UBL-validation.xsl requires XSLT 2.0/3.0 support (Saxon-HE). Install the optional extra with: pip install mcp-einvoicing-core[xslt2]
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Schematron backend unavailable for key=xrechnung_ubl: Stylesheet XRechnung-UBL-validation.xsl requires XSLT 2.0/3.0 support (Saxon-HE). Install the optional extra with: pip install mcp-einvoicing-core[xslt2]
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Schematron backend unavailable for key=en16931_ubl: Stylesheet EN16931-UBL-validation.xsl requires XSLT 2.0/3.0 support (Saxon-HE). Install the optional extra with: pip install mcp-einvoicing-core[xslt2]
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Schematron backend unavailable for key=xrechnung_ubl: Stylesheet XRechnung-UBL-validation.xsl requires XSLT 2.0/3.0 support (Saxon-HE). Install the optional extra with: pip install mcp-einvoicing-core[xslt2]
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Could not auto-detect ZUGFeRD profile; defaulting to EN_16931
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Schematron backend unavailable for key=en16931_ubl: Stylesheet EN16931-UBL-validation.xsl requires XSLT 2.0/3.0 support (Saxon-HE). Install the optional extra with: pip install mcp-einvoicing-core[xslt2]
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Could not auto-detect ZUGFeRD profile; defaulting to EN_16931
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Schematron backend unavailable for key=en16931_ubl: Stylesheet EN16931-UBL-validation.xsl requires XSLT 2.0/3.0 support (Saxon-HE). Install the optional extra with: pip install mcp-einvoicing-core[xslt2]
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Could not auto-detect ZUGFeRD profile; defaulting to EN_16931
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Schematron backend unavailable for key=en16931_ubl: Stylesheet EN16931-UBL-validation.xsl requires XSLT 2.0/3.0 support (Saxon-HE). Install the optional extra with: pip install mcp-einvoicing-core[xslt2]
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Could not auto-detect ZUGFeRD profile; defaulting to EN_16931
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Schematron backend unavailable for key=en16931_ubl: Stylesheet EN16931-UBL-validation.xsl requires XSLT 2.0/3.0 support (Saxon-HE). Install the optional extra with: pip install mcp-einvoicing-core[xslt2]
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Could not auto-detect ZUGFeRD profile; defaulting to EN_16931
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Schematron backend unavailable for key=en16931_ubl: Stylesheet EN16931-UBL-validation.xsl requires XSLT 2.0/3.0 support (Saxon-HE). Install the optional extra with: pip install mcp-einvoicing-core[xslt2]
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Schematron backend unavailable for key=en16931_ubl: Stylesheet EN16931-UBL-validation.xsl requires XSLT 2.0/3.0 support (Saxon-HE). Install the optional extra with: pip install mcp-einvoicing-core[xslt2]
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Schematron backend unavailable for key=xrechnung_ubl: Stylesheet XRechnung-UBL-validation.xsl requires XSLT 2.0/3.0 support (Saxon-HE). Install the optional extra with: pip install mcp-einvoicing-core[xslt2]
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Schematron backend unavailable for key=en16931_ubl: Stylesheet EN16931-UBL-validation.xsl requires XSLT 2.0/3.0 support (Saxon-HE). Install the optional extra with: pip install mcp-einvoicing-core[xslt2]
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Schematron backend unavailable for key=xrechnung_ubl: Stylesheet XRechnung-UBL-validation.xsl requires XSLT 2.0/3.0 support (Saxon-HE). Install the optional extra with: pip install mcp-einvoicing-core[xslt2]
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Schematron backend unavailable for key=en16931_ubl: Stylesheet EN16931-UBL-validation.xsl requires XSLT 2.0/3.0 support (Saxon-HE). Install the optional extra with: pip install mcp-einvoicing-core[xslt2]
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Schematron backend unavailable for key=xrechnung_ubl: Stylesheet XRechnung-UBL-validation.xsl requires XSLT 2.0/3.0 support (Saxon-HE). Install the optional extra with: pip install mcp-einvoicing-core[xslt2]
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Schematron backend unavailable for key=en16931_ubl: Stylesheet EN16931-UBL-validation.xsl requires XSLT 2.0/3.0 support (Saxon-HE). Install the optional extra with: pip install mcp-einvoicing-core[xslt2]
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Schematron backend unavailable for key=xrechnung_ubl: Stylesheet XRechnung-UBL-validation.xsl requires XSLT 2.0/3.0 support (Saxon-HE). Install the optional extra with: pip install mcp-einvoicing-core[xslt2]
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Schematron backend unavailable for key=en16931_ubl: Stylesheet EN16931-UBL-validation.xsl requires XSLT 2.0/3.0 support (Saxon-HE). Install the optional extra with: pip install mcp-einvoicing-core[xslt2]
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Schematron backend unavailable for key=xrechnung_ubl: Stylesheet XRechnung-UBL-validation.xsl requires XSLT 2.0/3.0 support (Saxon-HE). Install the optional extra with: pip install mcp-einvoicing-core[xslt2]
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Schematron backend unavailable for key=en16931_ubl: Stylesheet EN16931-UBL-validation.xsl requires XSLT 2.0/3.0 support (Saxon-HE). Install the optional extra with: pip install mcp-einvoicing-core[xslt2]
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Schematron backend unavailable for key=xrechnung_ubl: Stylesheet XRechnung-UBL-validation.xsl requires XSLT 2.0/3.0 support (Saxon-HE). Install the optional extra with: pip install mcp-einvoicing-core[xslt2]
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Schematron backend unavailable for key=en16931_ubl: Stylesheet EN16931-UBL-validation.xsl requires XSLT 2.0/3.0 support (Saxon-HE). Install the optional extra with: pip install mcp-einvoicing-core[xslt2]
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Schematron backend unavailable for key=xrechnung_ubl: Stylesheet XRechnung-UBL-validation.xsl requires XSLT 2.0/3.0 support (Saxon-HE). Install the optional extra with: pip install mcp-einvoicing-core[xslt2]
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Schematron backend unavailable for key=en16931_ubl: Stylesheet EN16931-UBL-validation.xsl requires XSLT 2.0/3.0 support (Saxon-HE). Install the optional extra with: pip install mcp-einvoicing-core[xslt2]
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Schematron backend unavailable for key=xrechnung_ubl: Stylesheet XRechnung-UBL-validation.xsl requires XSLT 2.0/3.0 support (Saxon-HE). Install the optional extra with: pip install mcp-einvoicing-core[xslt2]
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Schematron backend unavailable for key=en16931_ubl: Stylesheet EN16931-UBL-validation.xsl requires XSLT 2.0/3.0 support (Saxon-HE). Install the optional extra with: pip install mcp-einvoicing-core[xslt2]
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Schematron backend unavailable for key=xrechnung_ubl: Stylesheet XRechnung-UBL-validation.xsl requires XSLT 2.0/3.0 support (Saxon-HE). Install the optional extra with: pip install mcp-einvoicing-core[xslt2]
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Schematron backend unavailable for key=en16931_ubl: Stylesheet EN16931-UBL-validation.xsl requires XSLT 2.0/3.0 support (Saxon-HE). Install the optional extra with: pip install mcp-einvoicing-core[xslt2]
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Schematron backend unavailable for key=xrechnung_ubl: Stylesheet XRechnung-UBL-validation.xsl requires XSLT 2.0/3.0 support (Saxon-HE). Install the optional extra with: pip install mcp-einvoicing-core[xslt2]
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Schematron backend unavailable for key=en16931_ubl: Stylesheet EN16931-UBL-validation.xsl requires XSLT 2.0/3.0 support (Saxon-HE). Install the optional extra with: pip install mcp-einvoicing-core[xslt2]
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Schematron backend unavailable for key=xrechnung_ubl: Stylesheet XRechnung-UBL-validation.xsl requires XSLT 2.0/3.0 support (Saxon-HE). Install the optional extra with: pip install mcp-einvoicing-core[xslt2]
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Schematron backend unavailable for key=en16931_ubl: Stylesheet EN16931-UBL-validation.xsl requires XSLT 2.0/3.0 support (Saxon-HE). Install the optional extra with: pip install mcp-einvoicing-core[xslt2]
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Schematron backend unavailable for key=xrechnung_ubl: Stylesheet XRechnung-UBL-validation.xsl requires XSLT 2.0/3.0 support (Saxon-HE). Install the optional extra with: pip install mcp-einvoicing-core[xslt2]
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Schematron backend unavailable for key=en16931_ubl: Stylesheet EN16931-UBL-validation.xsl requires XSLT 2.0/3.0 support (Saxon-HE). Install the optional extra with: pip install mcp-einvoicing-core[xslt2]
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Schematron backend unavailable for key=xrechnung_ubl: Stylesheet XRechnung-UBL-validation.xsl requires XSLT 2.0/3.0 support (Saxon-HE). Install the optional extra with: pip install mcp-einvoicing-core[xslt2]
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Schematron backend unavailable for key=en16931_ubl: Stylesheet EN16931-UBL-validation.xsl requires XSLT 2.0/3.0 support (Saxon-HE). Install the optional extra with: pip install mcp-einvoicing-core[xslt2]
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Schematron backend unavailable for key=xrechnung_ubl: Stylesheet XRechnung-UBL-validation.xsl requires XSLT 2.0/3.0 support (Saxon-HE). Install the optional extra with: pip install mcp-einvoicing-core[xslt2]
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Schematron backend unavailable for key=en16931_ubl: Stylesheet EN16931-UBL-validation.xsl requires XSLT 2.0/3.0 support (Saxon-HE). Install the optional extra with: pip install mcp-einvoicing-core[xslt2]
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Schematron backend unavailable for key=xrechnung_ubl: Stylesheet XRechnung-UBL-validation.xsl requires XSLT 2.0/3.0 support (Saxon-HE). Install the optional extra with: pip install mcp-einvoicing-core[xslt2]
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Schematron backend unavailable for key=en16931_ubl: Stylesheet EN16931-UBL-validation.xsl requires XSLT 2.0/3.0 support (Saxon-HE). Install the optional extra with: pip install mcp-einvoicing-core[xslt2]
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Schematron backend unavailable for key=xrechnung_ubl: Stylesheet XRechnung-UBL-validation.xsl requires XSLT 2.0/3.0 support (Saxon-HE). Install the optional extra with: pip install mcp-einvoicing-core[xslt2]
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Schematron backend unavailable for key=en16931_ubl: Stylesheet EN16931-UBL-validation.xsl requires XSLT 2.0/3.0 support (Saxon-HE). Install the optional extra with: pip install mcp-einvoicing-core[xslt2]
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Schematron backend unavailable for key=xrechnung_ubl: Stylesheet XRechnung-UBL-validation.xsl requires XSLT 2.0/3.0 support (Saxon-HE). Install the optional extra with: pip install mcp-einvoicing-core[xslt2]
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Could not auto-detect ZUGFeRD profile; defaulting to EN_16931
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Could not auto-detect invoice syntax; defaulting to CII
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Schematron backend unavailable for key=en16931_cii: Stylesheet FACTUR-X_EN16931.xslt requires XSLT 2.0/3.0 support (Saxon-HE). Install the optional extra with: pip install mcp-einvoicing-core[xslt2]
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Schematron backend unavailable for key=en16931_ubl: Stylesheet EN16931-UBL-validation.xsl requires XSLT 2.0/3.0 support (Saxon-HE). Install the optional extra with: pip install mcp-einvoicing-core[xslt2]
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Schematron backend unavailable for key=xrechnung_ubl: Stylesheet XRechnung-UBL-validation.xsl requires XSLT 2.0/3.0 support (Saxon-HE). Install the optional extra with: pip install mcp-einvoicing-core[xslt2]
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Schematron backend unavailable for key=en16931_ubl: Stylesheet EN16931-UBL-validation.xsl requires XSLT 2.0/3.0 support (Saxon-HE). Install the optional extra with: pip install mcp-einvoicing-core[xslt2]
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Schematron backend unavailable for key=xrechnung_ubl: Stylesheet XRechnung-UBL-validation.xsl requires XSLT 2.0/3.0 support (Saxon-HE). Install the optional extra with: pip install mcp-einvoicing-core[xslt2]
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Schematron backend unavailable for key=en16931_ubl: Stylesheet EN16931-UBL-validation.xsl requires XSLT 2.0/3.0 support (Saxon-HE). Install the optional extra with: pip install mcp-einvoicing-core[xslt2]
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Schematron backend unavailable for key=xrechnung_ubl: Stylesheet XRechnung-UBL-validation.xsl requires XSLT 2.0/3.0 support (Saxon-HE). Install the optional extra with: pip install mcp-einvoicing-core[xslt2]
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Schematron backend unavailable for key=en16931_ubl: Stylesheet EN16931-UBL-validation.xsl requires XSLT 2.0/3.0 support (Saxon-HE). Install the optional extra with: pip install mcp-einvoicing-core[xslt2]
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Schematron backend unavailable for key=xrechnung_ubl: Stylesheet XRechnung-UBL-validation.xsl requires XSLT 2.0/3.0 support (Saxon-HE). Install the optional extra with: pip install mcp-einvoicing-core[xslt2]
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Schematron backend unavailable for key=en16931_ubl: Stylesheet EN16931-UBL-validation.xsl requires XSLT 2.0/3.0 support (Saxon-HE). Install the optional extra with: pip install mcp-einvoicing-core[xslt2]
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Schematron backend unavailable for key=xrechnung_ubl: Stylesheet XRechnung-UBL-validation.xsl requires XSLT 2.0/3.0 support (Saxon-HE). Install the optional extra with: pip install mcp-einvoicing-core[xslt2]
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Schematron backend unavailable for key=en16931_ubl: Stylesheet EN16931-UBL-validation.xsl requires XSLT 2.0/3.0 support (Saxon-HE). Install the optional extra with: pip install mcp-einvoicing-core[xslt2]
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Schematron backend unavailable for key=xrechnung_ubl: Stylesheet XRechnung-UBL-validation.xsl requires XSLT 2.0/3.0 support (Saxon-HE). Install the optional extra with: pip install mcp-einvoicing-core[xslt2]
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Schematron backend unavailable for key=en16931_ubl: Stylesheet EN16931-UBL-validation.xsl requires XSLT 2.0/3.0 support (Saxon-HE). Install the optional extra with: pip install mcp-einvoicing-core[xslt2]
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Schematron backend unavailable for key=xrechnung_ubl: Stylesheet XRechnung-UBL-validation.xsl requires XSLT 2.0/3.0 support (Saxon-HE). Install the optional extra with: pip install mcp-einvoicing-core[xslt2]
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Schematron backend unavailable for key=en16931_ubl: Stylesheet EN16931-UBL-validation.xsl requires XSLT 2.0/3.0 support (Saxon-HE). Install the optional extra with: pip install mcp-einvoicing-core[xslt2]
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Schematron backend unavailable for key=xrechnung_ubl: Stylesheet XRechnung-UBL-validation.xsl requires XSLT 2.0/3.0 support (Saxon-HE). Install the optional extra with: pip install mcp-einvoicing-core[xslt2]
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Schematron backend unavailable for key=en16931_ubl: Stylesheet EN16931-UBL-validation.xsl requires XSLT 2.0/3.0 support (Saxon-HE). Install the optional extra with: pip install mcp-einvoicing-core[xslt2]
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Schematron backend unavailable for key=xrechnung_ubl: Stylesheet XRechnung-UBL-validation.xsl requires XSLT 2.0/3.0 support (Saxon-HE). Install the optional extra with: pip install mcp-einvoicing-core[xslt2]
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Schematron backend unavailable for key=en16931_ubl: Stylesheet EN16931-UBL-validation.xsl requires XSLT 2.0/3.0 support (Saxon-HE). Install the optional extra with: pip install mcp-einvoicing-core[xslt2]
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Schematron backend unavailable for key=xrechnung_ubl: Stylesheet XRechnung-UBL-validation.xsl requires XSLT 2.0/3.0 support (Saxon-HE). Install the optional extra with: pip install mcp-einvoicing-core[xslt2]
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Schematron backend unavailable for key=en16931_ubl: Stylesheet EN16931-UBL-validation.xsl requires XSLT 2.0/3.0 support (Saxon-HE). Install the optional extra with: pip install mcp-einvoicing-core[xslt2]
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Schematron backend unavailable for key=xrechnung_ubl: Stylesheet XRechnung-UBL-validation.xsl requires XSLT 2.0/3.0 support (Saxon-HE). Install the optional extra with: pip install mcp-einvoicing-core[xslt2]
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Schematron backend unavailable for key=en16931_ubl: Stylesheet EN16931-UBL-validation.xsl requires XSLT 2.0/3.0 support (Saxon-HE). Install the optional extra with: pip install mcp-einvoicing-core[xslt2]
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Schematron backend unavailable for key=xrechnung_ubl: Stylesheet XRechnung-UBL-validation.xsl requires XSLT 2.0/3.0 support (Saxon-HE). Install the optional extra with: pip install mcp-einvoicing-core[xslt2]
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Schematron backend unavailable for key=en16931_ubl: Stylesheet EN16931-UBL-validation.xsl requires XSLT 2.0/3.0 support (Saxon-HE). Install the optional extra with: pip install mcp-einvoicing-core[xslt2]
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Schematron backend unavailable for key=xrechnung_ubl: Stylesheet XRechnung-UBL-validation.xsl requires XSLT 2.0/3.0 support (Saxon-HE). Install the optional extra with: pip install mcp-einvoicing-core[xslt2]
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Schematron backend unavailable for key=en16931_ubl: Stylesheet EN16931-UBL-validation.xsl requires XSLT 2.0/3.0 support (Saxon-HE). Install the optional extra with: pip install mcp-einvoicing-core[xslt2]
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Schematron backend unavailable for key=xrechnung_ubl: Stylesheet XRechnung-UBL-validation.xsl requires XSLT 2.0/3.0 support (Saxon-HE). Install the optional extra with: pip install mcp-einvoicing-core[xslt2]
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Schematron backend unavailable for key=en16931_ubl: Stylesheet EN16931-UBL-validation.xsl requires XSLT 2.0/3.0 support (Saxon-HE). Install the optional extra with: pip install mcp-einvoicing-core[xslt2]
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Schematron backend unavailable for key=xrechnung_ubl: Stylesheet XRechnung-UBL-validation.xsl requires XSLT 2.0/3.0 support (Saxon-HE). Install the optional extra with: pip install mcp-einvoicing-core[xslt2]
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Schematron backend unavailable for key=en16931_ubl: Stylesheet EN16931-UBL-validation.xsl requires XSLT 2.0/3.0 support (Saxon-HE). Install the optional extra with: pip install mcp-einvoicing-core[xslt2]
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Schematron backend unavailable for key=xrechnung_ubl: Stylesheet XRechnung-UBL-validation.xsl requires XSLT 2.0/3.0 support (Saxon-HE). Install the optional extra with: pip install mcp-einvoicing-core[xslt2]
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Schematron backend unavailable for key=en16931_ubl: Stylesheet EN16931-UBL-validation.xsl requires XSLT 2.0/3.0 support (Saxon-HE). Install the optional extra with: pip install mcp-einvoicing-core[xslt2]
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Schematron backend unavailable for key=xrechnung_ubl: Stylesheet XRechnung-UBL-validation.xsl requires XSLT 2.0/3.0 support (Saxon-HE). Install the optional extra with: pip install mcp-einvoicing-core[xslt2]
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Could not auto-detect ZUGFeRD profile; defaulting to EN_16931
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Could not auto-detect invoice syntax; defaulting to CII
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Schematron backend unavailable for key=en16931_cii: Stylesheet FACTUR-X_EN16931.xslt requires XSLT 2.0/3.0 support (Saxon-HE). Install the optional extra with: pip install mcp-einvoicing-core[xslt2]
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Schematron backend unavailable for key=en16931_ubl: Stylesheet EN16931-UBL-validation.xsl requires XSLT 2.0/3.0 support (Saxon-HE). Install the optional extra with: pip install mcp-einvoicing-core[xslt2]
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Schematron backend unavailable for key=xrechnung_ubl: Stylesheet XRechnung-UBL-validation.xsl requires XSLT 2.0/3.0 support (Saxon-HE). Install the optional extra with: pip install mcp-einvoicing-core[xslt2]
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Schematron backend unavailable for key=en16931_ubl: Stylesheet EN16931-UBL-validation.xsl requires XSLT 2.0/3.0 support (Saxon-HE). Install the optional extra with: pip install mcp-einvoicing-core[xslt2]
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Schematron backend unavailable for key=xrechnung_ubl: Stylesheet XRechnung-UBL-validation.xsl requires XSLT 2.0/3.0 support (Saxon-HE). Install the optional extra with: pip install mcp-einvoicing-core[xslt2]
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Schematron backend unavailable for key=en16931_ubl: Stylesheet EN16931-UBL-validation.xsl requires XSLT 2.0/3.0 support (Saxon-HE). Install the optional extra with: pip install mcp-einvoicing-core[xslt2]
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Schematron backend unavailable for key=xrechnung_ubl: Stylesheet XRechnung-UBL-validation.xsl requires XSLT 2.0/3.0 support (Saxon-HE). Install the optional extra with: pip install mcp-einvoicing-core[xslt2]
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Schematron backend unavailable for key=en16931_ubl: Stylesheet EN16931-UBL-validation.xsl requires XSLT 2.0/3.0 support (Saxon-HE). Install the optional extra with: pip install mcp-einvoicing-core[xslt2]
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Schematron backend unavailable for key=xrechnung_ubl: Stylesheet XRechnung-UBL-validation.xsl requires XSLT 2.0/3.0 support (Saxon-HE). Install the optional extra with: pip install mcp-einvoicing-core[xslt2]
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Schematron backend unavailable for key=en16931_ubl: Stylesheet EN16931-UBL-validation.xsl requires XSLT 2.0/3.0 support (Saxon-HE). Install the optional extra with: pip install mcp-einvoicing-core[xslt2]
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Schematron backend unavailable for key=xrechnung_ubl: Stylesheet XRechnung-UBL-validation.xsl requires XSLT 2.0/3.0 support (Saxon-HE). Install the optional extra with: pip install mcp-einvoicing-core[xslt2]
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Schematron backend unavailable for key=en16931_ubl: Stylesheet EN16931-UBL-validation.xsl requires XSLT 2.0/3.0 support (Saxon-HE). Install the optional extra with: pip install mcp-einvoicing-core[xslt2]
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Schematron backend unavailable for key=xrechnung_ubl: Stylesheet XRechnung-UBL-validation.xsl requires XSLT 2.0/3.0 support (Saxon-HE). Install the optional extra with: pip install mcp-einvoicing-core[xslt2]
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Schematron backend unavailable for key=en16931_ubl: Stylesheet EN16931-UBL-validation.xsl requires XSLT 2.0/3.0 support (Saxon-HE). Install the optional extra with: pip install mcp-einvoicing-core[xslt2]
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Schematron backend unavailable for key=xrechnung_ubl: Stylesheet XRechnung-UBL-validation.xsl requires XSLT 2.0/3.0 support (Saxon-HE). Install the optional extra with: pip install mcp-einvoicing-core[xslt2]
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Schematron backend unavailable for key=en16931_ubl: Stylesheet EN16931-UBL-validation.xsl requires XSLT 2.0/3.0 support (Saxon-HE). Install the optional extra with: pip install mcp-einvoicing-core[xslt2]
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Schematron backend unavailable for key=xrechnung_ubl: Stylesheet XRechnung-UBL-validation.xsl requires XSLT 2.0/3.0 support (Saxon-HE). Install the optional extra with: pip install mcp-einvoicing-core[xslt2]
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Schematron backend unavailable for key=en16931_ubl: Stylesheet EN16931-UBL-validation.xsl requires XSLT 2.0/3.0 support (Saxon-HE). Install the optional extra with: pip install mcp-einvoicing-core[xslt2]
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Schematron backend unavailable for key=xrechnung_ubl: Stylesheet XRechnung-UBL-validation.xsl requires XSLT 2.0/3.0 support (Saxon-HE). Install the optional extra with: pip install mcp-einvoicing-core[xslt2]
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Schematron backend unavailable for key=en16931_ubl: Stylesheet EN16931-UBL-validation.xsl requires XSLT 2.0/3.0 support (Saxon-HE). Install the optional extra with: pip install mcp-einvoicing-core[xslt2]
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Schematron backend unavailable for key=xrechnung_ubl: Stylesheet XRechnung-UBL-validation.xsl requires XSLT 2.0/3.0 support (Saxon-HE). Install the optional extra with: pip install mcp-einvoicing-core[xslt2]
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Schematron backend unavailable for key=en16931_ubl: Stylesheet EN16931-UBL-validation.xsl requires XSLT 2.0/3.0 support (Saxon-HE). Install the optional extra with: pip install mcp-einvoicing-core[xslt2]
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Schematron backend unavailable for key=xrechnung_ubl: Stylesheet XRechnung-UBL-validation.xsl requires XSLT 2.0/3.0 support (Saxon-HE). Install the optional extra with: pip install mcp-einvoicing-core[xslt2]
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Schematron backend unavailable for key=en16931_ubl: Stylesheet EN16931-UBL-validation.xsl requires XSLT 2.0/3.0 support (Saxon-HE). Install the optional extra with: pip install mcp-einvoicing-core[xslt2]
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Schematron backend unavailable for key=xrechnung_ubl: Stylesheet XRechnung-UBL-validation.xsl requires XSLT 2.0/3.0 support (Saxon-HE). Install the optional extra with: pip install mcp-einvoicing-core[xslt2]
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Schematron backend unavailable for key=en16931_ubl: Stylesheet EN16931-UBL-validation.xsl requires XSLT 2.0/3.0 support (Saxon-HE). Install the optional extra with: pip install mcp-einvoicing-core[xslt2]
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Schematron backend unavailable for key=xrechnung_ubl: Stylesheet XRechnung-UBL-validation.xsl requires XSLT 2.0/3.0 support (Saxon-HE). Install the optional extra with: pip install mcp-einvoicing-core[xslt2]
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Schematron backend unavailable for key=en16931_ubl: Stylesheet EN16931-UBL-validation.xsl requires XSLT 2.0/3.0 support (Saxon-HE). Install the optional extra with: pip install mcp-einvoicing-core[xslt2]
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Schematron backend unavailable for key=xrechnung_ubl: Stylesheet XRechnung-UBL-validation.xsl requires XSLT 2.0/3.0 support (Saxon-HE). Install the optional extra with: pip install mcp-einvoicing-core[xslt2]
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Schematron backend unavailable for key=en16931_ubl: Stylesheet EN16931-UBL-validation.xsl requires XSLT 2.0/3.0 support (Saxon-HE). Install the optional extra with: pip install mcp-einvoicing-core[xslt2]
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Schematron backend unavailable for key=xrechnung_ubl: Stylesheet XRechnung-UBL-validation.xsl requires XSLT 2.0/3.0 support (Saxon-HE). Install the optional extra with: pip install mcp-einvoicing-core[xslt2]
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Schematron backend unavailable for key=en16931_ubl: Stylesheet EN16931-UBL-validation.xsl requires XSLT 2.0/3.0 support (Saxon-HE). Install the optional extra with: pip install mcp-einvoicing-core[xslt2]
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Schematron backend unavailable for key=xrechnung_ubl: Stylesheet XRechnung-UBL-validation.xsl requires XSLT 2.0/3.0 support (Saxon-HE). Install the optional extra with: pip install mcp-einvoicing-core[xslt2]
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Schematron backend unavailable for key=en16931_ubl: Stylesheet EN16931-UBL-validation.xsl requires XSLT 2.0/3.0 support (Saxon-HE). Install the optional extra with: pip install mcp-einvoicing-core[xslt2]
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Schematron backend unavailable for key=xrechnung_ubl: Stylesheet XRechnung-UBL-validation.xsl requires XSLT 2.0/3.0 support (Saxon-HE). Install the optional extra with: pip install mcp-einvoicing-core[xslt2]
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Could not auto-detect ZUGFeRD profile; defaulting to EN_16931
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Could not auto-detect invoice syntax; defaulting to CII
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Schematron backend unavailable for key=en16931_cii: Stylesheet FACTUR-X_EN16931.xslt requires XSLT 2.0/3.0 support (Saxon-HE). Install the optional extra with: pip install mcp-einvoicing-core[xslt2]
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Schematron backend unavailable for key=en16931_ubl: Stylesheet EN16931-UBL-validation.xsl requires XSLT 2.0/3.0 support (Saxon-HE). Install the optional extra with: pip install mcp-einvoicing-core[xslt2]
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Schematron backend unavailable for key=xrechnung_ubl: Stylesheet XRechnung-UBL-validation.xsl requires XSLT 2.0/3.0 support (Saxon-HE). Install the optional extra with: pip install mcp-einvoicing-core[xslt2]
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Schematron backend unavailable for key=en16931_ubl: Stylesheet EN16931-UBL-validation.xsl requires XSLT 2.0/3.0 support (Saxon-HE). Install the optional extra with: pip install mcp-einvoicing-core[xslt2]
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Schematron backend unavailable for key=xrechnung_ubl: Stylesheet XRechnung-UBL-validation.xsl requires XSLT 2.0/3.0 support (Saxon-HE). Install the optional extra with: pip install mcp-einvoicing-core[xslt2]
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Schematron backend unavailable for key=en16931_ubl: Stylesheet EN16931-UBL-validation.xsl requires XSLT 2.0/3.0 support (Saxon-HE). Install the optional extra with: pip install mcp-einvoicing-core[xslt2]
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Schematron backend unavailable for key=xrechnung_ubl: Stylesheet XRechnung-UBL-validation.xsl requires XSLT 2.0/3.0 support (Saxon-HE). Install the optional extra with: pip install mcp-einvoicing-core[xslt2]
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Schematron backend unavailable for key=en16931_ubl: Stylesheet EN16931-UBL-validation.xsl requires XSLT 2.0/3.0 support (Saxon-HE). Install the optional extra with: pip install mcp-einvoicing-core[xslt2]
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Schematron backend unavailable for key=xrechnung_ubl: Stylesheet XRechnung-UBL-validation.xsl requires XSLT 2.0/3.0 support (Saxon-HE). Install the optional extra with: pip install mcp-einvoicing-core[xslt2]
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Schematron backend unavailable for key=en16931_ubl: Stylesheet EN16931-UBL-validation.xsl requires XSLT 2.0/3.0 support (Saxon-HE). Install the optional extra with: pip install mcp-einvoicing-core[xslt2]
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Schematron backend unavailable for key=xrechnung_ubl: Stylesheet XRechnung-UBL-validation.xsl requires XSLT 2.0/3.0 support (Saxon-HE). Install the optional extra with: pip install mcp-einvoicing-core[xslt2]
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Schematron backend unavailable for key=en16931_ubl: Stylesheet EN16931-UBL-validation.xsl requires XSLT 2.0/3.0 support (Saxon-HE). Install the optional extra with: pip install mcp-einvoicing-core[xslt2]
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Schematron backend unavailable for key=xrechnung_ubl: Stylesheet XRechnung-UBL-validation.xsl requires XSLT 2.0/3.0 support (Saxon-HE). Install the optional extra with: pip install mcp-einvoicing-core[xslt2]
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Schematron backend unavailable for key=en16931_ubl: Stylesheet EN16931-UBL-validation.xsl requires XSLT 2.0/3.0 support (Saxon-HE). Install the optional extra with: pip install mcp-einvoicing-core[xslt2]
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Schematron backend unavailable for key=xrechnung_ubl: Stylesheet XRechnung-UBL-validation.xsl requires XSLT 2.0/3.0 support (Saxon-HE). Install the optional extra with: pip install mcp-einvoicing-core[xslt2]
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Schematron backend unavailable for key=en16931_ubl: Stylesheet EN16931-UBL-validation.xsl requires XSLT 2.0/3.0 support (Saxon-HE). Install the optional extra with: pip install mcp-einvoicing-core[xslt2]
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Schematron backend unavailable for key=xrechnung_ubl: Stylesheet XRechnung-UBL-validation.xsl requires XSLT 2.0/3.0 support (Saxon-HE). Install the optional extra with: pip install mcp-einvoicing-core[xslt2]
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Schematron backend unavailable for key=en16931_ubl: Stylesheet EN16931-UBL-validation.xsl requires XSLT 2.0/3.0 support (Saxon-HE). Install the optional extra with: pip install mcp-einvoicing-core[xslt2]
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Schematron backend unavailable for key=xrechnung_ubl: Stylesheet XRechnung-UBL-validation.xsl requires XSLT 2.0/3.0 support (Saxon-HE). Install the optional extra with: pip install mcp-einvoicing-core[xslt2]
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Schematron backend unavailable for key=en16931_ubl: Stylesheet EN16931-UBL-validation.xsl requires XSLT 2.0/3.0 support (Saxon-HE). Install the optional extra with: pip install mcp-einvoicing-core[xslt2]
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Schematron backend unavailable for key=xrechnung_ubl: Stylesheet XRechnung-UBL-validation.xsl requires XSLT 2.0/3.0 support (Saxon-HE). Install the optional extra with: pip install mcp-einvoicing-core[xslt2]
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Schematron backend unavailable for key=en16931_ubl: Stylesheet EN16931-UBL-validation.xsl requires XSLT 2.0/3.0 support (Saxon-HE). Install the optional extra with: pip install mcp-einvoicing-core[xslt2]
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Schematron backend unavailable for key=xrechnung_ubl: Stylesheet XRechnung-UBL-validation.xsl requires XSLT 2.0/3.0 support (Saxon-HE). Install the optional extra with: pip install mcp-einvoicing-core[xslt2]
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Schematron backend unavailable for key=en16931_ubl: Stylesheet EN16931-UBL-validation.xsl requires XSLT 2.0/3.0 support (Saxon-HE). Install the optional extra with: pip install mcp-einvoicing-core[xslt2]
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Schematron backend unavailable for key=xrechnung_ubl: Stylesheet XRechnung-UBL-validation.xsl requires XSLT 2.0/3.0 support (Saxon-HE). Install the optional extra with: pip install mcp-einvoicing-core[xslt2]
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Schematron backend unavailable for key=en16931_ubl: Stylesheet EN16931-UBL-validation.xsl requires XSLT 2.0/3.0 support (Saxon-HE). Install the optional extra with: pip install mcp-einvoicing-core[xslt2]
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Schematron backend unavailable for key=xrechnung_ubl: Stylesheet XRechnung-UBL-validation.xsl requires XSLT 2.0/3.0 support (Saxon-HE). Install the optional extra with: pip install mcp-einvoicing-core[xslt2]
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Schematron backend unavailable for key=en16931_ubl: Stylesheet EN16931-UBL-validation.xsl requires XSLT 2.0/3.0 support (Saxon-HE). Install the optional extra with: pip install mcp-einvoicing-core[xslt2]
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Schematron backend unavailable for key=xrechnung_ubl: Stylesheet XRechnung-UBL-validation.xsl requires XSLT 2.0/3.0 support (Saxon-HE). Install the optional extra with: pip install mcp-einvoicing-core[xslt2]
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Schematron backend unavailable for key=en16931_ubl: Stylesheet EN16931-UBL-validation.xsl requires XSLT 2.0/3.0 support (Saxon-HE). Install the optional extra with: pip install mcp-einvoicing-core[xslt2]
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Schematron backend unavailable for key=xrechnung_ubl: Stylesheet XRechnung-UBL-validation.xsl requires XSLT 2.0/3.0 support (Saxon-HE). Install the optional extra with: pip install mcp-einvoicing-core[xslt2]
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Schematron backend unavailable for key=en16931_ubl: Stylesheet EN16931-UBL-validation.xsl requires XSLT 2.0/3.0 support (Saxon-HE). Install the optional extra with: pip install mcp-einvoicing-core[xslt2]
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Schematron backend unavailable for key=xrechnung_ubl: Stylesheet XRechnung-UBL-validation.xsl requires XSLT 2.0/3.0 support (Saxon-HE). Install the optional extra with: pip install mcp-einvoicing-core[xslt2]
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Schematron backend unavailable for key=en16931_ubl: Stylesheet EN16931-UBL-validation.xsl requires XSLT 2.0/3.0 support (Saxon-HE). Install the optional extra with: pip install mcp-einvoicing-core[xslt2]
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Schematron backend unavailable for key=xrechnung_ubl: Stylesheet XRechnung-UBL-validation.xsl requires XSLT 2.0/3.0 support (Saxon-HE). Install the optional extra with: pip install mcp-einvoicing-core[xslt2]
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Could not auto-detect ZUGFeRD profile; defaulting to EN_16931
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Could not auto-detect invoice syntax; defaulting to CII
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Schematron backend unavailable for key=en16931_cii: Stylesheet FACTUR-X_EN16931.xslt requires XSLT 2.0/3.0 support (Saxon-HE). Install the optional extra with: pip install mcp-einvoicing-core[xslt2]
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Schematron backend unavailable for key=en16931_ubl: Stylesheet EN16931-UBL-validation.xsl requires XSLT 2.0/3.0 support (Saxon-HE). Install the optional extra with: pip install mcp-einvoicing-core[xslt2]
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Schematron backend unavailable for key=xrechnung_ubl: Stylesheet XRechnung-UBL-validation.xsl requires XSLT 2.0/3.0 support (Saxon-HE). Install the optional extra with: pip install mcp-einvoicing-core[xslt2]
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Schematron backend unavailable for key=en16931_ubl: Stylesheet EN16931-UBL-validation.xsl requires XSLT 2.0/3.0 support (Saxon-HE). Install the optional extra with: pip install mcp-einvoicing-core[xslt2]
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Schematron backend unavailable for key=xrechnung_ubl: Stylesheet XRechnung-UBL-validation.xsl requires XSLT 2.0/3.0 support (Saxon-HE). Install the optional extra with: pip install mcp-einvoicing-core[xslt2]
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Schematron backend unavailable for key=en16931_ubl: Stylesheet EN16931-UBL-validation.xsl requires XSLT 2.0/3.0 support (Saxon-HE). Install the optional extra with: pip install mcp-einvoicing-core[xslt2]
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Schematron backend unavailable for key=xrechnung_ubl: Stylesheet XRechnung-UBL-validation.xsl requires XSLT 2.0/3.0 support (Saxon-HE). Install the optional extra with: pip install mcp-einvoicing-core[xslt2]
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Schematron backend unavailable for key=en16931_ubl: Stylesheet EN16931-UBL-validation.xsl requires XSLT 2.0/3.0 support (Saxon-HE). Install the optional extra with: pip install mcp-einvoicing-core[xslt2]
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Schematron backend unavailable for key=xrechnung_ubl: Stylesheet XRechnung-UBL-validation.xsl requires XSLT 2.0/3.0 support (Saxon-HE). Install the optional extra with: pip install mcp-einvoicing-core[xslt2]
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Schematron backend unavailable for key=en16931_ubl: Stylesheet EN16931-UBL-validation.xsl requires XSLT 2.0/3.0 support (Saxon-HE). Install the optional extra with: pip install mcp-einvoicing-core[xslt2]
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Schematron backend unavailable for key=xrechnung_ubl: Stylesheet XRechnung-UBL-validation.xsl requires XSLT 2.0/3.0 support (Saxon-HE). Install the optional extra with: pip install mcp-einvoicing-core[xslt2]
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Schematron backend unavailable for key=en16931_ubl: Stylesheet EN16931-UBL-validation.xsl requires XSLT 2.0/3.0 support (Saxon-HE). Install the optional extra with: pip install mcp-einvoicing-core[xslt2]
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Schematron backend unavailable for key=xrechnung_ubl: Stylesheet XRechnung-UBL-validation.xsl requires XSLT 2.0/3.0 support (Saxon-HE). Install the optional extra with: pip install mcp-einvoicing-core[xslt2]
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Schematron backend unavailable for key=en16931_ubl: Stylesheet EN16931-UBL-validation.xsl requires XSLT 2.0/3.0 support (Saxon-HE). Install the optional extra with: pip install mcp-einvoicing-core[xslt2]
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Schematron backend unavailable for key=xrechnung_ubl: Stylesheet XRechnung-UBL-validation.xsl requires XSLT 2.0/3.0 support (Saxon-HE). Install the optional extra with: pip install mcp-einvoicing-core[xslt2]
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Schematron backend unavailable for key=en16931_ubl: Stylesheet EN16931-UBL-validation.xsl requires XSLT 2.0/3.0 support (Saxon-HE). Install the optional extra with: pip install mcp-einvoicing-core[xslt2]
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Schematron backend unavailable for key=xrechnung_ubl: Stylesheet XRechnung-UBL-validation.xsl requires XSLT 2.0/3.0 support (Saxon-HE). Install the optional extra with: pip install mcp-einvoicing-core[xslt2]
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Schematron backend unavailable for key=en16931_ubl: Stylesheet EN16931-UBL-validation.xsl requires XSLT 2.0/3.0 support (Saxon-HE). Install the optional extra with: pip install mcp-einvoicing-core[xslt2]
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Schematron backend unavailable for key=xrechnung_ubl: Stylesheet XRechnung-UBL-validation.xsl requires XSLT 2.0/3.0 support (Saxon-HE). Install the optional extra with: pip install mcp-einvoicing-core[xslt2]
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Schematron backend unavailable for key=en16931_ubl: Stylesheet EN16931-UBL-validation.xsl requires XSLT 2.0/3.0 support (Saxon-HE). Install the optional extra with: pip install mcp-einvoicing-core[xslt2]
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Schematron backend unavailable for key=xrechnung_ubl: Stylesheet XRechnung-UBL-validation.xsl requires XSLT 2.0/3.0 support (Saxon-HE). Install the optional extra with: pip install mcp-einvoicing-core[xslt2]
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Schematron backend unavailable for key=en16931_ubl: Stylesheet EN16931-UBL-validation.xsl requires XSLT 2.0/3.0 support (Saxon-HE). Install the optional extra with: pip install mcp-einvoicing-core[xslt2]
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Schematron backend unavailable for key=xrechnung_ubl: Stylesheet XRechnung-UBL-validation.xsl requires XSLT 2.0/3.0 support (Saxon-HE). Install the optional extra with: pip install mcp-einvoicing-core[xslt2]
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Schematron backend unavailable for key=en16931_ubl: Stylesheet EN16931-UBL-validation.xsl requires XSLT 2.0/3.0 support (Saxon-HE). Install the optional extra with: pip install mcp-einvoicing-core[xslt2]
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Schematron backend unavailable for key=xrechnung_ubl: Stylesheet XRechnung-UBL-validation.xsl requires XSLT 2.0/3.0 support (Saxon-HE). Install the optional extra with: pip install mcp-einvoicing-core[xslt2]
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Schematron backend unavailable for key=en16931_ubl: Stylesheet EN16931-UBL-validation.xsl requires XSLT 2.0/3.0 support (Saxon-HE). Install the optional extra with: pip install mcp-einvoicing-core[xslt2]
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Schematron backend unavailable for key=xrechnung_ubl: Stylesheet XRechnung-UBL-validation.xsl requires XSLT 2.0/3.0 support (Saxon-HE). Install the optional extra with: pip install mcp-einvoicing-core[xslt2]
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Schematron backend unavailable for key=en16931_ubl: Stylesheet EN16931-UBL-validation.xsl requires XSLT 2.0/3.0 support (Saxon-HE). Install the optional extra with: pip install mcp-einvoicing-core[xslt2]
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Schematron backend unavailable for key=xrechnung_ubl: Stylesheet XRechnung-UBL-validation.xsl requires XSLT 2.0/3.0 support (Saxon-HE). Install the optional extra with: pip install mcp-einvoicing-core[xslt2]
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Schematron backend unavailable for key=en16931_ubl: Stylesheet EN16931-UBL-validation.xsl requires XSLT 2.0/3.0 support (Saxon-HE). Install the optional extra with: pip install mcp-einvoicing-core[xslt2]
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Schematron backend unavailable for key=xrechnung_ubl: Stylesheet XRechnung-UBL-validation.xsl requires XSLT 2.0/3.0 support (Saxon-HE). Install the optional extra with: pip install mcp-einvoicing-core[xslt2]
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Schematron backend unavailable for key=en16931_ubl: Stylesheet EN16931-UBL-validation.xsl requires XSLT 2.0/3.0 support (Saxon-HE). Install the optional extra with: pip install mcp-einvoicing-core[xslt2]
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Schematron backend unavailable for key=xrechnung_ubl: Stylesheet XRechnung-UBL-validation.xsl requires XSLT 2.0/3.0 support (Saxon-HE). Install the optional extra with: pip install mcp-einvoicing-core[xslt2]
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Could not auto-detect ZUGFeRD profile; defaulting to EN_16931
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Could not auto-detect invoice syntax; defaulting to CII
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Schematron backend unavailable for key=en16931_cii: Stylesheet FACTUR-X_EN16931.xslt requires XSLT 2.0/3.0 support (Saxon-HE). Install the optional extra with: pip install mcp-einvoicing-core[xslt2]
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Could not auto-detect ZUGFeRD profile; defaulting to EN_16931
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Schematron backend unavailable for key=en16931_ubl: Stylesheet EN16931-UBL-validation.xsl requires XSLT 2.0/3.0 support (Saxon-HE). Install the optional extra with: pip install mcp-einvoicing-core[xslt2]
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Could not auto-detect ZUGFeRD profile; defaulting to EN_16931
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Schematron backend unavailable for key=en16931_ubl: Stylesheet EN16931-UBL-validation.xsl requires XSLT 2.0/3.0 support (Saxon-HE). Install the optional extra with: pip install mcp-einvoicing-core[xslt2]
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Could not auto-detect ZUGFeRD profile; defaulting to EN_16931
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Schematron backend unavailable for key=en16931_ubl: Stylesheet EN16931-UBL-validation.xsl requires XSLT 2.0/3.0 support (Saxon-HE). Install the optional extra with: pip install mcp-einvoicing-core[xslt2]
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Could not auto-detect ZUGFeRD profile; defaulting to EN_16931
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Schematron backend unavailable for key=en16931_ubl: Stylesheet EN16931-UBL-validation.xsl requires XSLT 2.0/3.0 support (Saxon-HE). Install the optional extra with: pip install mcp-einvoicing-core[xslt2]
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Could not auto-detect ZUGFeRD profile; defaulting to EN_16931
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Schematron backend unavailable for key=en16931_ubl: Stylesheet EN16931-UBL-validation.xsl requires XSLT 2.0/3.0 support (Saxon-HE). Install the optional extra with: pip install mcp-einvoicing-core[xslt2]
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Could not auto-detect ZUGFeRD profile; defaulting to EN_16931
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Schematron backend unavailable for key=en16931_ubl: Stylesheet EN16931-UBL-validation.xsl requires XSLT 2.0/3.0 support (Saxon-HE). Install the optional extra with: pip install mcp-einvoicing-core[xslt2]
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Could not auto-detect ZUGFeRD profile; defaulting to EN_16931
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Schematron backend unavailable for key=en16931_ubl: Stylesheet EN16931-UBL-validation.xsl requires XSLT 2.0/3.0 support (Saxon-HE). Install the optional extra with: pip install mcp-einvoicing-core[xslt2]
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Could not auto-detect ZUGFeRD profile; defaulting to EN_16931
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Schematron backend unavailable for key=en16931_ubl: Stylesheet EN16931-UBL-validation.xsl requires XSLT 2.0/3.0 support (Saxon-HE). Install the optional extra with: pip install mcp-einvoicing-core[xslt2]
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Could not auto-detect ZUGFeRD profile; defaulting to EN_16931
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Schematron backend unavailable for key=en16931_ubl: Stylesheet EN16931-UBL-validation.xsl requires XSLT 2.0/3.0 support (Saxon-HE). Install the optional extra with: pip install mcp-einvoicing-core[xslt2]
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Could not auto-detect ZUGFeRD profile; defaulting to EN_16931
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Schematron backend unavailable for key=en16931_ubl: Stylesheet EN16931-UBL-validation.xsl requires XSLT 2.0/3.0 support (Saxon-HE). Install the optional extra with: pip install mcp-einvoicing-core[xslt2]
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Could not auto-detect ZUGFeRD profile; defaulting to EN_16931
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Schematron backend unavailable for key=en16931_ubl: Stylesheet EN16931-UBL-validation.xsl requires XSLT 2.0/3.0 support (Saxon-HE). Install the optional extra with: pip install mcp-einvoicing-core[xslt2]
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Could not auto-detect ZUGFeRD profile; defaulting to EN_16931
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Schematron backend unavailable for key=en16931_ubl: Stylesheet EN16931-UBL-validation.xsl requires XSLT 2.0/3.0 support (Saxon-HE). Install the optional extra with: pip install mcp-einvoicing-core[xslt2]
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Could not auto-detect ZUGFeRD profile; defaulting to EN_16931
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Schematron backend unavailable for key=en16931_ubl: Stylesheet EN16931-UBL-validation.xsl requires XSLT 2.0/3.0 support (Saxon-HE). Install the optional extra with: pip install mcp-einvoicing-core[xslt2]
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Could not auto-detect ZUGFeRD profile; defaulting to EN_16931
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Schematron backend unavailable for key=en16931_ubl: Stylesheet EN16931-UBL-validation.xsl requires XSLT 2.0/3.0 support (Saxon-HE). Install the optional extra with: pip install mcp-einvoicing-core[xslt2]
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Could not auto-detect ZUGFeRD profile; defaulting to EN_16931
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Schematron backend unavailable for key=en16931_ubl: Stylesheet EN16931-UBL-validation.xsl requires XSLT 2.0/3.0 support (Saxon-HE). Install the optional extra with: pip install mcp-einvoicing-core[xslt2]
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Could not auto-detect ZUGFeRD profile; defaulting to EN_16931
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Schematron backend unavailable for key=en16931_ubl: Stylesheet EN16931-UBL-validation.xsl requires XSLT 2.0/3.0 support (Saxon-HE). Install the optional extra with: pip install mcp-einvoicing-core[xslt2]
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Could not auto-detect ZUGFeRD profile; defaulting to EN_16931
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Schematron backend unavailable for key=en16931_ubl: Stylesheet EN16931-UBL-validation.xsl requires XSLT 2.0/3.0 support (Saxon-HE). Install the optional extra with: pip install mcp-einvoicing-core[xslt2]
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Could not auto-detect ZUGFeRD profile; defaulting to EN_16931
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Schematron backend unavailable for key=en16931_ubl: Stylesheet EN16931-UBL-validation.xsl requires XSLT 2.0/3.0 support (Saxon-HE). Install the optional extra with: pip install mcp-einvoicing-core[xslt2]
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Could not auto-detect ZUGFeRD profile; defaulting to EN_16931
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Could not auto-detect invoice syntax; defaulting to CII
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Schematron backend unavailable for key=en16931_cii: Stylesheet FACTUR-X_EN16931.xslt requires XSLT 2.0/3.0 support (Saxon-HE). Install the optional extra with: pip install mcp-einvoicing-core[xslt2]
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Could not auto-detect ZUGFeRD profile; defaulting to EN_16931
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Schematron backend unavailable for key=en16931_ubl: Stylesheet EN16931-UBL-validation.xsl requires XSLT 2.0/3.0 support (Saxon-HE). Install the optional extra with: pip install mcp-einvoicing-core[xslt2]
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Could not auto-detect ZUGFeRD profile; defaulting to EN_16931
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Schematron backend unavailable for key=en16931_ubl: Stylesheet EN16931-UBL-validation.xsl requires XSLT 2.0/3.0 support (Saxon-HE). Install the optional extra with: pip install mcp-einvoicing-core[xslt2]
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Could not auto-detect ZUGFeRD profile; defaulting to EN_16931
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Schematron backend unavailable for key=en16931_ubl: Stylesheet EN16931-UBL-validation.xsl requires XSLT 2.0/3.0 support (Saxon-HE). Install the optional extra with: pip install mcp-einvoicing-core[xslt2]
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Could not auto-detect ZUGFeRD profile; defaulting to EN_16931
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Schematron backend unavailable for key=en16931_ubl: Stylesheet EN16931-UBL-validation.xsl requires XSLT 2.0/3.0 support (Saxon-HE). Install the optional extra with: pip install mcp-einvoicing-core[xslt2]
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Could not auto-detect ZUGFeRD profile; defaulting to EN_16931
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Schematron backend unavailable for key=en16931_ubl: Stylesheet EN16931-UBL-validation.xsl requires XSLT 2.0/3.0 support (Saxon-HE). Install the optional extra with: pip install mcp-einvoicing-core[xslt2]
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Could not auto-detect ZUGFeRD profile; defaulting to EN_16931
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Schematron backend unavailable for key=en16931_ubl: Stylesheet EN16931-UBL-validation.xsl requires XSLT 2.0/3.0 support (Saxon-HE). Install the optional extra with: pip install mcp-einvoicing-core[xslt2]
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Could not auto-detect ZUGFeRD profile; defaulting to EN_16931
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Schematron backend unavailable for key=en16931_ubl: Stylesheet EN16931-UBL-validation.xsl requires XSLT 2.0/3.0 support (Saxon-HE). Install the optional extra with: pip install mcp-einvoicing-core[xslt2]
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Could not auto-detect ZUGFeRD profile; defaulting to EN_16931
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Schematron backend unavailable for key=en16931_ubl: Stylesheet EN16931-UBL-validation.xsl requires XSLT 2.0/3.0 support (Saxon-HE). Install the optional extra with: pip install mcp-einvoicing-core[xslt2]
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Could not auto-detect ZUGFeRD profile; defaulting to EN_16931
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Schematron backend unavailable for key=en16931_ubl: Stylesheet EN16931-UBL-validation.xsl requires XSLT 2.0/3.0 support (Saxon-HE). Install the optional extra with: pip install mcp-einvoicing-core[xslt2]
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Could not auto-detect ZUGFeRD profile; defaulting to EN_16931
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Schematron backend unavailable for key=en16931_ubl: Stylesheet EN16931-UBL-validation.xsl requires XSLT 2.0/3.0 support (Saxon-HE). Install the optional extra with: pip install mcp-einvoicing-core[xslt2]
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Could not auto-detect ZUGFeRD profile; defaulting to EN_16931
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Schematron backend unavailable for key=en16931_ubl: Stylesheet EN16931-UBL-validation.xsl requires XSLT 2.0/3.0 support (Saxon-HE). Install the optional extra with: pip install mcp-einvoicing-core[xslt2]
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Could not auto-detect ZUGFeRD profile; defaulting to EN_16931
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Schematron backend unavailable for key=en16931_ubl: Stylesheet EN16931-UBL-validation.xsl requires XSLT 2.0/3.0 support (Saxon-HE). Install the optional extra with: pip install mcp-einvoicing-core[xslt2]
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Could not auto-detect ZUGFeRD profile; defaulting to EN_16931
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Schematron backend unavailable for key=en16931_ubl: Stylesheet EN16931-UBL-validation.xsl requires XSLT 2.0/3.0 support (Saxon-HE). Install the optional extra with: pip install mcp-einvoicing-core[xslt2]
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Could not auto-detect ZUGFeRD profile; defaulting to EN_16931
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Schematron backend unavailable for key=en16931_ubl: Stylesheet EN16931-UBL-validation.xsl requires XSLT 2.0/3.0 support (Saxon-HE). Install the optional extra with: pip install mcp-einvoicing-core[xslt2]
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Could not auto-detect ZUGFeRD profile; defaulting to EN_16931
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Schematron backend unavailable for key=en16931_ubl: Stylesheet EN16931-UBL-validation.xsl requires XSLT 2.0/3.0 support (Saxon-HE). Install the optional extra with: pip install mcp-einvoicing-core[xslt2]
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Could not auto-detect ZUGFeRD profile; defaulting to EN_16931
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Schematron backend unavailable for key=en16931_ubl: Stylesheet EN16931-UBL-validation.xsl requires XSLT 2.0/3.0 support (Saxon-HE). Install the optional extra with: pip install mcp-einvoicing-core[xslt2]
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Could not auto-detect ZUGFeRD profile; defaulting to EN_16931
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Schematron backend unavailable for key=en16931_ubl: Stylesheet EN16931-UBL-validation.xsl requires XSLT 2.0/3.0 support (Saxon-HE). Install the optional extra with: pip install mcp-einvoicing-core[xslt2]
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Could not auto-detect ZUGFeRD profile; defaulting to EN_16931
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Could not auto-detect invoice syntax; defaulting to CII
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Schematron backend unavailable for key=en16931_cii: Stylesheet FACTUR-X_EN16931.xslt requires XSLT 2.0/3.0 support (Saxon-HE). Install the optional extra with: pip install mcp-einvoicing-core[xslt2]
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Could not auto-detect ZUGFeRD profile; defaulting to EN_16931
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Schematron backend unavailable for key=en16931_ubl: Stylesheet EN16931-UBL-validation.xsl requires XSLT 2.0/3.0 support (Saxon-HE). Install the optional extra with: pip install mcp-einvoicing-core[xslt2]
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Could not auto-detect ZUGFeRD profile; defaulting to EN_16931
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Schematron backend unavailable for key=en16931_ubl: Stylesheet EN16931-UBL-validation.xsl requires XSLT 2.0/3.0 support (Saxon-HE). Install the optional extra with: pip install mcp-einvoicing-core[xslt2]
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Could not auto-detect ZUGFeRD profile; defaulting to EN_16931
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Schematron backend unavailable for key=en16931_ubl: Stylesheet EN16931-UBL-validation.xsl requires XSLT 2.0/3.0 support (Saxon-HE). Install the optional extra with: pip install mcp-einvoicing-core[xslt2]
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Could not auto-detect ZUGFeRD profile; defaulting to EN_16931
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Schematron backend unavailable for key=en16931_ubl: Stylesheet EN16931-UBL-validation.xsl requires XSLT 2.0/3.0 support (Saxon-HE). Install the optional extra with: pip install mcp-einvoicing-core[xslt2]
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Could not auto-detect ZUGFeRD profile; defaulting to EN_16931
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Schematron backend unavailable for key=en16931_ubl: Stylesheet EN16931-UBL-validation.xsl requires XSLT 2.0/3.0 support (Saxon-HE). Install the optional extra with: pip install mcp-einvoicing-core[xslt2]
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Could not auto-detect ZUGFeRD profile; defaulting to EN_16931
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Schematron backend unavailable for key=en16931_ubl: Stylesheet EN16931-UBL-validation.xsl requires XSLT 2.0/3.0 support (Saxon-HE). Install the optional extra with: pip install mcp-einvoicing-core[xslt2]
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Could not auto-detect ZUGFeRD profile; defaulting to EN_16931
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Schematron backend unavailable for key=en16931_ubl: Stylesheet EN16931-UBL-validation.xsl requires XSLT 2.0/3.0 support (Saxon-HE). Install the optional extra with: pip install mcp-einvoicing-core[xslt2]
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Could not auto-detect ZUGFeRD profile; defaulting to EN_16931
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Schematron backend unavailable for key=en16931_ubl: Stylesheet EN16931-UBL-validation.xsl requires XSLT 2.0/3.0 support (Saxon-HE). Install the optional extra with: pip install mcp-einvoicing-core[xslt2]
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Could not auto-detect ZUGFeRD profile; defaulting to EN_16931
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Schematron backend unavailable for key=en16931_ubl: Stylesheet EN16931-UBL-validation.xsl requires XSLT 2.0/3.0 support (Saxon-HE). Install the optional extra with: pip install mcp-einvoicing-core[xslt2]
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Could not auto-detect ZUGFeRD profile; defaulting to EN_16931
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Schematron backend unavailable for key=en16931_ubl: Stylesheet EN16931-UBL-validation.xsl requires XSLT 2.0/3.0 support (Saxon-HE). Install the optional extra with: pip install mcp-einvoicing-core[xslt2]
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Could not auto-detect ZUGFeRD profile; defaulting to EN_16931
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Schematron backend unavailable for key=en16931_ubl: Stylesheet EN16931-UBL-validation.xsl requires XSLT 2.0/3.0 support (Saxon-HE). Install the optional extra with: pip install mcp-einvoicing-core[xslt2]
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Could not auto-detect ZUGFeRD profile; defaulting to EN_16931
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Schematron backend unavailable for key=en16931_ubl: Stylesheet EN16931-UBL-validation.xsl requires XSLT 2.0/3.0 support (Saxon-HE). Install the optional extra with: pip install mcp-einvoicing-core[xslt2]
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Could not auto-detect ZUGFeRD profile; defaulting to EN_16931
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Schematron backend unavailable for key=en16931_ubl: Stylesheet EN16931-UBL-validation.xsl requires XSLT 2.0/3.0 support (Saxon-HE). Install the optional extra with: pip install mcp-einvoicing-core[xslt2]
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Could not auto-detect ZUGFeRD profile; defaulting to EN_16931
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Schematron backend unavailable for key=en16931_ubl: Stylesheet EN16931-UBL-validation.xsl requires XSLT 2.0/3.0 support (Saxon-HE). Install the optional extra with: pip install mcp-einvoicing-core[xslt2]
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Could not auto-detect ZUGFeRD profile; defaulting to EN_16931
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Schematron backend unavailable for key=en16931_ubl: Stylesheet EN16931-UBL-validation.xsl requires XSLT 2.0/3.0 support (Saxon-HE). Install the optional extra with: pip install mcp-einvoicing-core[xslt2]
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Could not auto-detect ZUGFeRD profile; defaulting to EN_16931
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Schematron backend unavailable for key=en16931_ubl: Stylesheet EN16931-UBL-validation.xsl requires XSLT 2.0/3.0 support (Saxon-HE). Install the optional extra with: pip install mcp-einvoicing-core[xslt2]
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Could not auto-detect ZUGFeRD profile; defaulting to EN_16931
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Schematron backend unavailable for key=en16931_ubl: Stylesheet EN16931-UBL-validation.xsl requires XSLT 2.0/3.0 support (Saxon-HE). Install the optional extra with: pip install mcp-einvoicing-core[xslt2]
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Could not auto-detect ZUGFeRD profile; defaulting to EN_16931
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Could not auto-detect invoice syntax; defaulting to CII
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Schematron backend unavailable for key=en16931_cii: Stylesheet FACTUR-X_EN16931.xslt requires XSLT 2.0/3.0 support (Saxon-HE). Install the optional extra with: pip install mcp-einvoicing-core[xslt2]
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Could not auto-detect ZUGFeRD profile; defaulting to EN_16931
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Schematron backend unavailable for key=en16931_ubl: Stylesheet EN16931-UBL-validation.xsl requires XSLT 2.0/3.0 support (Saxon-HE). Install the optional extra with: pip install mcp-einvoicing-core[xslt2]
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Could not auto-detect ZUGFeRD profile; defaulting to EN_16931
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Schematron backend unavailable for key=en16931_ubl: Stylesheet EN16931-UBL-validation.xsl requires XSLT 2.0/3.0 support (Saxon-HE). Install the optional extra with: pip install mcp-einvoicing-core[xslt2]
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Could not auto-detect ZUGFeRD profile; defaulting to EN_16931
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Schematron backend unavailable for key=en16931_ubl: Stylesheet EN16931-UBL-validation.xsl requires XSLT 2.0/3.0 support (Saxon-HE). Install the optional extra with: pip install mcp-einvoicing-core[xslt2]
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Could not auto-detect ZUGFeRD profile; defaulting to EN_16931
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Schematron backend unavailable for key=en16931_ubl: Stylesheet EN16931-UBL-validation.xsl requires XSLT 2.0/3.0 support (Saxon-HE). Install the optional extra with: pip install mcp-einvoicing-core[xslt2]
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Could not auto-detect ZUGFeRD profile; defaulting to EN_16931
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Schematron backend unavailable for key=en16931_ubl: Stylesheet EN16931-UBL-validation.xsl requires XSLT 2.0/3.0 support (Saxon-HE). Install the optional extra with: pip install mcp-einvoicing-core[xslt2]
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Could not auto-detect ZUGFeRD profile; defaulting to EN_16931
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Schematron backend unavailable for key=en16931_ubl: Stylesheet EN16931-UBL-validation.xsl requires XSLT 2.0/3.0 support (Saxon-HE). Install the optional extra with: pip install mcp-einvoicing-core[xslt2]
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Could not auto-detect ZUGFeRD profile; defaulting to EN_16931
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Schematron backend unavailable for key=en16931_ubl: Stylesheet EN16931-UBL-validation.xsl requires XSLT 2.0/3.0 support (Saxon-HE). Install the optional extra with: pip install mcp-einvoicing-core[xslt2]
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Could not auto-detect ZUGFeRD profile; defaulting to EN_16931
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Schematron backend unavailable for key=en16931_ubl: Stylesheet EN16931-UBL-validation.xsl requires XSLT 2.0/3.0 support (Saxon-HE). Install the optional extra with: pip install mcp-einvoicing-core[xslt2]
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Could not auto-detect ZUGFeRD profile; defaulting to EN_16931
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Schematron backend unavailable for key=en16931_ubl: Stylesheet EN16931-UBL-validation.xsl requires XSLT 2.0/3.0 support (Saxon-HE). Install the optional extra with: pip install mcp-einvoicing-core[xslt2]
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Could not auto-detect ZUGFeRD profile; defaulting to EN_16931
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Schematron backend unavailable for key=en16931_ubl: Stylesheet EN16931-UBL-validation.xsl requires XSLT 2.0/3.0 support (Saxon-HE). Install the optional extra with: pip install mcp-einvoicing-core[xslt2]
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Could not auto-detect ZUGFeRD profile; defaulting to EN_16931
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Schematron backend unavailable for key=en16931_ubl: Stylesheet EN16931-UBL-validation.xsl requires XSLT 2.0/3.0 support (Saxon-HE). Install the optional extra with: pip install mcp-einvoicing-core[xslt2]
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Could not auto-detect ZUGFeRD profile; defaulting to EN_16931
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Schematron backend unavailable for key=en16931_ubl: Stylesheet EN16931-UBL-validation.xsl requires XSLT 2.0/3.0 support (Saxon-HE). Install the optional extra with: pip install mcp-einvoicing-core[xslt2]
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Could not auto-detect ZUGFeRD profile; defaulting to EN_16931
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Schematron backend unavailable for key=en16931_ubl: Stylesheet EN16931-UBL-validation.xsl requires XSLT 2.0/3.0 support (Saxon-HE). Install the optional extra with: pip install mcp-einvoicing-core[xslt2]
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Could not auto-detect ZUGFeRD profile; defaulting to EN_16931
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Schematron backend unavailable for key=en16931_ubl: Stylesheet EN16931-UBL-validation.xsl requires XSLT 2.0/3.0 support (Saxon-HE). Install the optional extra with: pip install mcp-einvoicing-core[xslt2]
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Could not auto-detect ZUGFeRD profile; defaulting to EN_16931
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Schematron backend unavailable for key=en16931_ubl: Stylesheet EN16931-UBL-validation.xsl requires XSLT 2.0/3.0 support (Saxon-HE). Install the optional extra with: pip install mcp-einvoicing-core[xslt2]
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Could not auto-detect ZUGFeRD profile; defaulting to EN_16931
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Schematron backend unavailable for key=en16931_ubl: Stylesheet EN16931-UBL-validation.xsl requires XSLT 2.0/3.0 support (Saxon-HE). Install the optional extra with: pip install mcp-einvoicing-core[xslt2]
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Could not auto-detect ZUGFeRD profile; defaulting to EN_16931
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Schematron backend unavailable for key=en16931_ubl: Stylesheet EN16931-UBL-validation.xsl requires XSLT 2.0/3.0 support (Saxon-HE). Install the optional extra with: pip install mcp-einvoicing-core[xslt2]
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Could not auto-detect ZUGFeRD profile; defaulting to EN_16931
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Could not auto-detect invoice syntax; defaulting to CII
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Schematron backend unavailable for key=en16931_cii: Stylesheet FACTUR-X_EN16931.xslt requires XSLT 2.0/3.0 support (Saxon-HE). Install the optional extra with: pip install mcp-einvoicing-core[xslt2]
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Could not auto-detect ZUGFeRD profile; defaulting to EN_16931
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Schematron backend unavailable for key=en16931_ubl: Stylesheet EN16931-UBL-validation.xsl requires XSLT 2.0/3.0 support (Saxon-HE). Install the optional extra with: pip install mcp-einvoicing-core[xslt2]
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Could not auto-detect ZUGFeRD profile; defaulting to EN_16931
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Schematron backend unavailable for key=en16931_ubl: Stylesheet EN16931-UBL-validation.xsl requires XSLT 2.0/3.0 support (Saxon-HE). Install the optional extra with: pip install mcp-einvoicing-core[xslt2]
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Could not auto-detect ZUGFeRD profile; defaulting to EN_16931
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Schematron backend unavailable for key=en16931_ubl: Stylesheet EN16931-UBL-validation.xsl requires XSLT 2.0/3.0 support (Saxon-HE). Install the optional extra with: pip install mcp-einvoicing-core[xslt2]
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Could not auto-detect ZUGFeRD profile; defaulting to EN_16931
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Schematron backend unavailable for key=en16931_ubl: Stylesheet EN16931-UBL-validation.xsl requires XSLT 2.0/3.0 support (Saxon-HE). Install the optional extra with: pip install mcp-einvoicing-core[xslt2]
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Could not auto-detect ZUGFeRD profile; defaulting to EN_16931
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Schematron backend unavailable for key=en16931_ubl: Stylesheet EN16931-UBL-validation.xsl requires XSLT 2.0/3.0 support (Saxon-HE). Install the optional extra with: pip install mcp-einvoicing-core[xslt2]
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Could not auto-detect ZUGFeRD profile; defaulting to EN_16931
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Schematron backend unavailable for key=en16931_ubl: Stylesheet EN16931-UBL-validation.xsl requires XSLT 2.0/3.0 support (Saxon-HE). Install the optional extra with: pip install mcp-einvoicing-core[xslt2]
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Could not auto-detect ZUGFeRD profile; defaulting to EN_16931
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Schematron backend unavailable for key=en16931_ubl: Stylesheet EN16931-UBL-validation.xsl requires XSLT 2.0/3.0 support (Saxon-HE). Install the optional extra with: pip install mcp-einvoicing-core[xslt2]
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Could not auto-detect ZUGFeRD profile; defaulting to EN_16931
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Schematron backend unavailable for key=en16931_ubl: Stylesheet EN16931-UBL-validation.xsl requires XSLT 2.0/3.0 support (Saxon-HE). Install the optional extra with: pip install mcp-einvoicing-core[xslt2]
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Could not auto-detect ZUGFeRD profile; defaulting to EN_16931
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Schematron backend unavailable for key=en16931_ubl: Stylesheet EN16931-UBL-validation.xsl requires XSLT 2.0/3.0 support (Saxon-HE). Install the optional extra with: pip install mcp-einvoicing-core[xslt2]
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Could not auto-detect ZUGFeRD profile; defaulting to EN_16931
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Schematron backend unavailable for key=en16931_ubl: Stylesheet EN16931-UBL-validation.xsl requires XSLT 2.0/3.0 support (Saxon-HE). Install the optional extra with: pip install mcp-einvoicing-core[xslt2]
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Could not auto-detect ZUGFeRD profile; defaulting to EN_16931
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Schematron backend unavailable for key=en16931_ubl: Stylesheet EN16931-UBL-validation.xsl requires XSLT 2.0/3.0 support (Saxon-HE). Install the optional extra with: pip install mcp-einvoicing-core[xslt2]
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Could not auto-detect ZUGFeRD profile; defaulting to EN_16931
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Schematron backend unavailable for key=en16931_ubl: Stylesheet EN16931-UBL-validation.xsl requires XSLT 2.0/3.0 support (Saxon-HE). Install the optional extra with: pip install mcp-einvoicing-core[xslt2]
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Could not auto-detect ZUGFeRD profile; defaulting to EN_16931
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Schematron backend unavailable for key=en16931_ubl: Stylesheet EN16931-UBL-validation.xsl requires XSLT 2.0/3.0 support (Saxon-HE). Install the optional extra with: pip install mcp-einvoicing-core[xslt2]
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Could not auto-detect ZUGFeRD profile; defaulting to EN_16931
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Schematron backend unavailable for key=en16931_ubl: Stylesheet EN16931-UBL-validation.xsl requires XSLT 2.0/3.0 support (Saxon-HE). Install the optional extra with: pip install mcp-einvoicing-core[xslt2]
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Could not auto-detect ZUGFeRD profile; defaulting to EN_16931
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Schematron backend unavailable for key=en16931_ubl: Stylesheet EN16931-UBL-validation.xsl requires XSLT 2.0/3.0 support (Saxon-HE). Install the optional extra with: pip install mcp-einvoicing-core[xslt2]
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Could not auto-detect ZUGFeRD profile; defaulting to EN_16931
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Schematron backend unavailable for key=en16931_ubl: Stylesheet EN16931-UBL-validation.xsl requires XSLT 2.0/3.0 support (Saxon-HE). Install the optional extra with: pip install mcp-einvoicing-core[xslt2]
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Could not auto-detect ZUGFeRD profile; defaulting to EN_16931
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Schematron backend unavailable for key=en16931_ubl: Stylesheet EN16931-UBL-validation.xsl requires XSLT 2.0/3.0 support (Saxon-HE). Install the optional extra with: pip install mcp-einvoicing-core[xslt2]
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Could not auto-detect ZUGFeRD profile; defaulting to EN_16931
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Could not auto-detect invoice syntax; defaulting to CII
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Schematron backend unavailable for key=en16931_cii: Stylesheet FACTUR-X_EN16931.xslt requires XSLT 2.0/3.0 support (Saxon-HE). Install the optional extra with: pip install mcp-einvoicing-core[xslt2]
+INFO:mcp_einvoicing_core.base_server:Plugin registered: de
+INFO:mcp_einvoicing_core.base_server:Plugin registered: peppol
+INFO:mcp_einvoicing_core.base_server:Plugin registered: peppol-reporting
+INFO:mcp_einvoicing_core.base_server:Plugin registered: peppol-mls
+INFO:mcp_einvoicing_core.base_server:Plugin registered: en16931-codelists
+INFO:mcp_einvoicing_core.base_server:Starting EInvoicingMCPServer 'mcp-einvoicing-de' with plugins: de, peppol, peppol-reporting, peppol-mls, en16931-codelists
+
+
+╭──────────────────────────────────────────────────────────────────────────────╮
+│                                                                              │
+│                                                                              │
+│                         ▄▀▀ ▄▀█ █▀▀ ▀█▀ █▀▄▀█ █▀▀ █▀█                        │
+│                         █▀  █▀█ ▄▄█  █  █ ▀ █ █▄▄ █▀▀                        │
+│                                                                              │
+│                                                                              │
+│                                                                              │
+│                                FastMCP 4.2.6                                 │
+│                            https://gofastmcp.com                             │
+│                                                                              │
+│                  🖥  Server:      mcp-einvoicing-de, 4.2.6                    │
+│                  🚀 Deploy free: https://horizon.prefect.io                  │
+│                                                                              │
+╰──────────────────────────────────────────────────────────────────────────────╯
+
+
+[12/04/26 11:24:54] INFO     Starting MCP server                transport.py:241
+                             'mcp-einvoicing-de' with transport                 
+                             'stdio'                                            
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Could not auto-detect ZUGFeRD profile; defaulting to EN_16931
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Could not auto-detect ZUGFeRD profile; defaulting to EN_16931
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Could not auto-detect ZUGFeRD profile; defaulting to EN_16931
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Could not auto-detect ZUGFeRD profile; defaulting to EN_16931
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Could not auto-detect ZUGFeRD profile; defaulting to EN_16931
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Could not auto-detect ZUGFeRD profile; defaulting to EN_16931
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Could not auto-detect invoice syntax; defaulting to CII
+Error on line 145 column 1 
+  SXXP0003   Error reported by XML parser: XML document structures must start and end within
+  the same entity.
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Could not auto-detect ZUGFeRD profile; defaulting to EN_16931
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Could not auto-detect invoice syntax; defaulting to CII
+Error on line 134 column 1 
+  SXXP0003   Error reported by XML parser: XML document structures must start and end within
+  the same entity.
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Could not auto-detect ZUGFeRD profile; defaulting to EN_16931
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Could not auto-detect invoice syntax; defaulting to CII
+Error on line 153 column 1 
+  SXXP0003   Error reported by XML parser: XML document structures must start and end within
+  the same entity.
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Could not auto-detect ZUGFeRD profile; defaulting to EN_16931
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Could not auto-detect invoice syntax; defaulting to CII
+Error on line 115 column 1 
+  SXXP0003   Error reported by XML parser: XML document structures must start and end within
+  the same entity.
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Could not auto-detect ZUGFeRD profile; defaulting to EN_16931
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Could not auto-detect invoice syntax; defaulting to CII
+Error on line 192 column 1 
+  SXXP0003   Error reported by XML parser: XML document structures must start and end within
+  the same entity.
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Could not auto-detect ZUGFeRD profile; defaulting to EN_16931
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Could not auto-detect ZUGFeRD profile; defaulting to EN_16931
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Could not auto-detect ZUGFeRD profile; defaulting to EN_16931
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Could not auto-detect ZUGFeRD profile; defaulting to EN_16931
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Could not auto-detect ZUGFeRD profile; defaulting to EN_16931
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Could not auto-detect ZUGFeRD profile; defaulting to EN_16931
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Could not auto-detect ZUGFeRD profile; defaulting to EN_16931
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Could not auto-detect ZUGFeRD profile; defaulting to EN_16931
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Could not auto-detect ZUGFeRD profile; defaulting to EN_16931
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Could not auto-detect ZUGFeRD profile; defaulting to EN_16931
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Could not auto-detect ZUGFeRD profile; defaulting to EN_16931
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Could not auto-detect ZUGFeRD profile; defaulting to EN_16931
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Could not auto-detect ZUGFeRD profile; defaulting to EN_16931
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Could not auto-detect ZUGFeRD profile; defaulting to EN_16931
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Could not auto-detect ZUGFeRD profile; defaulting to EN_16931
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Could not auto-detect ZUGFeRD profile; defaulting to EN_16931
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Could not auto-detect ZUGFeRD profile; defaulting to EN_16931
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Could not auto-detect ZUGFeRD profile; defaulting to EN_16931
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Could not auto-detect ZUGFeRD profile; defaulting to EN_16931
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Could not auto-detect invoice syntax; defaulting to CII
+Error on line 391 column 1 
+  SXXP0003   Error reported by XML parser: XML document structures must start and end within
+  the same entity.
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Could not auto-detect ZUGFeRD profile; defaulting to EN_16931
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Could not auto-detect ZUGFeRD profile; defaulting to EN_16931
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Could not auto-detect ZUGFeRD profile; defaulting to EN_16931
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Could not auto-detect ZUGFeRD profile; defaulting to EN_16931
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Could not auto-detect ZUGFeRD profile; defaulting to EN_16931
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Could not auto-detect ZUGFeRD profile; defaulting to EN_16931
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Could not auto-detect ZUGFeRD profile; defaulting to EN_16931
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Could not auto-detect ZUGFeRD profile; defaulting to EN_16931
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Could not auto-detect ZUGFeRD profile; defaulting to EN_16931
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Could not auto-detect ZUGFeRD profile; defaulting to EN_16931
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Could not auto-detect ZUGFeRD profile; defaulting to EN_16931
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Could not auto-detect ZUGFeRD profile; defaulting to EN_16931
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Could not auto-detect ZUGFeRD profile; defaulting to EN_16931
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Could not auto-detect ZUGFeRD profile; defaulting to EN_16931
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Could not auto-detect ZUGFeRD profile; defaulting to EN_16931
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Could not auto-detect ZUGFeRD profile; defaulting to EN_16931
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Could not auto-detect ZUGFeRD profile; defaulting to EN_16931
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Could not auto-detect ZUGFeRD profile; defaulting to EN_16931
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Could not auto-detect invoice syntax; defaulting to CII
+Error on line 161 column 1 
+  SXXP0003   Error reported by XML parser: XML document structures must start and end within
+  the same entity.
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Could not auto-detect ZUGFeRD profile; defaulting to EN_16931
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Could not auto-detect ZUGFeRD profile; defaulting to EN_16931
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Could not auto-detect ZUGFeRD profile; defaulting to EN_16931
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Could not auto-detect ZUGFeRD profile; defaulting to EN_16931
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Could not auto-detect ZUGFeRD profile; defaulting to EN_16931
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Could not auto-detect ZUGFeRD profile; defaulting to EN_16931
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Could not auto-detect ZUGFeRD profile; defaulting to EN_16931
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Could not auto-detect ZUGFeRD profile; defaulting to EN_16931
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Could not auto-detect ZUGFeRD profile; defaulting to EN_16931
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Could not auto-detect ZUGFeRD profile; defaulting to EN_16931
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Could not auto-detect ZUGFeRD profile; defaulting to EN_16931
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Could not auto-detect ZUGFeRD profile; defaulting to EN_16931
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Could not auto-detect ZUGFeRD profile; defaulting to EN_16931
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Could not auto-detect ZUGFeRD profile; defaulting to EN_16931
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Could not auto-detect ZUGFeRD profile; defaulting to EN_16931
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Could not auto-detect ZUGFeRD profile; defaulting to EN_16931
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Could not auto-detect ZUGFeRD profile; defaulting to EN_16931
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Could not auto-detect ZUGFeRD profile; defaulting to EN_16931
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Could not auto-detect invoice syntax; defaulting to CII
+Error on line 1234 column 1 
+  SXXP0003   Error reported by XML parser: XML document structures must start and end within
+  the same entity.
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Could not auto-detect ZUGFeRD profile; defaulting to EN_16931
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Could not auto-detect ZUGFeRD profile; defaulting to EN_16931
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Could not auto-detect ZUGFeRD profile; defaulting to EN_16931
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Could not auto-detect ZUGFeRD profile; defaulting to EN_16931
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Could not auto-detect ZUGFeRD profile; defaulting to EN_16931
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Could not auto-detect ZUGFeRD profile; defaulting to EN_16931
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Could not auto-detect ZUGFeRD profile; defaulting to EN_16931
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Could not auto-detect ZUGFeRD profile; defaulting to EN_16931
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Could not auto-detect ZUGFeRD profile; defaulting to EN_16931
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Could not auto-detect ZUGFeRD profile; defaulting to EN_16931
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Could not auto-detect ZUGFeRD profile; defaulting to EN_16931
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Could not auto-detect ZUGFeRD profile; defaulting to EN_16931
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Could not auto-detect ZUGFeRD profile; defaulting to EN_16931
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Could not auto-detect ZUGFeRD profile; defaulting to EN_16931
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Could not auto-detect ZUGFeRD profile; defaulting to EN_16931
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Could not auto-detect ZUGFeRD profile; defaulting to EN_16931
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Could not auto-detect ZUGFeRD profile; defaulting to EN_16931
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Could not auto-detect ZUGFeRD profile; defaulting to EN_16931
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Could not auto-detect invoice syntax; defaulting to CII
+Error on line 266 column 1 
+  SXXP0003   Error reported by XML parser: XML document structures must start and end within
+  the same entity.
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Could not auto-detect ZUGFeRD profile; defaulting to EN_16931
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Could not auto-detect ZUGFeRD profile; defaulting to EN_16931
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Could not auto-detect ZUGFeRD profile; defaulting to EN_16931
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Could not auto-detect ZUGFeRD profile; defaulting to EN_16931
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Could not auto-detect ZUGFeRD profile; defaulting to EN_16931
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Could not auto-detect ZUGFeRD profile; defaulting to EN_16931
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Could not auto-detect ZUGFeRD profile; defaulting to EN_16931
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Could not auto-detect ZUGFeRD profile; defaulting to EN_16931
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Could not auto-detect ZUGFeRD profile; defaulting to EN_16931
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Could not auto-detect ZUGFeRD profile; defaulting to EN_16931
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Could not auto-detect ZUGFeRD profile; defaulting to EN_16931
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Could not auto-detect ZUGFeRD profile; defaulting to EN_16931
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Could not auto-detect ZUGFeRD profile; defaulting to EN_16931
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Could not auto-detect ZUGFeRD profile; defaulting to EN_16931
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Could not auto-detect ZUGFeRD profile; defaulting to EN_16931
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Could not auto-detect ZUGFeRD profile; defaulting to EN_16931
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Could not auto-detect ZUGFeRD profile; defaulting to EN_16931
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Could not auto-detect ZUGFeRD profile; defaulting to EN_16931
+WARNING:mcp_einvoicing_de.tools.invoice_validate:Could not auto-detect invoice syntax; defaulting to CII
+Error on line 167 column 1 
+  SXXP0003   Error reported by XML parser: XML document structures must start and end within
+  the same entity.
+[e-rechnung-inbox] 190 files ...
+  [e-rechnung-inbox] 25/190
+  [e-rechnung-inbox] 50/190
+  [e-rechnung-inbox] 75/190
+  [e-rechnung-inbox] 100/190
+  [e-rechnung-inbox] 125/190
+  [e-rechnung-inbox] 150/190
+  [e-rechnung-inbox] 175/190
+[einvoice-mcp-makririch] 190 files ...
+[einvoice-mcp-makririch] could not run: ExceptionGroup('unhandled errors in a TaskGroup', [ExceptionGroup('unhandled errors in a TaskGroup', [MCPError(-32000, 'Connection closed', None)])])
+  command: npx -y einvoice-mcp@1.2.0
+  hint: start the same command in the MCP Inspector to see its error output
+[mcp-einvoicing-de] 190 files ...
+  [mcp-einvoicing-de] 25/190
+  [mcp-einvoicing-de] 50/190
+  [mcp-einvoicing-de] 75/190
+  [mcp-einvoicing-de] 100/190
+  [mcp-einvoicing-de] 125/190
+  [mcp-einvoicing-de] 150/190
+  [mcp-einvoicing-de] 175/190
+[mcp-einvoicing-de-xslt2] 190 files ...
+  [mcp-einvoicing-de-xslt2] 25/190
+  [mcp-einvoicing-de-xslt2] 50/190
+  [mcp-einvoicing-de-xslt2] 75/190
+  [mcp-einvoicing-de-xslt2] 100/190
+  [mcp-einvoicing-de-xslt2] 125/190
+  [mcp-einvoicing-de-xslt2] 150/190
+  [mcp-einvoicing-de-xslt2] 175/190

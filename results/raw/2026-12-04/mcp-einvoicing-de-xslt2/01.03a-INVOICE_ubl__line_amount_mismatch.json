@@ -1,0 +1,51 @@
+{
+  "case": "broken/01.03a-INVOICE_ubl__line_amount_mismatch.xml",
+  "ok": true,
+  "ms": 1225.9,
+  "raw": {
+    "meta": null,
+    "content": [
+      {
+        "type": "text",
+        "text": "{\"is_valid\":false,\"profile\":\"XRECHNUNG\",\"syntax\":\"UBL\",\"error_count\":1,\"warning_count\":2,\"errors\":[{\"severity\":\"fatal\",\"rule_id\":\"BR-CO-10\",\"location\":\"/Q{urn:oasis:names:specification:ubl:schema:xsd:Invoice-2}Invoice[1]/Q{urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2}LegalMonetaryTotal[1]\",\"text\":\"[BR-CO-10]-Sum of Invoice line net amount (BT-106) = Σ Invoice line net amount (BT-131).\",\"source\":\"en16931_ubl\"}],\"warnings\":[{\"severity\":\"warning\",\"rule_id\":\"PEPPOL-EN16931-R120\",\"location\":\"/Q{urn:oasis:names:specification:ubl:schema:xsd:Invoice-2}Invoice[1]/Q{urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2}InvoiceLine[1]\",\"text\":\"[PEPPOL-EN16931-R120]-Invoice line net amount MUST equal (Invoiced quantity * (Item net price/item price base quantity) + Sum of invoice line charge amount - sum of invoice line allowance amount\",\"source\":\"xrechnung_ubl\"},{\"severity\":\"information\",\"rule_id\":\"BR-DE-TMP-32\",\"location\":\"/Q{urn:oasis:names:specification:ubl:schema:xsd:Invoice-2}Invoice[1]\",\"text\":\"[BR-DE-TMP-32] Eine Rechnung sollte zur Angabe des Liefer-/Leistungsdatums entweder BT-72 \\\"Actual delivery date\\\", BG-14 \\\"Invoicing period\\\" oder in jeder Rechnungsposition BG-26 \\\"Invoice line period\\\" enthalten.\",\"source\":\"xrechnung_ubl\"}],\"validator_used\":\"local_schematron\"}",
+        "annotations": null,
+        "meta": null
+      }
+    ],
+    "structured_content": {
+      "is_valid": false,
+      "profile": "XRECHNUNG",
+      "syntax": "UBL",
+      "error_count": 1,
+      "warning_count": 2,
+      "errors": [
+        {
+          "severity": "fatal",
+          "rule_id": "BR-CO-10",
+          "location": "/Q{urn:oasis:names:specification:ubl:schema:xsd:Invoice-2}Invoice[1]/Q{urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2}LegalMonetaryTotal[1]",
+          "text": "[BR-CO-10]-Sum of Invoice line net amount (BT-106) = Σ Invoice line net amount (BT-131).",
+          "source": "en16931_ubl"
+        }
+      ],
+      "warnings": [
+        {
+          "severity": "warning",
+          "rule_id": "PEPPOL-EN16931-R120",
+          "location": "/Q{urn:oasis:names:specification:ubl:schema:xsd:Invoice-2}Invoice[1]/Q{urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2}InvoiceLine[1]",
+          "text": "[PEPPOL-EN16931-R120]-Invoice line net amount MUST equal (Invoiced quantity * (Item net price/item price base quantity) + Sum of invoice line charge amount - sum of invoice line allowance amount",
+          "source": "xrechnung_ubl"
+        },
+        {
+          "severity": "information",
+          "rule_id": "BR-DE-TMP-32",
+          "location": "/Q{urn:oasis:names:specification:ubl:schema:xsd:Invoice-2}Invoice[1]",
+          "text": "[BR-DE-TMP-32] Eine Rechnung sollte zur Angabe des Liefer-/Leistungsdatums entweder BT-72 \"Actual delivery date\", BG-14 \"Invoicing period\" oder in jeder Rechnungsposition BG-26 \"Invoice line period\" enthalten.",
+          "source": "xrechnung_ubl"
+        }
+      ],
+      "validator_used": "local_schematron"
+    },
+    "is_error": false,
+    "result_type": "complete"
+  }
+}

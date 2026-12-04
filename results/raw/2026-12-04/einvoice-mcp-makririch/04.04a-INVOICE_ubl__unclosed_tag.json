@@ -1,0 +1,19 @@
+{
+  "case": "broken/04.04a-INVOICE_ubl__unclosed_tag.xml",
+  "ok": true,
+  "ms": 8.8,
+  "raw": {
+    "meta": null,
+    "content": [
+      {
+        "type": "text",
+        "text": "{\n  \"valid\": true,\n  \"format\": \"xrechnung-3.0.2\",\n  \"syntax\": \"ubl\",\n  \"errors\": [],\n  \"warnings\": []\n}",
+        "annotations": null,
+        "meta": null
+      }
+    ],
+    "structured_content": null,
+    "is_error": false,
+    "result_type": "complete"
+  }
+}

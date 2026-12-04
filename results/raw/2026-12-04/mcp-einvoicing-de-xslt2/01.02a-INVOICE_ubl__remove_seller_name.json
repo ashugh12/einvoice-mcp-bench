@@ -1,0 +1,57 @@
+{
+  "case": "broken/01.02a-INVOICE_ubl__remove_seller_name.xml",
+  "ok": true,
+  "ms": 971.0,
+  "raw": {
+    "meta": null,
+    "content": [
+      {
+        "type": "text",
+        "text": "{\"is_valid\":false,\"profile\":\"XRECHNUNG\",\"syntax\":\"UBL\",\"error_count\":4,\"warning_count\":0,\"errors\":[{\"severity\":\"fatal\",\"rule_id\":\"BR-06\",\"location\":\"/Q{urn:oasis:names:specification:ubl:schema:xsd:Invoice-2}Invoice[1]\",\"text\":\"[BR-06]-An Invoice shall contain the Seller name (BT-27).\",\"source\":\"en16931_ubl\"},{\"severity\":\"fatal\",\"rule_id\":\"UBL-SR-19\",\"location\":\"/Q{urn:oasis:names:specification:ubl:schema:xsd:Invoice-2}Invoice[1]/Q{urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2}PayeeParty[1]\",\"text\":\"[UBL-SR-19]-Payee name shall occur maximum once, if the Payee is different from the Seller\",\"source\":\"en16931_ubl\"},{\"severity\":\"fatal\",\"rule_id\":\"UBL-SR-20\",\"location\":\"/Q{urn:oasis:names:specification:ubl:schema:xsd:Invoice-2}Invoice[1]/Q{urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2}PayeeParty[1]\",\"text\":\"[UBL-SR-20]-Payee identifier shall occur maximum once, if the Payee is different from the Seller\",\"source\":\"en16931_ubl\"},{\"severity\":\"fatal\",\"rule_id\":\"UBL-SR-21\",\"location\":\"/Q{urn:oasis:names:specification:ubl:schema:xsd:Invoice-2}Invoice[1]/Q{urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2}PayeeParty[1]\",\"text\":\"[UBL-SR-21]-Payee legal registration identifier shall occur maximum once, if the Payee is different from the Seller\",\"source\":\"en16931_ubl\"}],\"warnings\":[],\"validator_used\":\"local_schematron\"}",
+        "annotations": null,
+        "meta": null
+      }
+    ],
+    "structured_content": {
+      "is_valid": false,
+      "profile": "XRECHNUNG",
+      "syntax": "UBL",
+      "error_count": 4,
+      "warning_count": 0,
+      "errors": [
+        {
+          "severity": "fatal",
+          "rule_id": "BR-06",
+          "location": "/Q{urn:oasis:names:specification:ubl:schema:xsd:Invoice-2}Invoice[1]",
+          "text": "[BR-06]-An Invoice shall contain the Seller name (BT-27).",
+          "source": "en16931_ubl"
+        },
+        {
+          "severity": "fatal",
+          "rule_id": "UBL-SR-19",
+          "location": "/Q{urn:oasis:names:specification:ubl:schema:xsd:Invoice-2}Invoice[1]/Q{urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2}PayeeParty[1]",
+          "text": "[UBL-SR-19]-Payee name shall occur maximum once, if the Payee is different from the Seller",
+          "source": "en16931_ubl"
+        },
+        {
+          "severity": "fatal",
+          "rule_id": "UBL-SR-20",
+          "location": "/Q{urn:oasis:names:specification:ubl:schema:xsd:Invoice-2}Invoice[1]/Q{urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2}PayeeParty[1]",
+          "text": "[UBL-SR-20]-Payee identifier shall occur maximum once, if the Payee is different from the Seller",
+          "source": "en16931_ubl"
+        },
+        {
+          "severity": "fatal",
+          "rule_id": "UBL-SR-21",
+          "location": "/Q{urn:oasis:names:specification:ubl:schema:xsd:Invoice-2}Invoice[1]/Q{urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2}PayeeParty[1]",
+          "text": "[UBL-SR-21]-Payee legal registration identifier shall occur maximum once, if the Payee is different from the Seller",
+          "source": "en16931_ubl"
+        }
+      ],
+      "warnings": [],
+      "validator_used": "local_schematron"
+    },
+    "is_error": false,
+    "result_type": "complete"
+  }
+}

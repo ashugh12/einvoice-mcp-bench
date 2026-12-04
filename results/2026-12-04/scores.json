@@ -1,0 +1,420 @@
+{
+  "date": "2026-12-04",
+  "run": {
+    "date": "2026-12-04",
+    "started": "2026-12-04T06:03:41+00:00",
+    "command": "einvoice-bench run --servers einvoice-mcp-makririch",
+    "commit": "cda2d07",
+    "python": "3.12.9",
+    "subset": "full",
+    "cases": 190,
+    "servers": {
+      "e-rechnung-inbox": {
+        "version": "0.1.2",
+        "command": [
+          "npx",
+          "-y",
+          "@e-rechnung-inbox/xrechnung-mcp@0.1.2"
+        ]
+      },
+      "einvoice-mcp-makririch": {
+        "version": "0.1.5",
+        "command": [
+          "npx",
+          "-y",
+          "einvoice-mcp@0.1.5"
+        ]
+      },
+      "mcp-einvoicing-de": {
+        "version": "0.11.5",
+        "command": [
+          "uvx",
+          "mcp-einvoicing-de==0.11.5"
+        ]
+      },
+      "mcp-einvoicing-de-xslt2": {
+        "version": "0.11.5",
+        "command": [
+          "uvx",
+          "--from",
+          "mcp-einvoicing-de[xslt2]==0.11.5",
+          "mcp-einvoicing-de"
+        ]
+      }
+    }
+  },
+  "reference": {
+    "validator": "validator-1.6.3-standalone.jar",
+    "configuration": "xrechnung-3.0.2-validator-configuration-2026-08-31"
+  },
+  "corpus": {
+    "valid": 10,
+    "broken": 180,
+    "dropped": 10
+  },
+  "servers": {
+    "e-rechnung-inbox": {
+      "version": "0.1.2",
+      "layer": "structural",
+      "setup_minutes": null,
+      "friction": null,
+      "status": "scored",
+      "detection": {
+        "n": 101,
+        "of": 180,
+        "rate": 0.561
+      },
+      "seeds_accepted": {
+        "n": 5,
+        "of": 10,
+        "rate": 0.5
+      },
+      "detection_paired": {
+        "n": 10,
+        "of": 89,
+        "rate": 0.112
+      },
+      "paired_by_group": {
+        "missing-field": {
+          "n": 5,
+          "of": 39,
+          "rate": 0.128
+        },
+        "arithmetic": {
+          "n": 5,
+          "of": 20,
+          "rate": 0.25
+        },
+        "code-list": {
+          "n": 0,
+          "of": 20,
+          "rate": 0.0
+        },
+        "structure": {
+          "n": 0,
+          "of": 10,
+          "rate": 0.0
+        }
+      },
+      "detection_by_group": {
+        "missing-field": {
+          "n": 45,
+          "of": 79,
+          "rate": 0.57
+        },
+        "arithmetic": {
+          "n": 25,
+          "of": 40,
+          "rate": 0.625
+        },
+        "code-list": {
+          "n": 21,
+          "of": 41,
+          "rate": 0.512
+        },
+        "structure": {
+          "n": 10,
+          "of": 20,
+          "rate": 0.5
+        }
+      },
+      "false_positives": {
+        "n": 5,
+        "of": 10,
+        "rate": 0.5
+      },
+      "rule_named": {
+        "n": 0,
+        "of": 101,
+        "rate": 0.0
+      },
+      "explanation": {
+        "n": 101,
+        "of": 101,
+        "rate": 1.0
+      },
+      "undecided": {
+        "n": 0,
+        "of": 190,
+        "rate": 0.0
+      },
+      "errors_per_100": 0.0,
+      "median_ms": 14.6,
+      "calls": 190
+    },
+    "einvoice-mcp-makririch": {
+      "version": "0.1.5",
+      "layer": "hand-coded rules",
+      "setup_minutes": null,
+      "friction": null,
+      "status": "scored",
+      "detection": {
+        "n": 148,
+        "of": 180,
+        "rate": 0.822
+      },
+      "seeds_accepted": {
+        "n": 2,
+        "of": 10,
+        "rate": 0.2
+      },
+      "detection_paired": {
+        "n": 10,
+        "of": 36,
+        "rate": 0.278
+      },
+      "paired_by_group": {
+        "missing-field": {
+          "n": 10,
+          "of": 16,
+          "rate": 0.625
+        },
+        "arithmetic": {
+          "n": 0,
+          "of": 8,
+          "rate": 0.0
+        },
+        "code-list": {
+          "n": 0,
+          "of": 8,
+          "rate": 0.0
+        },
+        "structure": {
+          "n": 0,
+          "of": 4,
+          "rate": 0.0
+        }
+      },
+      "detection_by_group": {
+        "missing-field": {
+          "n": 73,
+          "of": 79,
+          "rate": 0.924
+        },
+        "arithmetic": {
+          "n": 32,
+          "of": 40,
+          "rate": 0.8
+        },
+        "code-list": {
+          "n": 27,
+          "of": 41,
+          "rate": 0.659
+        },
+        "structure": {
+          "n": 16,
+          "of": 20,
+          "rate": 0.8
+        }
+      },
+      "false_positives": {
+        "n": 8,
+        "of": 10,
+        "rate": 0.8
+      },
+      "rule_named": {
+        "n": 0,
+        "of": 148,
+        "rate": 0.0
+      },
+      "explanation": {
+        "n": 144,
+        "of": 148,
+        "rate": 0.973
+      },
+      "undecided": {
+        "n": 0,
+        "of": 190,
+        "rate": 0.0
+      },
+      "errors_per_100": 0.0,
+      "median_ms": 7.4,
+      "calls": 190
+    },
+    "mcp-einvoicing-de": {
+      "version": "0.11.5",
+      "layer": "schematron (default install, no XSLT 2.0)",
+      "setup_minutes": null,
+      "friction": "Default install has no XSLT 2.0 engine; answers is_valid=false for every invoice without running the XRechnung rules. Needs the [xslt2] extra.",
+      "status": "scored",
+      "detection": {
+        "n": 0,
+        "of": 180,
+        "rate": 0.0
+      },
+      "seeds_accepted": {
+        "n": 0,
+        "of": 10,
+        "rate": 0.0
+      },
+      "detection_paired": {
+        "n": 0,
+        "of": 0,
+        "rate": null
+      },
+      "paired_by_group": {
+        "missing-field": {
+          "n": 0,
+          "of": 0,
+          "rate": null
+        },
+        "arithmetic": {
+          "n": 0,
+          "of": 0,
+          "rate": null
+        },
+        "code-list": {
+          "n": 0,
+          "of": 0,
+          "rate": null
+        },
+        "structure": {
+          "n": 0,
+          "of": 0,
+          "rate": null
+        }
+      },
+      "detection_by_group": {
+        "missing-field": {
+          "n": 0,
+          "of": 79,
+          "rate": 0.0
+        },
+        "arithmetic": {
+          "n": 0,
+          "of": 40,
+          "rate": 0.0
+        },
+        "code-list": {
+          "n": 0,
+          "of": 41,
+          "rate": 0.0
+        },
+        "structure": {
+          "n": 0,
+          "of": 20,
+          "rate": 0.0
+        }
+      },
+      "false_positives": {
+        "n": 0,
+        "of": 10,
+        "rate": 0.0
+      },
+      "rule_named": {
+        "n": 0,
+        "of": 0,
+        "rate": null
+      },
+      "explanation": {
+        "n": 0,
+        "of": 0,
+        "rate": null
+      },
+      "undecided": {
+        "n": 190,
+        "of": 190,
+        "rate": 1.0
+      },
+      "errors_per_100": 0.0,
+      "median_ms": 42.5,
+      "calls": 190
+    },
+    "mcp-einvoicing-de-xslt2": {
+      "version": "0.11.5",
+      "layer": "schematron (Saxon-HE, KoSIT ruleset 2.6.0)",
+      "setup_minutes": null,
+      "friction": null,
+      "status": "scored",
+      "detection": {
+        "n": 159,
+        "of": 180,
+        "rate": 0.883
+      },
+      "seeds_accepted": {
+        "n": 9,
+        "of": 10,
+        "rate": 0.9
+      },
+      "detection_paired": {
+        "n": 141,
+        "of": 162,
+        "rate": 0.87
+      },
+      "paired_by_group": {
+        "missing-field": {
+          "n": 59,
+          "of": 71,
+          "rate": 0.831
+        },
+        "arithmetic": {
+          "n": 36,
+          "of": 36,
+          "rate": 1.0
+        },
+        "code-list": {
+          "n": 37,
+          "of": 37,
+          "rate": 1.0
+        },
+        "structure": {
+          "n": 9,
+          "of": 18,
+          "rate": 0.5
+        }
+      },
+      "detection_by_group": {
+        "missing-field": {
+          "n": 67,
+          "of": 79,
+          "rate": 0.848
+        },
+        "arithmetic": {
+          "n": 40,
+          "of": 40,
+          "rate": 1.0
+        },
+        "code-list": {
+          "n": 41,
+          "of": 41,
+          "rate": 1.0
+        },
+        "structure": {
+          "n": 11,
+          "of": 20,
+          "rate": 0.55
+        }
+      },
+      "false_positives": {
+        "n": 1,
+        "of": 10,
+        "rate": 0.1
+      },
+      "rule_named": {
+        "n": 128,
+        "of": 159,
+        "rate": 0.805
+      },
+      "explanation": {
+        "n": 159,
+        "of": 159,
+        "rate": 1.0
+      },
+      "undecided": {
+        "n": 0,
+        "of": 190,
+        "rate": 0.0
+      },
+      "errors_per_100": 0.0,
+      "median_ms": 1319.2,
+      "calls": 190
+    },
+    "einvoice-mcp-mavengence": {
+      "version": "0.1.0",
+      "layer": "KoSIT validator (wrapped), per its listing",
+      "setup_minutes": null,
+      "friction": "Install command not documented; skipped for v0.1.",
+      "status": "not run"
+    }
+  }
+}
