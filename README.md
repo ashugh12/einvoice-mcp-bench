@@ -1,4 +1,6 @@
 # einvoice-mcp-bench
+<img width="1498" height="754" alt="image" src="https://github.com/user-attachments/assets/f72cef20-c1a5-464e-ac6b-4fc567a53711" />
+
 
 > Preliminary results (<date>). Server authors were sent their results on <date>; fixes will be linked here.
 
