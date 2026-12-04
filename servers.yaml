@@ -1,8 +1,5 @@
-
 # servers.yaml — einvoice-mcp-bench v0.1
-# Draft from README research, 2026-12-02. Every field marked TODO must be
-# confirmed by hand in the MCP Inspector before the first run:
-#   npx @modelcontextprotocol/inspector <command> <args...>
+# Each server was checked by hand (scripts/probe.py) before being set to ready.
 #
 # Inclusion rule for v0.1: open source, runs locally over stdio, and the
 # validation itself happens on this machine. A local process that forwards
@@ -21,7 +18,7 @@ servers:
   - name: e-rechnung-inbox
     package: "@e-rechnung-inbox/xrechnung-mcp"
     registry: npm
-    version: 0.1.3            # npm view @e-rechnung-inbox/xrechnung-mcp version
+    version: "0.1.2"
     license: MIT
     source: https://github.com/Ozycore/xrechnung-mcp   # read-only mirror; issues closed
     command: npx
@@ -35,28 +32,27 @@ servers:
     runtime_deps: [node]
     notes: >
       Author states it covers the structural/core-model layer only and does not
-      run KoSIT rules. Expect low detection on BR-DE and code-list mutators;
-      report against its stated scope. Decide how to score status=warning.
+      run KoSIT rules. Scored against its stated scope; status=warning counts as valid.
     status: ready
 
   - name: einvoice-mcp-makririch
     package: einvoice-mcp
     registry: npm
-    version: 1.2.0
+    version: "1.2.0"
     license: MIT
     source: https://github.com/makririch/einvoice-mcp
     command: npx
     args: ["-y", "einvoice-mcp@{version}"]
     env: {}
     tool: validate_invoice
-    input: { key: xml , encoding: text }   # confirm in Inspector
+    input: { key: xml, encoding: text, extra: { level: full } }
     verdict: { field: valid }
     claims: [xrechnung-3.0-ubl]
     validation_layer: hand-coded rules     # syntax + selected BR-DE rules
     runtime_deps: [node>=18]
     notes: >
       README claims syntax plus BR-DE business-rule checks, fully local.
-      Hand-coded rule subsets are exactly where a benchmark finds gaps.
+      level=full is passed explicitly so the deepest check always runs.
     status: ready
 
   - name: mcp-einvoicing-de
@@ -66,19 +62,20 @@ servers:
     license: Apache-2.0
     source: https://github.com/cmendezs/mcp-einvoicing-de
     command: uvx
-    args: ["mcp-einvoicing-de==0.11.5"]
+    args: ["mcp-einvoicing-de=={version}"]
     env: {}
     tool: invoice_validate
     input: { key: xml_base64, encoding: base64, extra: { strict: true } }
-    verdict: { field: is_valid }
+    verdict: { field: is_valid, undecided_if: [STYLESHEET-XSLT2-BACKEND-MISSING] }
+    friction: "Default install has no XSLT 2.0 engine; answers is_valid=false for every invoice without running the XRechnung rules. Needs the [xslt2] extra."
     claims: [xrechnung-3.0-ubl, xrechnung-3.0-cii]
-    validation_layer: schematron
+    validation_layer: schematron (default install, no XSLT 2.0)
     runtime_deps: [python>=3.11]
     notes: >
       Base install has no XSLT 2.0 engine, and the KoSIT XRechnung Schematron
       needs one. Benched as a separate entry from the [xslt2] variant below:
       what the default install returns is itself a finding.
-    status: candidate
+    status: ready
 
   - name: mcp-einvoicing-de-xslt2
     package: "mcp-einvoicing-de[xslt2]"
@@ -87,12 +84,11 @@ servers:
     license: Apache-2.0
     source: https://github.com/cmendezs/mcp-einvoicing-de
     command: uvx
-    args: ["--from", "mcp-einvoicing-de[xslt2]==0.11.5", "mcp-einvoicing-de"]
+    args: ["--from", "mcp-einvoicing-de[xslt2]=={version}", "mcp-einvoicing-de"]
     env: {}                  # leave EINVOICING_DE_KOSIT_ENABLE unset: local only
     tool: invoice_validate
     input: { key: xml_base64, encoding: base64, extra: { strict: true } }
-    verdict: { field: is_valid, undecided_if: [STYLESHEET-XSLT2-BACKEND-MISSING]}
-    friction: "Default install has no XSLT 2.0 engine; answers is_valid=false for every invoice without running the XRechnung rules. Needs the [xslt2] extra."
+    verdict: { field: is_valid }
     claims: [xrechnung-3.0-ubl, xrechnung-3.0-cii]
     validation_layer: schematron (Saxon-HE, KoSIT ruleset 2.6.0)
     runtime_deps: [python>=3.11]
@@ -100,25 +96,23 @@ servers:
     status: ready
 
   - name: einvoice-mcp-mavengence
-    package: TODO            # find PyPI name or install from GitHub tag v0.1.0
-    registry: TODO
-    version: "0.1.0"         # latest release per Glama; confirm
+    package: unknown
+    registry: unknown
+    version: "0.1.0"
     license: MIT
-    source: TODO             # GitHub repo URL
-    command: TODO
+    source: unknown
+    command: none
     args: []
     env: {}
-    tool: TODO               # likely einvoice_validate_xrechnung; confirm
-    input: { key: TODO, encoding: text }
-    verdict: { field: TODO }
-    claims: TODO             # Glama describes XRechnung/CII; UBL support unconfirmed
-    validation_layer: KoSIT validator (wrapped)
-    runtime_deps: [python>=3.11, TODO]  # does it need Java or Docker for KoSIT?
-    notes: >
-      Highest-risk candidate. If it only accepts CII, mark not-claimed for
-      v0.1 (UBL) and bench it when CII support lands. If it needs a JVM,
-      record setup time as a finding.
-    status: needs-verification
+    tool: unknown
+    input: { key: unknown, encoding: text }
+    verdict: { field: unknown }
+    claims: []
+    validation_layer: KoSIT validator (wrapped), per its listing
+    runtime_deps: []
+    friction: "Install command not documented; skipped for v0.1."
+    notes: Listed on Glama; revisit for v0.1.1 if the author publishes install steps.
+    status: broken
 
 excluded:
   - { name: "@normapi/mcp", reason: "stdio wrapper around the hosted NormAPI service (src/api.ts makes the calls)" }
